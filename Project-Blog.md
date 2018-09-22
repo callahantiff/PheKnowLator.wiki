@@ -1,5 +1,5 @@
 ## 2019 BioHackathon Discussions 
-This blog will describe progress made during the BioHackathon.
+This blog will describe progress made before and during the BioHackathon.
 
 ### Day 1: Sunday, December 9th, 2018
 
