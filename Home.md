@@ -1,6 +1,8 @@
 # Project Description
 This project aims to develop a method that will facilitate clinically and biologically meaningful translations between human and murine phenotypes. To complete this work, we will build a knowledge graph of molecular mechanisms using publicly available mouse, rat, and human molecular data and open linked phenotype data—both qualitative clinical data and quantitative experimental data.
 
+**Project Team:** Tiffany J. Callahan, Adrianne L. Stefanski, Robert W. Williams, David Ashbrook, Pjtor Prins 
+
 ***
 
 ### Novelty
