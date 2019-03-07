@@ -1,9 +1,7 @@
-## Project Logisitics 
-- [ ] Create knowledge representation for knowledge graph
-- [ ] Finalize knowledge graph data sources and mappings
-- [ ] Explore [Gemma](https://gemma.msl.ubc.ca/home.html;jsessionid=A92B03F0C3DA33BF5C2ED3B9A003DBD1)
+A detailed list of project-tasks can be found [here](https://github.com/callahantiff/PheKnowlater/projects).
 
+## Code Repository
+A detailed list of the to-do, in progress, and completed tasks can be found [here](https://github.com/callahantiff/PheKnowlater/projects/2).  
 
-## Coding
-- [ ] Create GitHub repository for knowledge graph construction (currently in Git)
-- [ ] Write wrapper to use Gemma with CrossMeta
+## Project Organization  
+A detailed list of the to-do, in progress, and completed tasks can be found [here](https://github.com/callahantiff/PheKnowlater/projects/1).    
