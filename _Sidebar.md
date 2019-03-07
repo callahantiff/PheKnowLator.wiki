@@ -3,5 +3,5 @@
 [[To-Do List]]  
 [[Scratch-Pad]]  
 
-## 2018 BioHackathon
-[[Project-Blog]]  
+## Discussions
+[[Meetings]]  
