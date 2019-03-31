@@ -1,7 +1,8 @@
 ## Project Information
-[[Home]]  
-[[To-Do List]]  
-[[Scratch-Pad]]  
+- [[Home]]  
+- [[To-Do List]] 
 
-## Discussions
-[[Meetings]]  
+## Enabling Reproducible Research  
+- [[Using GitHub as a Reproducible Research Platform]]  
+- [[Our Reproducible Repository Guidelines 😃]]
+- [[Resources 📚🖥]]
