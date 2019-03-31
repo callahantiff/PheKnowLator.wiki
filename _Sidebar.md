@@ -6,3 +6,6 @@
 - [[Using GitHub as a Reproducible Research Platform]]  
 - [[Our Reproducible Repository Guidelines 😃]]
 - [[Resources 📚🖥]]
+
+## Releases 
+- [[v1.0.0]]
