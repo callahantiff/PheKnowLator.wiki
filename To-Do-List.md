@@ -1,7 +1,7 @@
-A detailed list of project-tasks can be found [here](https://github.com/callahantiff/PheKnowlater/projects).
+A detailed list of project-tasks can be found [here](https://github.com/callahantiff/PheKnowlater/projects) and includes information on:
 
-## Code Repository
-A detailed list of the to-do, in progress, and completed tasks can be found [here](https://github.com/callahantiff/PheKnowlater/projects/2).  
-
-## Project Organization  
-A detailed list of the to-do, in progress, and completed tasks can be found [here](https://github.com/callahantiff/PheKnowlater/projects/1).    
+- [Code Repository](https://github.com/callahantiff/PheKnowlater/projects/4)
+- [Publications and Presentations](https://github.com/callahantiff/PheKnowlater/projects/5)
+- [Project Organization](https://github.com/callahantiff/PheKnowlater/projects/6) 
+- [Meeting Minutes](https://github.com/callahantiff/PheKnowlater/projects/7) 
+- [Knowledge Graph](https://github.com/callahantiff/PheKnowlater/projects/3) 
