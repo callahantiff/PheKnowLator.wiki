@@ -1,7 +1,6 @@
 ## Project Information
 - [[Home]]  
 - [[To-Do List]] 
-- [[Building a KG of Human Disease Molecular Mechanisms]]
 
 ## Enabling Reproducible Research  
 - [[Using GitHub as a Reproducible Research Platform]]  
