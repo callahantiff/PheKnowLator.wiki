@@ -7,7 +7,6 @@ Adrianne L. Stefanski, [Lawrence E. Hunter](https://github.com/LEHunter), [Telle
 
 ***
 
-### Background
 **Problem:** A deeper understanding of the molecular drivers of disease, within the context of clinical phenotypes, is currently limited by our ability to integration and analyze clinical and molecular knowledge at scale.  
 
 **Solution:** Semantic Web technology resolves knowledge integration problems between clinical concepts and biomedical knowledge by:  
@@ -17,6 +16,11 @@ Adrianne L. Stefanski, [Lawrence E. Hunter](https://github.com/LEHunter), [Telle
 **Objective:** Build a biomedical knowledge graph of human disease mechanisms. We worked with a PhD-level biologist to develop a knowledge representation that modeled molecular mechanisms underlying human disease.
 
 <br>
+
+***
+
+#### Output  
+The resulting knowledge graph and molecular mechanism embeddings are included as part of each release. The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0).
 
 ***
 
