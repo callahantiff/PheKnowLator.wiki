@@ -1,4 +1,4 @@
-## PheKnowLater
+## Project Description
 
 ***
 
@@ -7,10 +7,22 @@ Adrianne L. Stefanski, [Lawrence E. Hunter](https://github.com/LEHunter), [Telle
 
 ***
 
-**Project Description:**  
-This project aims to develop a method that will facilitate clinically and biologically meaningful translations across phenotypes of multiple organisms. To complete this work, we will build a knowledge graph of molecular mechanisms underlying human disease using publicly available molecular data and open linked phenotype data—both qualitative clinical data and quantitative experimental data. Once this initial prototype is complete, we will extend our knowledge graph to include mouse and rat data.
+### Background
+**Problem:** A deeper understanding of the molecular drivers of disease, within the context of clinical phenotypes, is currently limited by our ability to integration and analyze clinical and molecular knowledge at scale.  
 
-Our novel approach will use a knowledge-based representation of molecular mechanisms to connect the results of quantitative experiments to phenotypes underlying human disease. In contrast, prior work has relied on manual mappings created by domain experts. This latter approach is resource intensive and does not scale. Related work includes publications on knowledge graph construction ([PMC5860058](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5860058); [PMC4448321](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4448321)), data representation/inference ([PMC6129260](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6129260); [PMC5737627](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5737627); [PMC4971098](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4971098)), and cross-species phenotype mapping ([PMC2774506](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2774506); [PMC5210586](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210586)).
+**Solution:** Semantic Web technology resolves knowledge integration problems between clinical concepts and biomedical knowledge by:  
+  - Requiring compliance to standards set forth by the World Wide Web Consortium.  
+  - Facilitating the integration of heterogeneous data using explicit semantics.  
+
+**Objective:** Build a biomedical knowledge graph of human disease mechanisms. We worked with a PhD-level biologist to develop a knowledge representation that modeled molecular mechanisms underlying human disease.
+
+<img src="https://github.com/callahantiff/PheKnowLator/blob/development/docs/kr_model/v1.0.0/KG_knowledgeRep.png" width="800" height="500">
+
+As shown above, the [Basic Formal Ontology](http://basic-formal-ontology.org/) and [Relation Ontology](https://github.com/oborel/obo-relations/) ontologies were used when creating these edges. The resulting knowledge representation was then used to generate a knowledge graph using the following steps:
+- **Merge Ontologies:** Merge ontologies using the [OWL Tools API](https://github.com/owlcollab/owltools/wiki)
+- **Express New Ontology Concept Annotations:** Create new ontology annotations by asserting a relation between the instance and an instance of the ontology class. For example, to assert that instance morphine (MESH:D009020) _is substance that treats_ (RO:0002606) the HP class hemiplegic migraines (HP:0002076), we would need to create two axioms: _isSubstanceThatTreats(morphine, x1)_ and _instanceOf(x1, hemiplegic migraine). While the instance of the HP class hemiplegic migraines can be treated as an anonymous node in the knowledge graph, we generate a new international resource identifier for each newly generated instance.
+- **Deductively Close Knowledge Graph:** The knowledge graph is deductively closed by using the OWL 2 EL reasoner, ELK via Protégé v5.1.1). ELK is able to classify instances and supports inferences over class hierarchies and object properties. inference over disjointness, intersection, and existential quantification (ontology class hierarchies).
+- **Generate Edge List:** The final step before exporting the edge list is to remove any nodes that are not biologically meaningful or would otherwise reduce the performance of machine learning algorithms and the algorithm used to generate embeddings.
 
 <br>
 
