@@ -19,8 +19,10 @@ Adrianne L. Stefanski, [Lawrence E. Hunter](https://github.com/LEHunter), [Telle
 
 ***
 
-#### Output  
-The resulting knowledge graph and molecular mechanism embeddings are included as part of each release. The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0).
+#### Current Release    
+The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release. 
+- The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0).
+- Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0#generated-output)
 
 ***
 
