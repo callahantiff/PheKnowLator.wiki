@@ -1,6 +1,7 @@
 ## Project Information
 - [[Home]]  
 - [[To-Do List]] 
+- [[Dependencies]] 
 
 ## Releases 
 - **Current:**
