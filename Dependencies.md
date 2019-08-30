@@ -13,9 +13,7 @@ To successfully run the code included in this repository requires the preparatio
 
 **Purpose:** This script is used as the master organizer for all project resources. The program has been designed specifically around each of the cells within this file, thus it is imperative that all information shown below be provided. 
 
-**File Format:** The program excepts this information to be stored as a `|` delimited file.
-
-**Example Content:**  
+**File Format:** The program excepts this information to be stored as a `"|"` delimited file.
 
 Edge   Type | Source labels | Data Type | Relation | Subject URI | Object URI | File Splitter | Line Splitter | Columns | Identifier Maps | Evidence | Filter
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
@@ -47,9 +45,7 @@ pathway-gocc | :;R-HSA;GO | class | BFO_0002180 | https://reactome.org/content/d
 
 **Purpose:** This script is used to identify and download specific ontologies.  
 
-**File Format:** The program excepts this information to be stored as a `,` delimited file.
-
-**Example Content:**  
+**File Format:** The program excepts this information to be stored as a `","` delimited file.
 
 Ontology | URL
 -- | --
@@ -68,9 +64,7 @@ chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 
 **Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between ontology classes and instances of ontology classes.   
 
-**File Format:** The program excepts this information to be stored as a `,` delimited file.
-
-**Example Content:**  
+**File Format:** The program excepts this information to be stored as a `","` delimited file.
 
 Data Source | URL
 -- | --
@@ -100,9 +94,7 @@ chebi-mesh-map | https://www.dropbox.com/GraduateSchool/PhD/LabWork/PheKnowLator
 
 **Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between data instances.   
 
-**File Format:** The program excepts this information to be stored as a `,` delimited file.
-
-**Example Content:**  
+**File Format:** The program excepts this information to be stored as a `","` delimited file.
 
 Data Source | URL
 -- | --
