@@ -13,19 +13,30 @@ To successfully run the code included in this repository requires the preparatio
 
 **Purpose:** This script is used as the master organizer for all project resources. The program has been designed specifically around each of the cells within this file, thus it is imperative that all information shown below be provided. 
 
-**File Format:** The program excepts this information to be stored as a `"|"` delimited file.  
-  - <u>Edge Type</u>: The label for the edge, this should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [instance edge](#instance-edge-data) input files.  
-  - <u>Source labels</u>: Three items separated by a `;`: (1) character to split existing source labels (e.g. `:` in `GO:1283834`); (2) label to use for subject node (e.g. `GO_`) ; (3) label to use for object node (e.g. `GO_`). If the existing label is correct, leave this blank. 
-  - <u>Data Type</u>: A label of `class` or `instance`, which is used to specify how the resource will be used when building the knowledge graph.    
-  - <u>Edge Relation</u>: An [Open Biomedical Ontology](http://www.obofoundry.org/) `property_class` that will be used as an edge between the nodes specified by the Edge Type.  
-  - <u>Subject URI</u>: A Universal Resource Identifier that will be connected to the subject node in the Edge Type.  
-  - <u>Object URI</u>: A Universal Resource Identifier that will be connected to the object node in the Edge Type.    
-  - <u>Row Splitter</u>: A character used to split input text into rows.     
-  - <u>Column Splitter</u>: A character used to split input text rows into columns.     
-  - <u>Column Indicies</u>: two column indicies separated by ';'.   
-  - <u>Identifier Maps</u>: A string which is used to indicate the type of process to use for mapping between different sources. There are two options for doing this: (1) Ontology dbXRef (e.g. `disease-dbxref-map`: `disease` is used as a key into the [ontology](#ontology-data) sources and `dbXref` is the method); (2) Pre-loaded Text file (e.g. `[string_entrez_map.txt](https://www.dropbox.com/s/yohnmhqvbtfca41/string_entrez_map.txt?dl=0)`).  
-  - <u>Evidence Criteria</u>: Three items separated by a `;` (e.g. `4;!=;IEA`): (1) the index to the column to filter on; (2) the operator to use when filtering; and (3) the value to filter by.   
-  - <u>Filter Criteria</u>: Three items separated by a `;`: Three items separated by a `;` (e.g. `7;==;9606`): (1) the index to the column to filter on; (2) the operator to use when filtering; and (3) the value to filter by.  
+**File Format:** The program excepts this information to be stored as a `"|"` delimited file:   
+  - `Edge Type:` The edge label should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [instance edge](#instance-edge-data) input files.  
+  - `Source labels`: Three items separated by a `;`:  
+      - Character to split existing source labels (e.g. `:` in `GO:1283834`)  
+      - label to use for subject node (e.g. `GO_`). If the existing label is correct, leave this blank   
+      - label to use for object node (e.g. `GO_`). If the existing label is correct, leave this blank   
+  - `Data Type`: A label of `class` or `instance`, which is used to specify how the resource will be used when building the knowledge graph.    
+  - `Edge Relation`: An [Open Biomedical Ontology](http://www.obofoundry.org/) `property_class` to be used as an edge between the nodes.  
+  - `Subject URI`: A Universal Resource Identifier that will be connected to the subject node in the Edge Type.  
+  - `Object URI`: A Universal Resource Identifier that will be connected to the object node in the Edge Type.    
+  - `Row Splitter`: A character used to split input text into rows.     
+  - `Column Splitter`: A character used to split input text rows into columns.     
+  - `Column Indicies`: two column indicies separated by ';'.   
+  - `Identifier Maps`: A string which is used to indicate the type of process to use for mapping between different sources. There are two options for doing this:  
+      - Ontology dbXRef (e.g. `disease-dbxref-map`: `disease` is used as a key into the [ontology](#ontology-data) sources and `dbXref` is the method)  
+      - Pre-loaded Text file (e.g. `[string_entrez_map.txt](https://www.dropbox.com/s/yohnmhqvbtfca41/string_entrez_map.txt?dl=0)`)    
+  - `Evidence Criteria`: Three items separated by a `;` (e.g. `4;!=;IEA`):  
+      - The index of the column to apply the evidence criteria to  
+      - The operator to use when filtering  
+      - The value (i.e. character or integer) to filter on       
+  - `Filter Criteria<`: Three items separated by a `;`: (e.g. `7;==;9606`):     
+      - The index of the column to apply the filter to     
+      - The operator to use when filtering  
+      - The value (i.e. character or integer) to filter on     
 
 <br>
 
