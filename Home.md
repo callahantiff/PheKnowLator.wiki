@@ -33,7 +33,7 @@ _Translational Research Team_
 
 #### Current Release    
 The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release. 
-- The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0).
+- The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
 - Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0#generated-output)
 
 ***
