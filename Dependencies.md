@@ -13,28 +13,42 @@ To successfully run the code included in this repository requires the preparatio
 
 **Purpose:** This script is used as the master organizer for all project resources. The program has been designed specifically around each of the cells within this file, thus it is imperative that all information shown below be provided. 
 
-**File Format:** The program excepts this information to be stored as a `"|"` delimited file.
+**File Format:** The program excepts this information to be stored as a `"|"` delimited file.  
+  - <u>Edge Type</u>: The label for the edge, this should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [instance edge](#instance-edge-data) input files.  
+  - <u>Source labels</u>: Three items separated by a `;`: (1) character to split existing source labels (e.g. `:` in `GO:1283834`); (2) label to use for subject node (e.g. `GO_`) ; (3) label to use for object node (e.g. `GO_`). If the existing label is correct, leave this blank. 
+  - <u>Data Type</u>: A label of `class` or `instance`, which is used to specify how the resource will be used when building the knowledge graph.    
+  - <u>Edge Relation</u>: An [Open Biomedical Ontology](http://www.obofoundry.org/) `property_class` that will be used as an edge between the nodes specified by the Edge Type.  
+  - <u>Subject URI</u>: A Universal Resource Identifier that will be connected to the subject node in the Edge Type.  
+  - <u>Object URI</u>: A Universal Resource Identifier that will be connected to the object node in the Edge Type.    
+  - <u>Row Splitter</u>: A character used to split input text into rows.     
+  - <u>Column Splitter</u>: A character used to split input text rows into columns.     
+  - <u>Column Indicies</u>: two column indicies separated by ';'.   
+  - <u>Identifier Maps</u>: A string which is used to indicate the type of process to use for mapping between different sources. There are two options for doing this: (1) Ontology dbXRef (e.g. `disease-dbxref-map`: `disease` is used as a key into the [ontology](#ontology-data) sources and `dbXref` is the method); (2) Pre-loaded Text file (e.g. `[string_entrez_map.txt](https://www.dropbox.com/s/yohnmhqvbtfca41/string_entrez_map.txt?dl=0)`).  
+  - <u>Evidence Criteria</u>: Three items separated by a `;` (e.g. `4;!=;IEA`): (1) the index to the column to filter on; (2) the operator to use when filtering; and (3) the value to filter by.   
+  - <u>Filter Criteria</u>: Three items separated by a `;`: Three items separated by a `;` (e.g. `7;==;9606`): (1) the index to the column to filter on; (2) the operator to use when filtering; and (3) the value to filter by.  
 
-Edge   Type | Source labels | Data Type | Relation | Subject URI | Object URI | File Splitter | Line Splitter | Columns | Identifier Maps | Evidence | Filter
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-chemical-gene|;MESH;ENTREZ|class|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|#|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
-chemical-go|:;MESH;GO:|class|RO_0003302|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
-chemical-pathway|-;CHEBI;R-HSA|class|RO_0000056|http://purl.obolibrary.org/obo/|https://reactome.org/content/detail/|n|t|0;1|None|4;!=;IEA|5;==;Homo sapiens
-chemical-disease|:;MESH;MESH:|class|RO_0002606|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|t|1;4|0:./resources/data_maps/chebi-mesh-map_MESH_CHEBI_MAP.txt1:disease-dbxref-map|5;!=;' '|None
-disease-gobp|:;MESH:;GO|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-map|None|None
-disease-gomf|:;MESH:;GO|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-mapf|None|None
-disease-gocc|:;MESH:;GO|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-map|None|None
-disease-phenotype|:; ;HP|class|RO_0002452|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|n|t|0;3|0:disease-dbxref-map|None|None
-gene-gene|.;ENTREZ;ENTREZ|instance|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|n|' '|0;1|0:./resources/data_maps/STRING_ENTREZ_MAP.txt;1:./resources/data_maps/STRING_ENTREZ_MAP.txt|2;>=;700|None
-gene-gobp|:;ENTREZ;GO|class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:ACC+ID-P_ENTREZGENEID|None|12;==;taxon:9606
-gene-gomf|:;ENTREZ;GO|class|RO_0000085|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:ACC+ID-P_ENTREZGENEID|None|12;==;taxon:9606
-gene-gocc|:;ENTREZ;GO|class|RO_0001025|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:ACC+ID-P_ENTREZGENEID|None|12;==;taxon:9606
-gene-phenotype|:;ENTREZ;HP|class|RO_0002200|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|n|t|0;3|None|None|None
-gene-pathway|-;ENTREZ;R-HSA|instance|RO_0000056|http://purl.uniprot.org/geneid/|https://reactome.org/content/detail/|n|t|0;1|0:ACC+ID-P_ENTREZGENEID|None|5;==;Homo sapiens
-pathway-disease|-;R-HSA;OMIM|instance|RO_0003302|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|n|t|1;0|1:disease-dbxref-map|None|None
-pathway-gobp|:;R-HSA;GO|class|BFO_0000051|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|!|t|5;4|None|None|12;==;taxon:9606
-pathway-gomf|:;R-HSA;GO|class|BFO_0000025|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|!|t|5;4|None|None|12;==;taxon:9606
-pathway-gocc|:;R-HSA;GO|class|BFO_0002180|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|!|t|5;4|None|None|12;==;taxon:9606
+<br>
+
+Edge Type | Source labels | Data Type | Edge Relation | Subject URI | Object URI | Row Splitter | Column Splitter | Column Indicies | Identifier Maps | Evidence Criteria | Filter Criteria
+-- | -- | :--: | -- | -- | -- | :--: | :--: | :--: | -- | -- | --
+chemical-gene|;MESH_;|class|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|#|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
+chemical-go|;MESH_;|class|RO_0003302|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
+chemical-pathway|-;CHEBI_;R-HSA-|class|RO_0000056|http://purl.obolibrary.org/obo/|https://reactome.org/content/detail/|n|t|0;1|None|4;!=;IEA|5;==;Homo sapiens
+chemical-disease|;MESH_;|class|RO_0002606|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt;1:disease-dbxref-map|5;!=;' '|None
+disease-gobp|;;|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-map|None|None
+disease-gomf|;;|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-mapf|None|None
+disease-gocc|;;|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-map|None|None
+disease-phenotype|;;|class|RO_0002452|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|n|t|0;3|0:disease-dbxref-map|None|None
+gene-gene|.;;|instance|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|n|' '|0;1|0:./resources/data_maps/STRING_ENTREZ_MAP.txt;1:./resources/data_maps/STRING_ENTREZ_MAP.txt|2;>=;700|None
+gene-gobp|;;|class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|6;!=;IEA|12;==;taxon:9606
+gene-gomf|;;|class|RO_0000085|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|6;!=;IEA|12;==;taxon:9606
+gene-gocc|;;|class|RO_0001025|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|6;!=;IEA|12;==;taxon:9606
+gene-phenotype|;;|class|RO_0002200|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|n|t|0;3|None|None|None
+gene-pathway|-;;R-HSA-|instance|RO_0000056|http://purl.uniprot.org/geneid/|https://reactome.org/content/detail/|n|t|0;1|0:./resources/edge_data/gene-go_goa_class_data.txt|None|5;==;Homo sapiens
+pathway-disease|;;|instance|RO_0003302|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|n|t|1;0|1:disease-dbxref-map|None|1;.startswith('R-HSA-');
+pathway-gobp|;R-HSA-;|class|BFO_0000051|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|!|t|5;4|None|None|12;==;taxon:9606
+pathway-gomf|;R-HSA-;|class|BFO_0000025|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|!|t|5;4|None|None|12;==;taxon:9606
+pathway-gocc|;R-HSA-;|class|BFO_0002180|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|!|t|5;4|None|None|12;==;taxon:9606
 
 <br>  
 
@@ -68,22 +82,22 @@ chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 
 Data Source | URL
 -- | --
-disease-phenotype | http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt
-gene-phenotype | http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_genes_to_phenotype.txt
-chemical-gene | http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz
-gene-gobp | http://geneontology.org/gene-associations/goa_human.gaf.gz
-gene-gomf | http://geneontology.org/gene-associations/goa_human.gaf.gz
-gene-gocc | http://geneontology.org/gene-associations/goa_human.gaf.gz
-pathway-gobp | https://reactome.org/download/current/gene_association.reactome.gz
-pathway-gomf | https://reactome.org/download/current/gene_association.reactome.gz
-pathway-gocc | https://reactome.org/download/current/gene_association.reactome.gz
-chemical-pathway | https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt
-chemical-disease | http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz
-disease-gobp | http://ctdbase.org/reports/CTD_Phenotype-Disease_biological_process_associations.csv.gz
-disease-gocc | http://ctdbase.org/reports/CTD_Phenotype-Disease_cellular_component_associations.csv.gz
-disease-gomf | http://ctdbase.org/reports/CTD_Phenotype-Disease_molecular_function_associations.csv.gz
-chemical-go | http://ctdbase.org/reports/CTD_pheno_term_ixns.csv.gz
-chebi-mesh-map | https://www.dropbox.com/GraduateSchool/PhD/LabWork/PheKnowLator/resources/data_map/MESH_CHEBI_MAP.txt  
+disease-phenotype, http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt
+gene-phenotype, http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_genes_to_phenotype.txt
+chemical-gene, http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz
+gene-gobp, http://geneontology.org/gene-associations/goa_human.gaf.gz
+gene-gomf, http://geneontology.org/gene-associations/goa_human.gaf.gz
+gene-gocc, http://geneontology.org/gene-associations/goa_human.gaf.gz
+pathway-gobp, https://reactome.org/download/current/gene_association.reactome.gz
+pathway-gomf, https://reactome.org/download/current/gene_association.reactome.gz
+pathway-gocc, https://reactome.org/download/current/gene_association.reactome.gz
+chemical-pathway, https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt
+chemical-disease, http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz
+disease-gobp, http://ctdbase.org/reports/CTD_Phenotype-Disease_biological_process_associations.csv.gz
+disease-gocc, http://ctdbase.org/reports/CTD_Phenotype-Disease_cellular_component_associations.csv.gz
+disease-gomf, http://ctdbase.org/reports/CTD_Phenotype-Disease_molecular_function_associations.csv.gz
+chemical-go, http://ctdbase.org/reports/CTD_pheno_term_ixns.csv.gz
+chebi-mesh-map, https://www.dropbox.com/GraduateSchool/PhD/LabWork/PheKnowLator/resources/data_map/MESH_CHEBI_MAP.txt  
 
 <br>  
 
@@ -98,9 +112,9 @@ chebi-mesh-map | https://www.dropbox.com/GraduateSchool/PhD/LabWork/PheKnowLator
 
 Data Source | URL
 -- | --
-gene-pathway | https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt
-pathway-disease | https://reactome.org/download/current/Reactome2OMIM.txt
-gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz
+gene-pathway, https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt
+pathway-disease, https://www.dropbox.com/s/0r32bn2ji4m6x6n/pathway-disease_reactome_instance_data.txt?dl=0
+gene-gene, https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz
 
 <br>  
 
