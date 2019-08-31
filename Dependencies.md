@@ -17,15 +17,15 @@ To successfully run the code included in this repository requires the preparatio
 
 Edge   Type | Source labels | Data Type | Relation | Subject URI | Object URI | File Splitter | Line Splitter | Columns | Identifier Maps | Evidence | Filter
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-chemical-gene|;MESH;ENTREZ|class|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|#|t|1;4|0:./resources/edge_data/chebi-mesh-map_MESH_CHEBI_MAP.txt|None|7;==;9606
-chemical-go|:;MESH;GO:|class|RO_0003302|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|1;4|0:./resources/edge_data/chebi-mesh-map_MESH_CHEBI_MAP.txt|None|7;==;9606
+chemical-gene|;MESH;ENTREZ|class|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|#|t|1;4|0:./resources/data_maps/chebi-mesh-map_MESH_CHEBI_MAP.txt|None|7;==;9606
+chemical-go|:;MESH;GO:|class|RO_0003302|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|1;4|0:./resources/data_maps/chebi-mesh-map_MESH_CHEBI_MAP.txt|None|7;==;9606
 chemical-pathway|-;CHEBI;R-HSA|class|RO_0000056|http://purl.obolibrary.org/obo/|https://reactome.org/content/detail/|n|t|0;1|None|4;!=;IEA|5;==;Homo sapiens
-chemical-disease|:;MESH;MESH:|class|RO_0002606|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|t|1;4|0:./resources/edge_data/chebi-mesh-map_MESH_CHEBI_MAP.txt;1:disease-dbxref-map|5;!=;' '|None
+chemical-disease|:;MESH;MESH:|class|RO_0002606|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|t|1;4|0:./resources/data_maps/chebi-mesh-map_MESH_CHEBI_MAP.txt1:disease-dbxref-map|5;!=;' '|None
 disease-gobp|:;MESH:;GO|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-map|None|None
 disease-gomf|:;MESH:;GO|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-mapf|None|None
 disease-gocc|:;MESH:;GO|class|RO_0002200|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|3;1|0:disease-dbxref-map|None|None
 disease-phenotype|:; ;HP|class|RO_0002452|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|n|t|0;3|0:disease-dbxref-map|None|None
-gene-gene|.;ENTREZ;ENTREZ|instance|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|n|' '|0;1|0:./resources/edge_data/protein-gene-map_string_instance_data.txt;1:./resources/edge_data/protein-gene-map_string_instance_data.txt|2;>=;700|None
+gene-gene|.;ENTREZ;ENTREZ|instance|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|n|' '|0;1|0:./resources/data_maps/protein-gene-map_string_instance_data.txt;1:./resources/edge_data/protein-gene-map_string_instance_data.txt|2;>=;700|None
 gene-gobp|:;ENTREZ;GO|class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:ACC+ID-P_ENTREZGENEID|None|12;==;taxon:9606
 gene-gomf|:;ENTREZ;GO|class|RO_0000085|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:ACC+ID-P_ENTREZGENEID|None|12;==;taxon:9606
 gene-gocc|:;ENTREZ;GO|class|RO_0001025|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:ACC+ID-P_ENTREZGENEID|None|12;==;taxon:9606
@@ -101,8 +101,6 @@ Data Source | URL
 gene-pathway | https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt
 pathway-disease | https://reactome.org/download/current/Reactome2OMIM.txt
 gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz
-protein-gene-map | https://string-db.org/mapping_files/entrez/human.entrez_2_string.2018.tsv.gz
-
 
 <br>  
 
