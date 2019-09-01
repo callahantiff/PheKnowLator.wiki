@@ -5,7 +5,7 @@
 **Collaborators:**   
 
 _Informatics Team_  
-[Sara Deakyne Davies](https://github.com/saradeakyne), [Michael G. Kahn](https://github.com/mgkahn), [Lawrence E. Hunter](https://github.com/LEHunter)
+[Bill Baumgartner](https://github.com/bill-baumgartner), [Sara Deakyne Davies](https://github.com/saradeakyne), [Michael G. Kahn](https://github.com/mgkahn), [Lawrence E. Hunter](https://github.com/LEHunter)
 
 _Clinical Team_  
 - Clinicians  
