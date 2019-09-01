@@ -41,7 +41,7 @@ To successfully run the code included in this repository requires the preparatio
 <br>
 
 Edge Type | Source labels | Data Type | Edge Relation | Subject URI | Object URI | Row Splitter | Column Splitter | Column Indicies | Identifier Maps | Evidence Criteria | Filter Criteria
--- | -- | :--: | -- | -- | -- | :--: | :--: | :--: | -- | -- | --
+:--: | -- | :--: | -- | -- | -- | :--: | :--: | :--: | -- | -- | --
 chemical-gene|;MESH_;|class-instance|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|#|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
 chemical-go|;MESH_;|class-class|RO_0003302|http://purl.obolibrary.org/obo/|http://purl.obolibrary.org/obo/|#|,|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
 chemical-pathway|-;CHEBI_;R-HSA-|class-instance|RO_0000056|http://purl.obolibrary.org/obo/|https://reactome.org/content/detail/|n|t|0;1|None|4;!=;IEA|5;==;Homo sapiens
@@ -73,7 +73,7 @@ pathway-gocc|REACTOME:;R-HSA-;|instance-class|BFO_0002180|https://reactome.org/c
 **File Format:** The program excepts this information to be stored as a `","` delimited file.
 
 Ontology | URL
--- | --
+:--: | --
 phenotype | http://purl.obolibrary.org/obo/hp.owl
 go | http://purl.obolibrary.org/obo/go.owl
 disease | http://purl.obolibrary.org/obo/doid.owl
@@ -92,23 +92,22 @@ chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 **File Format:** The program excepts this information to be stored as a `","` delimited file.
 
 Data Source | URL
--- | --
-disease-phenotype, http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt
-gene-phenotype, http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_genes_to_phenotype.txt
-chemical-gene, http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz
-gene-gobp, http://geneontology.org/gene-associations/goa_human.gaf.gz
-gene-gomf, http://geneontology.org/gene-associations/goa_human.gaf.gz
-gene-gocc, http://geneontology.org/gene-associations/goa_human.gaf.gz
-pathway-gobp, https://reactome.org/download/current/gene_association.reactome.gz
-pathway-gomf, https://reactome.org/download/current/gene_association.reactome.gz
-pathway-gocc, https://reactome.org/download/current/gene_association.reactome.gz
-chemical-pathway, https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt
-chemical-disease, http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz
-disease-gobp, http://ctdbase.org/reports/CTD_Phenotype-Disease_biological_process_associations.csv.gz
-disease-gocc, http://ctdbase.org/reports/CTD_Phenotype-Disease_cellular_component_associations.csv.gz
-disease-gomf, http://ctdbase.org/reports/CTD_Phenotype-Disease_molecular_function_associations.csv.gz
-chemical-go, http://ctdbase.org/reports/CTD_pheno_term_ixns.csv.gz
-chebi-mesh-map, https://www.dropbox.com/GraduateSchool/PhD/LabWork/PheKnowLator/resources/data_map/MESH_CHEBI_MAP.txt  
+:--: | --
+disease-phenotype | http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt
+gene-phenotype |  http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_genes_to_phenotype.txt
+chemical-gene | http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz
+gene-gobp | http://geneontology.org/gene-associations/goa_human.gaf.gz
+gene-gomf | http://geneontology.org/gene-associations/goa_human.gaf.gz
+gene-gocc | http://geneontology.org/gene-associations/goa_human.gaf.gz
+pathway-gobp | https://reactome.org/download/current/gene_association.reactome.gz
+pathway-gomf | https://reactome.org/download/current/gene_association.reactome.gz
+pathway-gocc | https://reactome.org/download/current/gene_association.reactome.gz
+chemical-pathway | https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt
+chemical-disease | http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz
+disease-gobp | http://ctdbase.org/reports/CTD_Phenotype-Disease_biological_process_associations.csv.gz
+disease-gocc | http://ctdbase.org/reports/CTD_Phenotype-Disease_cellular_component_associations.csv.gz
+disease-gomf | http://ctdbase.org/reports/CTD_Phenotype-Disease_molecular_function_associations.csv.gz
+chemical-go | http://ctdbase.org/reports/CTD_pheno_term_ixns.csv.gz
 
 <br>  
 
@@ -122,10 +121,10 @@ chebi-mesh-map, https://www.dropbox.com/GraduateSchool/PhD/LabWork/PheKnowLator/
 **File Format:** The program excepts this information to be stored as a `","` delimited file.
 
 Data Source | URL
--- | --
-gene-pathway, https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt
-pathway-disease, https://www.dropbox.com/s/0r32bn2ji4m6x6n/pathway-disease_reactome_instance_data.txt?dl=0
-gene-gene, https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz
+:--: | --
+gene-pathway | https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt
+pathway-disease | https://www.dropbox.com/s/0r32bn2ji4m6x6n/pathway-disease_reactome_instance_data.txt?dl=0
+gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz
 
 <br>  
 
