@@ -4,18 +4,15 @@
 
 **Collaborators:**   
 
-_Informatics Team_  
-[Bill Baumgartner](https://github.com/bill-baumgartner), [Sara Deakyne Davies](https://github.com/saradeakyne), [Michael G. Kahn](https://github.com/mgkahn), [Lawrence E. Hunter](https://github.com/LEHunter)
+_Translational Research Informatics Team_  
+[Bill Baumgartner](https://github.com/bill-baumgartner), [Ignacio Tripodi](https://github.com/ignaciot), [Adrianne L. Stefanski](https://github.com/stefanskial) 
 
 _Clinical Team_  
 - Clinicians  
-[Tellen D. Bennett](https://github.com/tdbennett), [Jordan Wyrwa](https://github.com/jwyrwa), [James A. Feinstein](https://github.com/jamesfeinstein), Blake Martin, Jessica Sinclair, [Amanda Van Matre](https://github.com/avanmatre), [Catherine Derington](https://github.com/deringtonc), [Emily Swenson](https://github.com/emswen), [Kelsey Andrews](https://github.com/kandrews11), Stanley J. Szefler  
+[Tellen D. Bennett](https://github.com/tdbennett), [Jordan Wyrwa](https://github.com/jwyrwa), [James A. Feinstein](https://github.com/jamesfeinstein), [Blake Martin ](https://www.linkedin.com/in/blake-martin-b5025711) 
 
 - Pharmacists  
-[Katy Trinkley](https://github.com/trinklek), [Catherine Derington](https://github.com/deringtonc), [Whitley Yi](https://github.com/WhitleyMcCall), Jessica Sinclair, and [Amanda Van Matre](https://github.com/avanmatre) 
-
-_Translational Research Team_  
-[Adrianne L. Stefanski](https://github.com/stefanskial), [Ignacio Tripodi](https://github.com/ignaciot)   
+[Katy Trinkley](https://github.com/trinklek), [Catherine Derington](https://github.com/deringtonc), [Whitley Yi](https://github.com/WhitleyMcCall), [Jessica Sinclair](https://www.linkedin.com/in/jessica-sinclair-a114985a)  
 
 ***
 
@@ -25,7 +22,10 @@ _Translational Research Team_
   - Requiring compliance to standards set forth by the World Wide Web Consortium.  
   - Facilitating the integration of heterogeneous data using explicit semantics.  
 
-**Objective:** Build a biomedical knowledge graph of human disease mechanisms. We worked with a PhD-level biologist to develop a knowledge representation that modeled molecular mechanisms underlying human disease.
+**Objective:** Build a biomedical knowledge graph that models molecular mechanisms of human disease.
+
+
+<img src="https://user-images.githubusercontent.com/8030363/65072515-46cc9580-d94e-11e9-9dfa-9926658b4a17.png" width="800" height="600">
 
 <br>
 
@@ -34,7 +34,7 @@ _Translational Research Team_
 #### Current Release    
 The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release. 
 - The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
-- Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0#generated-output)
+- Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0#generated-output)
 
 ***
 
