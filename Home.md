@@ -15,7 +15,7 @@ _Clinical Team_
 [Katy Trinkley](https://github.com/trinklek), [Catherine Derington](https://github.com/deringtonc), [Whitley Yi](https://github.com/WhitleyMcCall), Jessica Sinclair, and [Amanda Van Matre](https://github.com/avanmatre) 
 
 _Translational Research Team_  
-[Adrianne L. Stefanski](https://github.com/stefanskial)   
+[Adrianne L. Stefanski](https://github.com/stefanskial), [Ignacio Tripodi](https://github.com/ignaciot)   
 
 ***
 
@@ -39,4 +39,5 @@ The resulting knowledge graphs and molecular mechanism embeddings are free to do
 ***
 
 #### Publications  
-- We presented this work ([poster](https://www.dropbox.com/s/qrg7ibzmjtgr6pa/Callahan_Rocky%202017%20Poster.pdf?dl=0)) at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2018) held December 6-8th in Snowmass, Colorado.
+- We presented this work ([poster](https://www.dropbox.com/s/qrg7ibzmjtgr6pa/Callahan_Rocky%202017%20Poster.pdf?dl=0)) at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2018) held December 6-8th in Snowmass, Colorado.  
+- [Ignacio Tripodi](https://github.com/ignaciot) will present results from using PheKnowLator to help solve a toxicological mechanistic inference task (talk)[] at the 2019 meeting of [The American Society for Cellular and Computational Toxicology](https://www.ascctox.org/meetings) held September 24th-26th in Gaithersburg, Maryland.
