@@ -2,7 +2,7 @@
 
 ## Releases   
 * [v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#release-v100)    
-* [v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#release-v200)  
+* [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#release-v200)  
 
 <br>
 
