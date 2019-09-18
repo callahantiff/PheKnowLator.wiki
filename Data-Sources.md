@@ -8,7 +8,8 @@
 
 ***  
 ## Release v1.0.0  
-**Full Documentation:** [Release v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0)
+**Full Documentation:** [Release v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0)  
+**Rationale:** The ontologies and data sources used in this release were initially selected because they were used in a recent [knowledge graph](https://github.com/bio-ontology-research-group/walking-rdf-and-owl) constructed by Robert Hoehndorf's lab. We extended this work to include data from the [Comparative Toxicogenomics Database](https://ctdbase.org/) to allow for the incorporation of additional `chemical-entity` relations.
 ***  
 
 ### Gene Ontology     
@@ -89,7 +90,8 @@
 <br>  
 
 ## Release v2.0.0  
-**Full Documentation:** [Release v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)
+**Full Documentation:** [Release v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
+**Rationale:** The data sources utilized in this release include many of the sources used in the initial release, as well as some new data made available by the [Comparative Toxicogenomics Database](https://ctdbase.org/). The focus of this knowledge graph was also extended to include additional ontologies for the goal of being able to derive meaningful mappings between clinical codes and biological concepts. 
 ***  
 
 ### Gene Ontology     
