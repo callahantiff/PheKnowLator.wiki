@@ -10,7 +10,7 @@
     - [[Data Sources]]  
 - **Archived:**  
   - [[v1.0.0]]  
-    - [Data Sources]]   
+    - [[Data Sources]]   
 
 ## Enabling Reproducible Research  
 - [[Using GitHub as a Reproducible Research Platform]]  
