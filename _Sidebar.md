@@ -3,7 +3,7 @@
 - [[KG Construction]]   
 - [[Dependencies]] 
 
-## Releases 
+## Releases   
 - **Current:**
   - [[v2.0.0]]  
     - [[v2 Data Sources]]  
