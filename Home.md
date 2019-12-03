@@ -9,10 +9,10 @@ _Translational Research Informatics Team_
 
 _Clinical Team_  
 - Clinicians  
-[Tellen D. Bennett](https://github.com/tdbennett), [Jordan Wyrwa](https://github.com/jwyrwa), [James A. Feinstein](https://github.com/jamesfeinstein), [Blake Martin ](https://www.linkedin.com/in/blake-martin-b5025711) 
+[Tellen D. Bennett](https://github.com/tdbennett), [Jordan Wyrwa](https://github.com/jwyrwa)
 
 - Pharmacists  
-[Katy Trinkley](https://github.com/trinklek), [Catherine Derington](https://github.com/deringtonc), [Whitley Yi](https://github.com/WhitleyMcCall), [Jessica Sinclair](https://www.linkedin.com/in/jessica-sinclair-a114985a)  
+[Katy Trinkley](https://github.com/trinklek), [Jessica Sinclair](https://www.linkedin.com/in/jessica-sinclair-a114985a)  
 
 ***
 
