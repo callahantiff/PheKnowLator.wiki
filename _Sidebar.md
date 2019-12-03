@@ -1,7 +1,6 @@
 ## Project Information
 - [[Home]] 
 - [[KG Construction]]   
-- [[Data Sources]] 
 - [[Dependencies]] 
 
 ## Releases 
