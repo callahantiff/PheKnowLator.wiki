@@ -75,11 +75,7 @@
 
 <br>
 
-***
-
 [**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)    
-
-<br>  
 
 ___  
 ___
