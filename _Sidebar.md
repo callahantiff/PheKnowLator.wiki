@@ -1,5 +1,6 @@
 ## Project Information
-- [[Home]]  
+- [[Home]] 
+- [[KG Construction]]   
 - [[Data Sources]] 
 - [[Dependencies]] 
 
