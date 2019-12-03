@@ -1,9 +1,15 @@
-## Release v1.0.0 Knowledge Graph Data Sources  
+***  
+# Release v1.0.0 Knowledge Graph Data Sources  
 
 **Full Documentation:** [Release v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0)  
 **Rationale:** The ontologies and data sources used in this release were initially selected because they were used in a recent [knowledge graph](https://github.com/bio-ontology-research-group/walking-rdf-and-owl) constructed by Robert Hoehndorf's lab. We extended this work to include data from the [Comparative Toxicogenomics Database](https://ctdbase.org/) to allow for the incorporation of additional `chemical-entity` relations.  
 
+* [Ontologies](#ontologies)  
+* [Data Sources](#data-sources)  
+
 ***  
+
+## Ontologies  
 
 ### Gene Ontology     
 **Release:** `2018`; [`https://zenodo.org/record/2529950`](https://zenodo.org/record/2529950) **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
@@ -31,6 +37,11 @@
 > Schriml, L. M., Mitraka, E., Munro, J., Tauber, B., Schor, M., Nickle, L., Felix, V., Jeng, L., Bearer, C., Lichenstein, R., Bisordi, K., Campion, N., Hyman, B., Kurland, D., Oates, C.P., Kibbey, S., Sreekumar, P., Le, C., Giglio, M. Greene, C. (2018). Human Disease Ontology 2018 update: classification, content and workflow expansion. Nucleic acids research, 47(D1), D955–D962. doi:10.1093/nar/gky1032 [PMID:30407550](https://www.ncbi.nlm.nih.gov/pubmed/30407550)  
 
 <br>
+
+***  
+***  
+
+## Data Sources  
 
 ### Comparative Toxicogenomics Database  
 **Release:** `2018`    
