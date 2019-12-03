@@ -26,6 +26,8 @@ _Clinical Team_
 
 <br>
 
+Want the deets? See the [KG Construction](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction) Wiki page for details on how we use Python 🐍 to build our KGs.
+
 ***
 
 #### Current Release    
@@ -34,8 +36,6 @@ The resulting knowledge graphs and molecular mechanism embeddings are free to do
 - Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0#generated-output)
 
 ***  
-
-<br>
 
 #### Publications  
 - We presented this work ([poster](https://www.dropbox.com/s/qrg7ibzmjtgr6pa/Callahan_Rocky%202017%20Poster.pdf?dl=0)) at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2018) held December 6-8th in Snowmass, Colorado.  
