@@ -1,6 +1,7 @@
 ## Project Information
 - [[Home]] 
 - [[KG Construction]]   
+- [[Reasoner Evaluation]]  
 - [[Dependencies]] 
 
 ## Releases   
