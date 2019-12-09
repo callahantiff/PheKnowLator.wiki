@@ -53,6 +53,10 @@ A PhD-level biologist was consulted when developing our knowledge representation
 
 ###  Maps and Filtering Data
 Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to perform filtering.
+- Ensembl IDs
+- HPA tissue and cell types to an ontology  
+
+
 <br>  
 
 ***
@@ -65,28 +69,34 @@ The current system uses four documents as instructions for building the knowledg
 ***
 
 ### Download and process Ontology Data  
+For all ontologies, the full file that includes all imported ontologies is utilized.
+
+-Filtering the ontologies
 
 <br>  
 
 ***
 
 ### Download Other Data  
+Linked data resources.  
 
 <br>  
 
 ***
 
 ### Build Knowledge Graph  
+Building a normal and abnormal KG -- describe the process
 
 <br>  
 
 ***
 
 ### Close Knowledge Graph  
+Should link to the sub-page on the reasoners. Also point to where the KG can be downloaded from.
 
 <br>  
 
 ***
 
 ###  Create Mechanism Embeddings
-
+Link to the different types of methods explored for embedding the KG. Also point to where the KG embeddings can be downloaded from.
