@@ -45,7 +45,24 @@ This section is crafted to work like a guide and is intended to a more user frie
 ### Create Knowledge Representation  
 The first step to building a knowledge graph is to design the blueprint or knowledge representation. One of the most important tasks to creating the knowledge representation is to outline the node and edge data. Not only does this tell you how the knowledge graph is constructed, but it also provides information regarding the 
 
-A PhD-level biologist was consulted when developing our knowledge representation of the mechanisms underlying human disease.
+A PhD-level biologist was consulted when developing our knowledge representation <!-- (see [Figure 1](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0/figure-1-knowledge-representation) below) --> of the mechanisms underlying human disease. This representation contains a manual mapping of all possible combinations of the following six node types:  
+1. Humans Diseases   
+2. Human Phenotypes  
+3. Human Genes  
+4. Gene Ontology Concepts  
+    - Biological Processes  
+    - Molecular Functions 
+    - Cellular Components  
+5. Pathways  
+6. Chemicals 
+
+<!-- As shown in [Figure 1](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0/figure-1-knowledge-representation), the [Basic Formal Ontology](http://basic-formal-ontology.org/) and [Relation Ontology](https://github.com/oborel/obo-relations/) ontologies were then used to create edges between the node types.
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/8030363/65094681-3383ef00-d97b-11e9-989d-94b1c3ad73b8.png" width="800" height="500">
+
+#### Figure 1. Knowledge Representation -->
 
 <br>  
 
@@ -87,6 +104,18 @@ Linked data resources.
 ### Build Knowledge Graph  
 Building a normal and abnormal KG -- describe the process
 
+We built the knowledge graph built using the following steps:
+- **Merge Ontologies:** Merge ontologies using the [OWL Tools API](https://github.com/owlcollab/owltools/wiki)
+- **Express New Ontology Concept Annotations:** Create new ontology annotations by asserting a relation between the instance and an instance of the ontology class. For example to assert the following relations:  
+    > **[Morphine](https://www.ncbi.nlm.nih.gov/mesh/68009020)** -->  _[is substance that treats](https://www.ebi.ac.uk/ols/ontologies/ro/properties?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FRO_0002606)_ --> **[Migraine](https://hpo.jax.org/app/browse/term/HP:0002076)**
+    >
+    > We would need to create two new axioms:  
+    >  - _isSubstanceThatTreats(Morphine, x<sub>1</sub>)_  
+    >  - _instanceOf(x<sub>1</sub>, Migraine)_  
+
+    While the instance of the HP class Migraines can be treated as an anonymous node in the knowledge graph, we generate a new international resource identifier for each asserted instance.  
+
+
 <br>  
 
 ***
@@ -94,9 +123,31 @@ Building a normal and abnormal KG -- describe the process
 ### Close Knowledge Graph  
 Should link to the sub-page on the reasoners. Also point to where the KG can be downloaded from.
 
+- **Deductively Close Knowledge Graph:** The knowledge graph is deductively closed by using the OWL 2 EL reasoner, ELK via Protégé v5.1.1. ELK is able to classify instances and supports inferences over class hierarchies and object properties. inference over disjointness, intersection, and existential quantification (ontology class hierarchies).
+- **Generate Edge List:** The final step before exporting the edge list is to remove any nodes that are not biologically meaningful or would otherwise reduce the performance of machine learning algorithms and the algorithm used to generate embeddings.
+
 <br>  
 
 ***
 
 ###  Create Mechanism Embeddings
 Link to the different types of methods explored for embedding the KG. Also point to where the KG embeddings can be downloaded from.
+
+A [modified](https://github.com/bio-ontology-research-group/walking-rdf-and-owl) version of the [DeepWalk algorithm](https://github.com/xgfs/deepwalk-c) implemented in `C++` was implemented to generate molecular mechanism embeddings from the biomedical knowledge graph. Using this approach we generated two types of embeddings:  
+1. **Knowledge Graph - Not Closed:** The merged and cleaned knowledge graph with no additional inference.   
+2. **Knowledge Graph - Closed:** The merged and cleaned knowledge graph with deductive closure (as described above).  
+
+
+<br>
+
+A t-SNE plot of the dimensionality reduced mechanism embeddings is shown in [Figure 2]() below.  
+
+<img src="https://user-images.githubusercontent.com/8030363/65094864-0421b200-d97c-11e9-9421-bc1e0b1f709f.png" width="700" height="500">
+
+#### Figure 2. t-SNE Plot of Molecular Mechanisms
+
+<br>
+
+*** 
+
+
