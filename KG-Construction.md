@@ -93,6 +93,8 @@ Prior to generating the required input dependency documents, the first step is t
 ### Prepare Input Dependencies
 The current system uses four documents as instructions for building the knowledge graph. We call these instructions dependencies. We will briefly describe these dependencies here, but for more detailed information including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
 
+- Normal vs. Abnormal KGs
+
 <br>  
 
 ***
