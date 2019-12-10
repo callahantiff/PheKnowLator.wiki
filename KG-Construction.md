@@ -45,16 +45,28 @@ This section is crafted to work like a guide and is intended to a more user frie
 ### Create Knowledge Representation  
 The first step to building a knowledge graph is to design the blueprint or knowledge representation. One of the most important tasks to creating the knowledge representation is to outline the node and edge data. Not only does this tell you how the knowledge graph is constructed, but it also provides information regarding the 
 
-A PhD-level biologist was consulted when developing our knowledge representation <!-- (see [Figure 1](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0/figure-1-knowledge-representation) below) --> of the mechanisms underlying human disease. This representation contains a manual mapping of all possible combinations of the following six node types:  
-1. Humans Diseases   
-2. Human Phenotypes  
-3. Human Genes  
-4. Gene Ontology Concepts  
-    - Biological Processes  
-    - Molecular Functions 
-    - Cellular Components  
-5. Pathways  
-6. Chemicals 
+A PhD-level biologist was consulted when developing our knowledge representation <!-- (see [Figure 1](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0/figure-1-knowledge-representation) below) --> of the mechanisms underlying human disease. 
+
+The current representation contains the following node types:  
+* Diseases   
+* Phenotypes  
+* Transcripts
+* Genes  
+* Variants  
+* Proteins  
+* Anatomy Structures (i.e. blood, serum, tissues, and organs)  
+* Cell Types  
+* Gene Ontology Concepts  
+  - Biological Processes  
+  - Molecular Functions 
+  - Cellular Components  
+* Pathways  
+  - Complex  
+  - Reaction   
+* Chemicals 
+  - Cofactors  
+  - Catalysts  
+* Immunizations/Vaccines  
 
 <!-- As shown in [Figure 1](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0/figure-1-knowledge-representation), the [Basic Formal Ontology](http://basic-formal-ontology.org/) and [Relation Ontology](https://github.com/oborel/obo-relations/) ontologies were then used to create edges between the node types.
 
@@ -69,7 +81,7 @@ A PhD-level biologist was consulted when developing our knowledge representation
 ***
 
 ###  Maps and Filtering Data
-Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to perform filtering. The [`Creating_Mapping_Datas.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/Creating_Mapping_Datas.ipynb) file documents the different files that were created. 
+Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to perform filtering. The [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/Data_Preparation.ipynb) file documents the different files that were created. 
 - Ensembl IDs
 - HPA tissue and cell types to an ontology  
 
