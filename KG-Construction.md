@@ -137,15 +137,6 @@ A [modified](https://github.com/bio-ontology-research-group/walking-rdf-and-owl)
 1. **Knowledge Graph - Not Closed:** The merged and cleaned knowledge graph with no additional inference.   
 2. **Knowledge Graph - Closed:** The merged and cleaned knowledge graph with deductive closure (as described above).  
 
-
-<br>
-
-A t-SNE plot of the dimensionality reduced mechanism embeddings is shown in [Figure 2]() below.  
-
-<img src="https://user-images.githubusercontent.com/8030363/65094864-0421b200-d97c-11e9-9421-bc1e0b1f709f.png" width="700" height="500">
-
-#### Figure 2. t-SNE Plot of Molecular Mechanisms
-
 <br>
 
 *** 
