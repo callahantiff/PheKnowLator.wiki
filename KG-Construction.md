@@ -52,7 +52,7 @@ A PhD-level biologist was consulted when developing our knowledge representation
 ***
 
 ###  Maps and Filtering Data
-Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to perform filtering.
+Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to perform filtering. The [`Creating_Mapping_Datas.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/Creating_Mapping_Datas.ipynb) file documents the different files that were created. 
 - Ensembl IDs
 - HPA tissue and cell types to an ontology  
 
