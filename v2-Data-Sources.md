@@ -69,12 +69,14 @@
 <br>
 
 ### Protein Ontology    
-**Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/pro.owl)**   
+**Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
 **Homepage:** **[`https://proconsortium.org/`](https://proconsortium.org/)**  
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**    
+
+**Notes:** The ontology was filtered to only include human proteins using a list of of human proteins (the `Human Proteins for filtering PRO` file can be obtained from [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#uniprot-knowledgebase)).
 
 <br>  
 
@@ -85,7 +87,6 @@
 > Mungall CJ, Torniai C, Gkoutos GV, Lewis SE, Haendel MA. [Uberon, an integrative multi-species anatomy ontology](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5). Genome Biology. 2012;13(1):R5   
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**    
-**Notes:** To filter this ontology to included human anatomy, we removed all edges which dealt only with non-human anatomy. This was accomplished by using the `never_in_human` [taxon constraint](https://github.com/obophenotype/uberon/wiki/Taxon-constraints)
 
 <br>   
 
@@ -213,6 +214,7 @@
 - Original Data:  
   - [`Cofactor/Catalyst Data`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cgenes%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity)%2Cprotein%20names)  
   - [`Protein Coding Genes`](https://www.uniprot.org/uniprot/?query=keyword%3A%22Complete%20proteome%20%5BKW-0181%5D%22&fil=reviewed%3Ayes%20AND%20organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22%20AND%20proteome%3Aup000005640&columns=id%2Centry%20name%2Creviewed%2Cprotein%20names%2Cgenes%2Cproteome%2Cdatabase(GeneID)%2Cdatabase(Ensembl))  
+  - [`Human Proteins for filtering PRO`](https://www.uniprot.org/uniprot/?query=keyword%3A%22Complete%20proteome%20%5BKW-0181%5D%22%20AND%20organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cprotein%20names%2Cdatabase(PRO))
 
 - Generated Mapping Files:  
   - Protein-Cofactor relations: [`Protein_Cofactor.txt`](https://www.dropbox.com/s/ij9t89botd8nmmj/UNIPROT_PROTEIN_COFACTOR.txt?dl=0) 
