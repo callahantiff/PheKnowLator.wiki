@@ -311,7 +311,7 @@ Utilized Zooma to automatically the 208 unique tissues and cell types from Human
 
 ### Mapping Disease Identifiers
 **Release:** `2019-11-27`       
-**Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**     
+**Homepage:** **[`http://disease-ontology.org/`](http://disease-ontology.org/)**      
 **Citation:**  See [DOID](#human-disease-ontology) citation above   
    
 **Usage:**    
@@ -322,9 +322,26 @@ Created by retrieving the DbXrefs from the [DOID](#human-disease-ontology). See 
 - Original Data:  
   - [`DOID DbXref`](http://purl.obolibrary.org/obo/doid.owl)      
  
-
 <br>
 
+### Mapping Disease and Phenotype Identifiers
+**Release:** `v6.0`       
+**Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**      
+**Citation:** See [DisGeNET](#disgenet) citation above   
+   
+**Usage:**    
+- OMIM, ORPHA, UMLS ➞ DOID 
+- OMIM, ORPHA, UMLS ➞ HPO  
+
+**Files:**  
+- Original Data:  
+  - [`disease_mappings.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/disease_mappings.tsv.gz)    
+
+- Generated Mapping Files:   
+  - [`PHENOTPYE_HPO_MAP.txt`](https://www.dropbox.com/s/5ayl0c5qm7r4tdm/PHENOTYPE_HPO_MAP.txt?dl=0)    
+  - [`DISEASE_DOID_MAP.txt`](https://www.dropbox.com/s/q30ferujl7k574j/DISEASE_DOID_MAP.txt?dl=0)     
+ 
+<br>
 
 
 ***
