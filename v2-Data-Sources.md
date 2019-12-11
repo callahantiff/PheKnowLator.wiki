@@ -65,7 +65,6 @@
 
 **Files:**  
 - Disease-Phenotype relations: [`ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt`](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt)  
-- Gene-Phenotype relations: [`ALL_SOURCES_ALL_FREQUENCIES_genes_to_phenotype.txt`](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_genes_to_phenotype.txt)  
 
 <br>
 
@@ -137,13 +136,25 @@
 
 <br> 
 
+### DisGeNET  
+**Release:** `v6.0`   
+**Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**     
+**Citations:**    
+> Gene-disease association data retrieved from DisGeNET v6.0 ([http://www.disgenet.org/]((http://www.disgenet.org/)), Integrative Biomedical Informatics Group GRIB/IMIM/UPF. [December, 2019].
+>
+> Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
+  
+**Files:**  
+- Gene-Phenotype and Gene-Disease relations: [`curated_gene_disease_associations.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/curated_gene_disease_associations.tsv.gz)       
+
+<br>
+
 ### GeneMANIA  
 **Release:** `2017-03-14`   
 **Homepage:** **[`https://genemania.org/`](https://genemania.org/)**     
 **Citations:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
   
-
 **Files:**  
 - Gene-Gene relations: [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
 
