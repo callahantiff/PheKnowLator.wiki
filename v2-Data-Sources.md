@@ -74,10 +74,7 @@
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**   
-
-**File:**  
-- Protein ID Map: [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)  
+**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**    
 
 <br>  
 
@@ -281,8 +278,8 @@ Utilized Zooma to automatically the 208 unique tissues and cell types from Human
 
 **Files:**  
 - Original Data:  
-  - [`normal_tissue.tsv`](https://www.dropbox.com/s/kyp6hgwzg89uf9b/normal_tissue.tsv?dl=0)  
-  - [`rna_tissue_consensus.tsv`](https://www.dropbox.com/s/1zucuwv8z9n7lwg/rna_tissue_consensus.tsv?dl=0)  
+  - [`normal_tissue.tsv`](https://www.proteinatlas.org/download/normal_tissue.tsv.zip)  
+  - [`rna_tissue_consensus.tsv`](https://www.proteinatlas.org/download/rna_tissue_consensus.tsv.zip)  
 
 - Mapping Results:  
   - [`Zooma_Tissue_Cell_Mapping.csv`](https://www.dropbox.com/s/9xjhc7aygecmtnm/zooma_tissue_cell_mapping_04DEC2019.xlsx?dl=0v)    
@@ -301,7 +298,7 @@ Utilized Zooma to automatically the 208 unique tissues and cell types from Human
 
 **Files:**  
 - Original Data:  
-  - [`promapping.txt`](https://www.dropbox.com/s/wkfo7d1vkurar8f/promapping.txt?dl=0)    
+  - [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)    
 
 - Generated Mapping Files:   
   - [`UNIPROT_ACCESSION_PRO_MAP.txt`](https://www.dropbox.com/s/vm2i8jjh3aq8aso/UNIPROT_ACCESSION_PRO_MAP.txt?dl=0)   
