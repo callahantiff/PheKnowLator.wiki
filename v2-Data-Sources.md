@@ -211,13 +211,13 @@
 
 **Files:**  
 - Original Data:  
-  - Cofactor/Catalyst Data](https://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22)  
-  - [`Protein Coding Genes`](https://www.uniprot.org/uniprot/?query=keyword:%22Complete%20proteome%20[KW-0181]%22&fil=reviewed%3Ayes+AND+organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+proteome%3Aup000005640)  
+  - [`Cofactor/Catalyst Data`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cgenes%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity)%2Cprotein%20names)  
+  - [`Protein Coding Genes`](https://www.uniprot.org/uniprot/?query=keyword%3A%22Complete%20proteome%20%5BKW-0181%5D%22&fil=reviewed%3Ayes%20AND%20organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22%20AND%20proteome%3Aup000005640&columns=id%2Centry%20name%2Creviewed%2Cprotein%20names%2Cgenes%2Cproteome%2Cdatabase(GeneID)%2Cdatabase(Ensembl))  
 
 - Generated Mapping Files:  
-  - Protein-Cofactor relations: [Protein_Cofactor.txt](https://www.dropbox.com/s/ij9t89botd8nmmj/UNIPROT_PROTEIN_COFACTOR.txt?dl=0) 
-  - Protein-Catalyst relations: [Protein_Catalyst.txt](https://www.dropbox.com/s/pvopvs0iq8x3oq2/UNIPROT_PROTEIN_CATALYST.txt?dl=0) 
-  - Protein-Coding Gene relations: [Protein_Coding_Genes.txt](https://www.dropbox.com/s/hdoiedcoyj3wk4u/UNIPROT_PROTEIN_CODING_GENES.txt?dl=0) 
+  - Protein-Cofactor relations: [`Protein_Cofactor.txt`](https://www.dropbox.com/s/ij9t89botd8nmmj/UNIPROT_PROTEIN_COFACTOR.txt?dl=0) 
+  - Protein-Catalyst relations: [`Protein_Catalyst.txt`](https://www.dropbox.com/s/pvopvs0iq8x3oq2/UNIPROT_PROTEIN_CATALYST.txt?dl=0) 
+  - Protein-Coding Gene relations: [`Protein_Coding_Genes.txt`](https://www.dropbox.com/s/hdoiedcoyj3wk4u/UNIPROT_PROTEIN_CODING_GENES.txt?dl=0) 
 
 <br> 
 
