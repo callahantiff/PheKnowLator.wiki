@@ -1,6 +1,6 @@
 ***  
 
-# Building PheKnowLator   
+# Building PheKnowLator -- IN PROGRESS   
 On this page, we will describe why and how we built PheKnowLator (_"Phenotype Knowledge Translator"_). This page will include provide some background into the motivation for creating this knowledge graph, including some brief background on similar work. We will also provide an overview of the build process, including a short description of the technical dependencies. 
 
 * [Background + Motivation](#background-and-motivation)  
