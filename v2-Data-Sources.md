@@ -14,6 +14,9 @@
 ## Ontologies  
 
 ### Cell Ontology 
+
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70772087-b1645600-1d30-11ea-9a12-f683867d7c40.png">
+  
 **Release:** `2019-08-12` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/obophenotype/cell-ontology)**   
 **Citation:**  
@@ -83,7 +86,7 @@
 
 ### Protein Ontology 
 
-<img align="right" width="185" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770471-c2aa6400-1d2a-11ea-99d8-36a900be7e42.png">
+<img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770471-c2aa6400-1d2a-11ea-99d8-36a900be7e42.png">
 
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
 **Homepage:** **[`https://proconsortium.org/`](https://proconsortium.org/)**  
@@ -127,8 +130,7 @@
 
 <br>
 
-***  
-***  
+***   
 
 ## Data Sources  
 
