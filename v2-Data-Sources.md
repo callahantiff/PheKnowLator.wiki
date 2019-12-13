@@ -12,7 +12,8 @@
 ***  
 
 ## Ontologies  
-### Cell Ontology   
+
+### Cell Ontology 
 **Release:** `2019-08-12` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/obophenotype/cell-ontology)**   
 **Citation:**  
@@ -23,6 +24,9 @@
 <br>  
 
 ### ChEBI Ontology - Lite  
+
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770658-7a3f7600-1d2b-11ea-90dc-3967648ac75a.png">
+  
 **Release:** `2019-11-30` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
@@ -30,7 +34,10 @@
 
 <br>
 
-### Gene Ontology     
+### Gene Ontology    
+
+<img align="right" width="275" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770766-de623a00-1d2b-11ea-86eb-2f31e30f4495.png">
+   
 **Release:** `2019-09-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
 **Homepage:** **[`http://geneontology.org/`](http://geneontology.org/)**  
 **Citations:**   
@@ -45,7 +52,10 @@
 
 <br>
 
-### Human Disease Ontology    
+### Human Disease Ontology
+
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770872-67797100-1d2c-11ea-9b78-88bd46fd6cae.png">
+       
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/doid.owl)**   
 **Homepage:** **[`http://disease-ontology.org/`](http://disease-ontology.org/)**  
 **Citation:**  
@@ -55,7 +65,10 @@
 
 <br>
 
-### Human Phenotype Ontology    
+### Human Phenotype Ontology  
+
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771045-0736ff00-1d2d-11ea-8bad-79aa2014f077.png">
+         
 **Release:** `2019-06-16` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
 **Homepage:** **[`https://hpo.jax.org/`](https://hpo.jax.org/)**  
 **Citation:**  
@@ -68,7 +81,10 @@
 
 <br>
 
-### Protein Ontology    
+### Protein Ontology 
+
+<img align="right" width="185" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770471-c2aa6400-1d2a-11ea-99d8-36a900be7e42.png">
+
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
 **Homepage:** **[`https://proconsortium.org/`](https://proconsortium.org/)**  
 **Citation:**  
@@ -78,9 +94,15 @@
 
 **Notes:** The ontology was filtered to only include human proteins using a list of of human proteins (the `Human Proteins for filtering PRO` file can be obtained from [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#uniprot-knowledgebase)).
 
+**Files:**  
+- Generated human version of ontology: [`human_pro.owl`](https://www.dropbox.com/s/mzm3t52emubna5k/human_pro.owl?dl=0). Details on how this version of the ontology was generated can be found [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section.  
+
 <br>  
 
-### Uber-Anatomy Ontology    
+### Uber-Anatomy Ontology 
+
+<img align="right" width="125" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770970-c212cd00-1d2c-11ea-891b-eea82b298713.png">
+            
 **Release:** `2019-06-27` - **[`ontology download`](http://purl.obolibrary.org/obo/uberon/ext.owl)**   
 **Homepage:** **[`GitHub`](https://uberon.github.io/)**  
 **Citation:**  
@@ -90,7 +112,10 @@
 
 <br>   
 
-### Vaccine Ontology    
+### Vaccine Ontology  
+
+<img align="right" width="300" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771101-32215300-1d2d-11ea-9f13-9521db501116.png">
+           
 **Release:** `2019-08-12` - **[`ontology download`](https://github.com/vaccineontology/VO/blob/master/src/VO_merged.owl)**   
 **Homepage:** **[`http://www.violinet.org/vaccineontology/`](http://www.violinet.org/vaccineontology/)**   
 **Citations:**  
@@ -108,6 +133,9 @@
 ## Data Sources  
 
 ### ClinVar  
+
+<img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771177-672da580-1d2d-11ea-8451-5f19121ff9e8.jpeg">
+           
 **Release:** `2019-12-02`   
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/clinvar/`](https://www.ncbi.nlm.nih.gov/clinvar/)**     
 **Citations:**    
@@ -118,7 +146,10 @@
 
 <br> 
 
-### Comparative Toxicogenomics Database  
+### Comparative Toxicogenomics Database 
+
+<img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771224-917f6300-1d2d-11ea-9368-fa226afb18b6.png">
+            
 **Release:** `2019-12-04`   
 **Homepage:** **[`http://ctdbase.org/`](http://ctdbase.org/)**     
 **Citations:**    
@@ -135,6 +166,9 @@
 <br> 
 
 ### DisGeNET  
+
+<img align="right" width="300" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771485-7e20c780-1d2e-11ea-8ae0-e91a405030bd.png">
+            
 **Release:** `v6.0`   
 **Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**     
 **Citations:**    
@@ -147,7 +181,10 @@
 
 <br>
 
-### GeneMANIA  
+### GeneMANIA 
+
+<img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771518-9d1f5980-1d2e-11ea-9201-d5aade3fe376.png">
+             
 **Release:** `2017-03-14`   
 **Homepage:** **[`https://genemania.org/`](https://genemania.org/)**     
 **Citations:**    
@@ -159,6 +196,9 @@
 <br>
 
 ### Human Protein Atlas  
+
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771565-c344f980-1d2e-11ea-9425-77ffa83486a6.png">
+           
 **Release:** `HPA v19`; `Ensembl v92.38`  
 **Homepage:** **[`https://www.proteinatlas.org/`](https://www.proteinatlas.org/)**          
 **Citation:**  
@@ -171,7 +211,10 @@
 
 <br>
 
-### Reactome Pathway Database     
+### Reactome Pathway Database  
+
+<img align="right" width="225" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771647-13bc5700-1d2f-11ea-9302-592f00a10605.png">
+              
 **Release:** `2019`        
 **Homepage:** **[`https://reactome.org/`](https://reactome.org/)**     
 **Citation:**   
@@ -193,6 +236,9 @@
 <br>
 
 ### STRING Database  
+
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771659-220a7300-1d2f-11ea-9fcf-8862b60d22d6.png">
+           
 **Release:** `v11.0`  
 **Homepage:** **[`string-db.org`](https://string-db.org/)**      
 **Citation:**   
@@ -204,7 +250,10 @@
  
 <br>
 
-### Uniprot Knowledgebase  
+### Uniprot Knowledgebase 
+
+<img align="right" width="190" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771698-3ea6ab00-1d2f-11ea-932f-d0ee223388fa.png">
+            
 **Release:** `2019-09-01`  
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
 **Citation:**   
@@ -232,6 +281,9 @@ There were several other files that were needed to map identifier data or to fil
 ***
 
 ### Mapping MESH to ChEBI  
+
+<img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771819-c8567880-1d2f-11ea-9668-5b70ef5beff9.png">
+            
 **Release:** `2019-08-28` Manually created using the LOOM algorithm via the BioPortal REST API      
 **Homepage:** **[`BioPortal`](http://data.bioontology.org/documentation)**     
 **Citation:**  
@@ -270,6 +322,9 @@ There were several other files that were needed to map identifier data or to fil
 <br>
 
 ### Mapping Human Protein Atlas Tissues and Cell Types 
+
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771851-e91ece00-1d2f-11ea-821b-8d99ed9d228c.png">
+            
 **Release:** `2019-12-04` Created using ZOOMA v2.1.11-SNAPSHOT and with manual mapping      
 **Homepage:** **[`ZOOMA`](https://www.ebi.ac.uk/spot/zooma/#)**     
 **Citation:** See [HPA](#human-protein-atlas) citation above     
