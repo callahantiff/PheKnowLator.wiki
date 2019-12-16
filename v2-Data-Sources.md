@@ -109,7 +109,7 @@
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
 **Homepage:** **[`https://github.com/oborel/obo-relations/wiki`](https://github.com/oborel/obo-relations/)**  
 **Citation:**  
-> Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://www.nature.com/articles/nbt1346). Genome Biology. 2005;6(5):R46.   
+> Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-5-r46). Genome Biology. 2005;6(5):R46.   
 
 **Usage:** Utilizing this ontology to connect all data sources in knowledge graph.   
 
