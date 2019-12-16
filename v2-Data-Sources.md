@@ -95,12 +95,30 @@
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**    
 
-**Notes:** The ontology was filtered to only include human proteins using a list of of human proteins (the `Human Proteins for filtering PRO` file can be obtained from [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#uniprot-knowledgebase)).
+**Notes:** The ontology was filtered to only include human proteins using a list of of human proteins by generating a new human-only version of the ontology. Details on how this version of the ontology was generated can be found [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section. 
 
 **Files:**  
-- Generated human version of ontology: [`human_pro.owl`](https://www.dropbox.com/s/mzm3t52emubna5k/human_pro.owl?dl=0). Details on how this version of the ontology was generated can be found [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section.  
+- Generated human version of ontology: [`human_pro_closed.owl`](https://www.dropbox.com/s/xwnpfs0qdoc84mc/human_pro_closed.owl?dl=0)   
 
 <br>  
+
+### Relation Ontology 
+
+<img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70915703-90715e80-1fd7-11ea-89ae-b4f85535e198.png">
+
+**Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
+**Homepage:** **[`https://github.com/oborel/obo-relations/wiki`](https://github.com/oborel/obo-relations/)**  
+**Citation:**  
+> Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://www.nature.com/articles/nbt1346). Genome Biology. 2005;6(5):R46.   
+
+**Usage:** Utilizing this ontology to connect all data sources in knowledge graph.   
+
+**Notes:** The ontology was queried prior to building the knowledge graph to identify all relations and their inverse properties.  
+
+**Files:**  
+- Generated human version of ontology: [`human_pro.owl`](https://www.dropbox.com/s/mzm3t52emubna5k/human_pro.owl?dl=0)  
+
+<br>
 
 ### Uber-Anatomy Ontology 
 
