@@ -116,7 +116,7 @@
 **Notes:** The ontology was queried prior to building the knowledge graph to identify all relations and their inverse properties.  
 
 **Files:**  
-- Generated list of RO relations and inverse relations: [`PRO_Inverse_Relations.txt`](https://www.dropbox.com/s/osqk3c5cazncmni/PRO_Inverse_Relations.txt?dl=0)  
+- Generated list of RO relations and inverse relations: [`RO_INVERSE_RELATIONS.txt`](https://www.dropbox.com/s/osqk3c5cazncmni/RO_INVERSE_RELATIONS.txt?dl=0)  
 
 <br>
 
