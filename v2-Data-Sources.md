@@ -98,7 +98,9 @@
 **Notes:** The ontology was filtered to only include human proteins using a list of of human proteins by generating a new human-only version of the ontology. Details on how this version of the ontology was generated can be found [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section. 
 
 **Files:**  
-- Generated human version of ontology: [`human_pro_closed.owl`](https://www.dropbox.com/s/xwnpfs0qdoc84mc/human_pro_closed.owl?dl=0)   
+- Generated human version of ontology:  
+  - [`human_pro.owl`](https://www.dropbox.com/s/jw8jksgnqbcz9sm/human_pro.owl?dl=0)   
+  - [`human_pro_closed.owl`](https://www.dropbox.com/s/xwnpfs0qdoc84mc/human_pro_closed.owl?dl=0) - Closed with [hermit reasoner](http://www.hermit-reasoner.com/)     
 
 <br>  
 
