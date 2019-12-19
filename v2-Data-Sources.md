@@ -100,7 +100,7 @@
 **Files:**  
 - Generated human version of ontology:  
   - [`human_pro.owl`](https://www.dropbox.com/s/jw8jksgnqbcz9sm/human_pro.owl?dl=0)   
-  - [`human_pro_closed.owl`](https://www.dropbox.com/s/xwnpfs0qdoc84mc/human_pro_closed.owl?dl=0) - Closed with [hermit reasoner](http://www.hermit-reasoner.com/)     
+  - [`human_pro_closed.owl`](https://www.dropbox.com/s/6ux85agl95ja3wx/human_pro_closed.owl?dl=0) - Closed with [hermit reasoner](http://www.hermit-reasoner.com/)     
 
 <br>  
 
