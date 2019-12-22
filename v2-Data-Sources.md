@@ -9,13 +9,18 @@
 * [Data Sources](#data-sources)  
 * [Mapping and Filtering Data](#mapping-and-filtering-data)  
 
+<br>   
+
 ***  
 
-## Ontologies  
+## ONTOLOGIES  
 
-### Cell Ontology 
+*** 
+<br>  
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70772087-b1645600-1d30-11ea-9a12-f683867d7c40.png">
+
+## Cell Ontology 
   
 **Release:** `2019-08-12` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/obophenotype/cell-ontology)**   
@@ -26,9 +31,9 @@
 
 <br>  
 
-### ChEBI Ontology - Lite  
-
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770658-7a3f7600-1d2b-11ea-90dc-3967648ac75a.png">
+
+## ChEBI Ontology - Lite  
   
 **Release:** `2019-11-30` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
@@ -37,10 +42,10 @@
 
 <br>
 
-### Gene Ontology    
-
 <img align="right" width="275" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770766-de623a00-1d2b-11ea-86eb-2f31e30f4495.png">
    
+## Gene Ontology    
+
 **Release:** `2019-09-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
 **Homepage:** **[`http://geneontology.org/`](http://geneontology.org/)**  
 **Citations:**   
@@ -50,14 +55,13 @@
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](http://www.obofoundry.org/ontology/pr.html)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**        
 
-**File:**  
-- Human GO Annotations: [`goa_human.gaf.gz`](http://geneontology.org/gene-associations/goa_human.gaf.gz) 
+**Other Gene Ontology Data Used:** [`goa_human.gaf.gz`](http://geneontology.org/gene-associations/goa_human.gaf.gz) 
 
 <br>
 
-### Human Disease Ontology
-
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770872-67797100-1d2c-11ea-9b78-88bd46fd6cae.png">
+
+## Human Disease Ontology
        
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/doid.owl)**   
 **Homepage:** **[`http://disease-ontology.org/`](http://disease-ontology.org/)**  
@@ -68,9 +72,9 @@
 
 <br>
 
-### Human Phenotype Ontology  
-
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771045-0736ff00-1d2d-11ea-8bad-79aa2014f077.png">
+
+## Human Phenotype Ontology  
          
 **Release:** `2019-06-16` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
 **Homepage:** **[`https://hpo.jax.org/`](https://hpo.jax.org/)**  
@@ -79,14 +83,13 @@
    
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
 
-**Files:**  
-- Disease-Phenotype relations: [`ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt`](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt)  
+**Other Human Phenotype Ontology Data Used:** [`ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt`](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt)  
 
 <br>
 
-### Protein Ontology 
-
 <img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770471-c2aa6400-1d2a-11ea-99d8-36a900be7e42.png">
+
+## Protein Ontology 
 
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
 **Homepage:** **[`https://proconsortium.org/`](https://proconsortium.org/)**  
@@ -97,16 +100,13 @@
 
 **Notes:** The ontology was filtered to only include human proteins using a list of of human proteins by generating a new human-only version of the ontology. Details on how this version of the ontology was generated can be found [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section. 
 
-**Files:**  
-- Generated human version of ontology:  
-  - [`human_pro.owl`](https://www.dropbox.com/s/jw8jksgnqbcz9sm/human_pro.owl?dl=0)   
-  - [`human_pro_closed.owl`](https://www.dropbox.com/s/6ux85agl95ja3wx/human_pro_closed.owl?dl=0) - Closed with [hermit reasoner](http://www.hermit-reasoner.com/)     
+**Generated Human Versions of Protein Ontology:** [`human_pro.owl`](https://www.dropbox.com/s/jw8jksgnqbcz9sm/human_pro.owl?dl=0); [`human_pro_closed.owl`](https://www.dropbox.com/s/6ux85agl95ja3wx/human_pro_closed.owl?dl=0) (closed with [hermit reasoner](http://www.hermit-reasoner.com/))     
 
 <br>  
 
-### Relation Ontology 
-
 <img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70915703-90715e80-1fd7-11ea-89ae-b4f85535e198.png">
+
+## Relation Ontology 
 
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
 **Homepage:** **[`https://github.com/oborel/obo-relations/wiki`](https://github.com/oborel/obo-relations/)**  
@@ -117,14 +117,13 @@
 
 **Notes:** The ontology was queried prior to building the knowledge graph to identify all relations and their inverse properties.  
 
-**Files:**  
-- Generated list of RO relations and inverse relations: [`RO_INVERSE_RELATIONS.txt`](https://www.dropbox.com/s/osqk3c5cazncmni/RO_INVERSE_RELATIONS.txt?dl=0)  
+**Generated RO Data:** [`RO_INVERSE_RELATIONS.txt`](https://www.dropbox.com/s/osqk3c5cazncmni/RO_INVERSE_RELATIONS.txt?dl=0)  
 
 <br>
 
-### Uber-Anatomy Ontology 
-
 <img align="right" width="125" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770970-c212cd00-1d2c-11ea-891b-eea82b298713.png">
+
+## Uber-Anatomy Ontology 
             
 **Release:** `2019-06-27` - **[`ontology download`](http://purl.obolibrary.org/obo/uberon/ext.owl)**   
 **Homepage:** **[`GitHub`](https://uberon.github.io/)**  
@@ -135,9 +134,9 @@
 
 <br>   
 
-### Vaccine Ontology  
-
 <img align="right" width="300" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771101-32215300-1d2d-11ea-9f13-9521db501116.png">
+
+## Vaccine Ontology  
            
 **Release:** `2019-08-12` - **[`ontology download`](https://github.com/vaccineontology/VO/blob/master/src/VO_merged.owl)**   
 **Homepage:** **[`http://www.violinet.org/vaccineontology/`](http://www.violinet.org/vaccineontology/)**   
@@ -148,29 +147,31 @@
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**    
 
-<br>
+<br>   
 
-***   
+***  
 
-## Data Sources  
+## DATA SOURCES 
 
-### ClinVar  
+*** 
+<br>   
 
 <img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771177-672da580-1d2d-11ea-8451-5f19121ff9e8.jpeg">
+
+## ClinVar  
            
 **Release:** `2019-12-02`   
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/clinvar/`](https://www.ncbi.nlm.nih.gov/clinvar/)**     
 **Citations:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7   
 
-**Files:**  
-- Variant-Gene relations: [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
+**Downloaded Data:** [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
 
 <br> 
 
-### Comparative Toxicogenomics Database 
-
 <img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771224-917f6300-1d2d-11ea-9368-fa226afb18b6.png">
+
+## Comparative Toxicogenomics Database 
             
 **Release:** `2019-12-04`   
 **Homepage:** **[`http://ctdbase.org/`](http://ctdbase.org/)**     
@@ -179,7 +180,7 @@
 >
 > Davis AP, Grondin CJ, Johnson RJ, Sciaky D, McMorran R, Wiegers J, Wiegers TC, Mattingly CJ. [The comparative toxicogenomics database: update 2019](https://academic.oup.com/nar/article-abstract/47/D1/D948/5106145). Nucleic Acids Research. 2018;47(D1):D948-54   
 
-**Files:**  
+**Downloaded Data:**  
 - Chemical-Gene relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
 - Chemical-GO relations: [`CTD_pheno_term_ixns.csv.gz`](http://ctdbase.org/reports/CTD_pheno_term_ixns.csv.gz)         
 - Chemical-Disease relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
@@ -187,9 +188,9 @@
 
 <br> 
 
-### DisGeNET  
-
 <img align="right" width="300" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771485-7e20c780-1d2e-11ea-8ae0-e91a405030bd.png">
+
+## DisGeNET  
             
 **Release:** `v6.0`   
 **Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**     
@@ -198,44 +199,61 @@
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Files:**  
-- Gene-Phenotype and Gene-Disease relations: [`curated_gene_disease_associations.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/curated_gene_disease_associations.tsv.gz)       
+**Downloaded Data:** [`curated_gene_disease_associations.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/curated_gene_disease_associations.tsv.gz)       
 
 <br>
 
-### GeneMANIA 
-
 <img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771518-9d1f5980-1d2e-11ea-9201-d5aade3fe376.png">
+
+## GeneMANIA 
              
 **Release:** `2017-03-14`   
 **Homepage:** **[`https://genemania.org/`](https://genemania.org/)**     
 **Citations:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
   
-**Files:**  
-- Gene-Gene relations: [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
+**Downloaded Data:** [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
 
 <br>
 
-### Human Protein Atlas  
-
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771565-c344f980-1d2e-11ea-9425-77ffa83486a6.png">
+
+## Human Protein Atlas  
            
 **Release:** `HPA v19`; `Ensembl v92.38`  
 **Homepage:** **[`https://www.proteinatlas.org/`](https://www.proteinatlas.org/)**          
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Files:**  
-- Original Data:  
-  - Normal tissue data: [`normal_tissue.tsv.zip`](https://www.proteinatlas.org/download/normal_tissue.tsv.zip)  
-  - RNA Consensus Tissue Gene Data: [`rna_tissue_consensus.tsv.zip`](https://www.proteinatlas.org/download/rna_tissue_consensus.tsv.zip)
+**Downloaded Data:**   
+  - Normal Human Tissue Transcription Profiles: [`normal_tissue.tsv.zip`](https://www.proteinatlas.org/download/normal_tissue.tsv.zip)  
+  - HPA, GTEx and FANTOM5 Consensus Transcription Profiles: [`rna_tissue_consensus.tsv.zip`](https://www.proteinatlas.org/download/rna_tissue_consensus.tsv.zip)
 
 <br>
 
-### Reactome Pathway Database  
+<img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71196432-4db8bc00-224d-11ea-8751-563caaffe8a9.png">
+
+## NCBI Gene  
+            
+**Release:** `2019-12-18`       
+**Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
+**Citation:**  
+>Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
+   
+**Usage:**    
+Parsing NCBI Gene data to obtain `gene - encodes for - protein` relations. Additionally, this data is used to obtain labels and descriptions for Ensembl transcript IDs and Entrez gene IDs. Labels extracted from this file are added into other data files in this list including:  
+  - [`ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/8n1isqytlz2z1g6/ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=0)  
+  - [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/crghjh2we5v7pws/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=0)  
+
+**Files:**  
+- Downloaded Data: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)  
+- Generated Data: [`NCBI_GENE_Protein_Coding_Genes.txt`](https://www.dropbox.com/s/hdoiedcoyj3wk4u/UNIPROT_PROTEIN_CODING_GENES.txt?dl=0)           
+
+<br>
 
 <img align="right" width="225" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771647-13bc5700-1d2f-11ea-9302-592f00a10605.png">
+
+## Reactome Pathway Database  
               
 **Release:** `2019`        
 **Homepage:** **[`https://reactome.org/`](https://reactome.org/)**     
@@ -243,38 +261,36 @@
 > Fabregat A, Jupe S, Matthews L, Sidiropoulos K, Gillespie M, Garapati P, Haw R, Jassal B, Korninger F, May B, Milacic M. [The reactome pathway knowledgebase](https://academic.oup.com/nar/article-abstract/46/D1/D649/4626770). Nucleic Acids Research. 2017;46(D1):D649-55  
 
 **Files:**  
-- Original Data:  
+- Downloaded Data:  
   - Complex Data: [`ComplexParticipantsPubMedIdentifiers_human.txt`](https://reactome.org/download/current/ComplexParticipantsPubMedIdentifiers_human.txt)
   - Protein-Reaction relations: [`UniProt2ReactomeReactions.txt`](https://reactome.org/download/current/UniProt2ReactomeReactions.txt)
   - Protein-Pathway relations: [`UniProt2Reactome_All_Levels.txt`](https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt)  
   - Pathway-GO relations: [`gene_association.reactome`](https://reactome.org/download/current/gene_association.reactome)  
   - Chemical-Pathway relations: [`ChEBI2Reactome_All_Levels.txt`](https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt)   
 
-- Generated Mapping Files:  
+- Generated Data:  
   - Protein-Complex relations: [`REACTOME_PROTEIN_COMPLEX.txt`](https://www.dropbox.com/s/7meu0cdz1mrnsz7/REACTOME_PROTEIN_COMPLEX.txt?dl=0)  
   - Complex-Complex relations: [`REACTOME_COMPLEX_COMPLEX.txt`](https://www.dropbox.com/s/sojaq8u3hwfw4jz/REACTOME_COMPLEX_COMPLEX.txt?dl=0)  
   - Chemical-Complex relations: [`REACTOME_CHEMICAL_COMPLEX.txt`](https://www.dropbox.com/s/qoetjt0vfy6qb3y/REACTOME_CHEMICAL_COMPLEX.txt?dl=0)  
 
 <br>
 
-### STRING Database  
-
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771659-220a7300-1d2f-11ea-9fcf-8862b60d22d6.png">
+
+## STRING Database  
            
 **Release:** `v11.0`  
 **Homepage:** **[`string-db.org`](https://string-db.org/)**      
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13     
 
-**File:**  
-- Original Data:  
-  - Protein-Protein relations: [`9606.protein.links.v10.5.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
+**Downloaded Data:** [`9606.protein.links.v10.5.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
  
 <br>
 
-### Uniprot Knowledgebase 
-
 <img align="right" width="190" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771698-3ea6ab00-1d2f-11ea-932f-d0ee223388fa.png">
+
+## Uniprot Knowledgebase 
             
 **Release:** `2019-09-01`  
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
@@ -282,29 +298,25 @@
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
 **Files:**  
-- Original Data:  
-  - [`Cofactor/Catalyst Data`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cgenes%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity)%2Cprotein%20names)  
-  - [`Protein Coding Genes`](https://www.uniprot.org/uniprot/?query=keyword%3A%22Complete%20proteome%20%5BKW-0181%5D%22&fil=reviewed%3Ayes%20AND%20organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22%20AND%20proteome%3Aup000005640&columns=id%2Centry%20name%2Creviewed%2Cprotein%20names%2Cgenes%2Cproteome%2Cdatabase(GeneID)%2Cdatabase(Ensembl))  
-  - [`Human Proteins for filtering PRO`](https://www.uniprot.org/uniprot/?query=keyword%3A%22Complete%20proteome%20%5BKW-0181%5D%22%20AND%20organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cprotein%20names%2Cdatabase(PRO))
+- Downloaded Data: [`Cofactor/Catalyst Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(PRO)%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity))   
+- Generated Data:  
+  - Protein-Cofactor relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://www.dropbox.com/s/ij9t89botd8nmmj/UNIPROT_PROTEIN_COFACTOR.txt?dl=0) 
+  - Protein-Catalyst relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://www.dropbox.com/s/pvopvs0iq8x3oq2/UNIPROT_PROTEIN_CATALYST.txt?dl=0) 
 
-- Generated Mapping Files:  
-  - Protein-Cofactor relations: [`Protein_Cofactor.txt`](https://www.dropbox.com/s/ij9t89botd8nmmj/UNIPROT_PROTEIN_COFACTOR.txt?dl=0) 
-  - Protein-Catalyst relations: [`Protein_Catalyst.txt`](https://www.dropbox.com/s/pvopvs0iq8x3oq2/UNIPROT_PROTEIN_CATALYST.txt?dl=0) 
-  - Protein-Coding Gene relations: [`Protein_Coding_Genes.txt`](https://www.dropbox.com/s/hdoiedcoyj3wk4u/UNIPROT_PROTEIN_CODING_GENES.txt?dl=0) 
-
-<br> 
+<br>   
 
 ***  
-***  
 
-## Mapping and Filtering Data  
-There were several other files that were needed to map identifier data or to filter the ontologies and data files. Those resources are described below.    
+## MAPPING AND FILTERING DATA 
+There were several other files that were needed to map identifier data or to filter the ontologies and data files. Those resources are described below.  
 
-***
+*** 
+<br>  
 
-### Mapping MESH to ChEBI  
 
 <img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771819-c8567880-1d2f-11ea-9668-5b70ef5beff9.png">
+
+## Mapping MESH to ChEBI  
             
 **Release:** `2019-08-28` Manually created using the LOOM algorithm via the BioPortal REST API      
 **Homepage:** **[`BioPortal`](http://data.bioontology.org/documentation)**     
@@ -317,11 +329,11 @@ There were several other files that were needed to map identifier data or to fil
 - Gene Ensembl IDs ➞ Transcript Ensembl IDs
 - Gene Ensembl IDs ➞ Gene IDs  
 
-**File:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=0)  
+**Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=0)  
 
 <br>
 
-### Mapping Transcript, Protein, and Gene Identifiers  
+## Mapping Transcript, Protein, and Gene Identifiers  
 **Release:** `2019-11-13`  
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**     
 **Citation:** See [Uniprot](#uniprot-knowledgebase) citation above   
@@ -332,10 +344,8 @@ There were several other files that were needed to map identifier data or to fil
 - Protein Ensembl IDs ➞ Uniprot Protein Accession   
 
 **Files:** 
-- Original Data:  
-  - Protein Identifier Mappings: [`HUMAN_9606_idmapping_selected.tab.gz`](ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/by_organism/HUMAN_9606_idmapping_selected.tab.gz)    
-
-- Generated Mapping Files:  
+- Downloaded Data: [`HUMAN_9606_idmapping_selected.tab.gz`](ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/by_organism/HUMAN_9606_idmapping_selected.tab.gz)    
+- Generated Mapping Data:  
   - [`ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/8n1isqytlz2z1g6/ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=0)  
   - [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/crghjh2we5v7pws/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=0)  
   - [`ENSEMBL_GENE_UNIPROT_ACCESSION_MAP.txt`](https://www.dropbox.com/s/cue9xgyaquf7hwk/ENSEMBL_GENE_UNIPROT_ACCESSION_MAP.txt?dl=0)   
@@ -343,9 +353,9 @@ There were several other files that were needed to map identifier data or to fil
 
 <br>
 
-### Mapping Human Protein Atlas Tissues and Cell Types 
-
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771851-e91ece00-1d2f-11ea-821b-8d99ed9d228c.png">
+
+## Mapping Human Protein Atlas Tissues and Cell Types 
             
 **Release:** `2019-12-04` Created using ZOOMA v2.1.11-SNAPSHOT and with manual mapping      
 **Homepage:** **[`ZOOMA`](https://www.ebi.ac.uk/spot/zooma/#)**     
@@ -356,51 +366,29 @@ Utilized Zooma to automatically the 208 unique tissues and cell types from Human
 - Cell types ➞ Cell Ontology  
 
 **Files:**  
-- Original Data:  
-  - [`normal_tissue.tsv`](https://www.proteinatlas.org/download/normal_tissue.tsv.zip)  
-  - [`rna_tissue_consensus.tsv`](https://www.proteinatlas.org/download/rna_tissue_consensus.tsv.zip)  
-
-- Mapping Results:  
-  - [`Zooma_Tissue_Cell_Mapping.csv`](https://www.dropbox.com/s/9xjhc7aygecmtnm/zooma_tissue_cell_mapping_04DEC2019.xlsx?dl=0v)    
-
-- Generated Mapping File:  
-  - HPA Tissue and Cell Type Mappings to [CL](#cell-ontology)+[UBERON](#uber-anatomy-ontology): [`HPA_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/dsh1x88u6251w76/HPA_TISSUE_CELL_MAP.txt?dl=0)   
+- Downloaded Data:  
+  - Normal Human Tissue Transcription Profiles: [`normal_tissue.tsv`](https://www.proteinatlas.org/download/normal_tissue.tsv.zip)  
+  - HPA, GTEx and FANTOM5 Consensus Transcription Profiles: [`rna_tissue_consensus.tsv`](https://www.proteinatlas.org/download/rna_tissue_consensus.tsv.zip)  
+- Mapping Results: [`Zooma_Tissue_Cell_Mapping.csv`](https://www.dropbox.com/s/9xjhc7aygecmtnm/zooma_tissue_cell_mapping_04DEC2019.xlsx?dl=0v)    
+- Generated Mapping Data: [`HPA_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/dsh1x88u6251w76/HPA_TISSUE_CELL_MAP.txt?dl=0)   
 
 <br>
 
-### Mapping Protein Identifiers
+## Mapping Protein Identifiers
 **Release:** `2019-09-23`       
 **Homepage:** **[`https://proconsortium.org`](https://proconsortium.org/download/current/)**     
 **Citation:** See [PRO](#protein-ontology) citation above      
-**Usage:**    
-- Uniprot Protein Accession IDs ➞ PRO IDs  
+**Usage:** Uniprot Protein Accession IDs ➞ Protein Ontology IDs  
 
 **Files:**  
-- Original Data:  
-  - [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)    
-
-- Generated Mapping Files:   
+- Downloaded Data: [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)    
+- Generated Mapping Data:   
   - [`UNIPROT_ACCESSION_PRO_MAP.txt`](https://www.dropbox.com/s/vm2i8jjh3aq8aso/UNIPROT_ACCESSION_PRO_MAP.txt?dl=0)   
-  - [`ENSEMBL_PROTEIN_PRO_MAP.txt`](https://www.dropbox.com/s/3rt17t81yqjuc62/ENSEMBL_PROTEIN_PRO_MAP.txt?dl=0)   
-
-<br>
-
-### Mapping Disease Identifiers
-**Release:** `2019-11-27`       
-**Homepage:** **[`http://disease-ontology.org/`](http://disease-ontology.org/)**      
-**Citation:**  See [DOID](#human-disease-ontology) citation above   
-   
-**Usage:**    
-Created by retrieving the DbXrefs from the [DOID](#human-disease-ontology). See the `queries_ontologies()` function in the [`EdgeDictionary.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/EdgeDictionary.py) script.
-- OMIM, ORPHA, UMLS ➞ DOID  
-
-**Files:**  
-- Original Data:  
-  - [`DOID DbXref`](http://purl.obolibrary.org/obo/doid.owl)      
+  - [`ENSEMBL_PROTEIN_PRO_MAP.txt`](https://www.dropbox.com/s/3rt17t81yqjuc62/ENSEMBL_PROTEIN_PRO_MAP.txt?dl=0)      
  
 <br>
 
-### Mapping Disease and Phenotype Identifiers
+## Mapping Disease and Phenotype Identifiers
 **Release:** `v6.0`       
 **Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**      
 **Citation:** See [DisGeNET](#disgenet) citation above   
@@ -410,15 +398,13 @@ Created by retrieving the DbXrefs from the [DOID](#human-disease-ontology). See 
 - OMIM, ORPHA, UMLS ➞ HPO  
 
 **Files:**  
-- Original Data:  
-  - [`disease_mappings.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/disease_mappings.tsv.gz)    
+- Downloaded Data: [`disease_mappings.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/disease_mappings.tsv.gz)    
 
-- Generated Mapping Files:   
+- Generated Mapping Data:   
   - [`PHENOTPYE_HPO_MAP.txt`](https://www.dropbox.com/s/5ayl0c5qm7r4tdm/PHENOTYPE_HPO_MAP.txt?dl=0)    
   - [`DISEASE_DOID_MAP.txt`](https://www.dropbox.com/s/q30ferujl7k574j/DISEASE_DOID_MAP.txt?dl=0)     
  
 <br>
-
 
 ***
 
