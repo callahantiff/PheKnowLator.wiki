@@ -28,6 +28,8 @@
 
 **Notes:** The Uber-Anatomy Ontology imports the full version of the Cell Ontology. This system utilizes that version of the ontology, but because we choose the version that imports the cell Ontology, we also acknowledge it here. We utilized the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](http://www.obofoundry.org/ontology/pr.html)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`GO`](http://geneontology.org/)**.    
 
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
+
 <br>  
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770658-7a3f7600-1d2b-11ea-90dc-3967648ac75a.png">
@@ -38,6 +40,8 @@
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br>
 
@@ -56,6 +60,8 @@
 
 **Other Gene Ontology Data Used:** [`goa_human.gaf.gz`](http://geneontology.org/gene-associations/goa_human.gaf.gz) 
 
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
+
 <br>
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770872-67797100-1d2c-11ea-9b78-88bd46fd6cae.png">
@@ -68,6 +74,8 @@
 > Schriml LM, Mitraka E, Munro J, Tauber B, Schor M, Nickle L, Felix V, Jeng L, Bearer C, Lichenstein R, Bisordi K. [Human Disease Ontology 2018 update: classification, content and workflow expansion](https://academic.oup.com/nar/article-abstract/47/D1/D955/5165342). Nucleic Acids Research. 2018;47(D1):D955-62   
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`HPO`](https://hpo.jax.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**    
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br>
 
@@ -83,6 +91,8 @@
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
 
 **Other Human Phenotype Ontology Data Used:** [`ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt`](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt)  
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br>
 
@@ -102,6 +112,8 @@
 **Generated Human Versions of Protein Ontology:** [`human_pro.owl`](https://www.dropbox.com/s/jw8jksgnqbcz9sm/human_pro.owl?dl=0); [`human_pro_closed.owl`](https://www.dropbox.com/s/6ux85agl95ja3wx/human_pro_closed.owl?dl=0) (closed with [hermit reasoner](http://www.hermit-reasoner.com/))    
 **Other Human Phenotype Ontology Data Used:** [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)    
 
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
+
 <br>  
 
 <img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70915703-90715e80-1fd7-11ea-89ae-b4f85535e198.png">
@@ -119,6 +131,8 @@
 
 **Generated RO Data:** [`RO_INVERSE_RELATIONS.txt`](https://www.dropbox.com/s/osqk3c5cazncmni/RO_INVERSE_RELATIONS.txt?dl=0)  
 
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
+
 <br>
 
 <img align="right" width="125" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770970-c212cd00-1d2c-11ea-891b-eea82b298713.png">
@@ -131,6 +145,8 @@
 > Mungall CJ, Torniai C, Gkoutos GV, Lewis SE, Haendel MA. [Uberon, an integrative multi-species anatomy ontology](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5). Genome Biology. 2012;13(1):R5   
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**    
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br>   
 
@@ -146,6 +162,8 @@
 > Xiang Z, Todd T, Ku KP, Kovacic BL, Larson CB, Chen F, Hodges AP, Tian Y, Olenzek EA, Zhao B, Colby LA. [VIOLIN: vaccine investigation and online information network](https://academic.oup.com/nar/article-abstract/36/suppl_1/D923/2505793). Nucleic Acids Research. 2007;36(suppl_1):D923-8   
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**    
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br>   
 
@@ -171,6 +189,8 @@
 
 **Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=0)  
 
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
+
 <br>
 
 <img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771177-672da580-1d2d-11ea-8451-5f19121ff9e8.jpeg">
@@ -185,6 +205,8 @@
 **Usage:** This data was used to create variant-gene relations in the knowledge graph.     
 
 **Downloaded Data:** [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br> 
 
@@ -206,6 +228,8 @@
 - Chemical-GO Relations: [`CTD_pheno_term_ixns.csv.gz`](http://ctdbase.org/reports/CTD_pheno_term_ixns.csv.gz)         
 - Chemical-Disease Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
 - Gene-Pathway relations: [`CTD_genes_pathways.tsv.gz`](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz)  
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br> 
 
@@ -233,6 +257,8 @@
   - Disease Identifier Mapping: [`PHENOTPYE_HPO_MAP.txt`](https://www.dropbox.com/s/5ayl0c5qm7r4tdm/PHENOTYPE_HPO_MAP.txt?dl=0)    
   - Phenotype Identifier Mapping: [`DISEASE_DOID_MAP.txt`](https://www.dropbox.com/s/q30ferujl7k574j/DISEASE_DOID_MAP.txt?dl=0)      
 
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
+
 <br>
 
 <img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771518-9d1f5980-1d2e-11ea-9201-d5aade3fe376.png">
@@ -247,6 +273,8 @@
 **Usage:** This data was used to create human gene-gene interactions in the knowledge graph.   
   
 **Downloaded Data:** [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br>
 
@@ -270,6 +298,8 @@
 
 - Generated Mapping Data: [`HPA_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/dsh1x88u6251w76/HPA_TISSUE_CELL_MAP.txt?dl=0)  
 
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
+
 <br>
 
 <img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71196432-4db8bc00-224d-11ea-8751-563caaffe8a9.png">
@@ -287,6 +317,8 @@
 
 **Files:**  
 - Downloaded Data: Human Gene Information: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)           
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
 <br>
 
@@ -314,6 +346,8 @@
   - Complex-Complex Relations: [`REACTOME_COMPLEX_COMPLEX.txt`](https://www.dropbox.com/s/sojaq8u3hwfw4jz/REACTOME_COMPLEX_COMPLEX.txt?dl=0)  
   - Chemical-Complex Relations: [`REACTOME_CHEMICAL_COMPLEX.txt`](https://www.dropbox.com/s/qoetjt0vfy6qb3y/REACTOME_CHEMICAL_COMPLEX.txt?dl=0)  
 
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
+
 <br>
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771659-220a7300-1d2f-11ea-9fcf-8862b60d22d6.png">
@@ -328,6 +362,8 @@
 **Usage:** This data was used to create human protein-protein interactions in the knowledge graph.    
 
 **Downloaded Data:** [`9606.protein.links.v10.5.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
+
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
  
 <br>
 
@@ -359,13 +395,11 @@
   - Ensembl Gene-Ensembl Transcript Identifier Mapping: [`ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/8n1isqytlz2z1g6/ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=0)  
   - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/crghjh2we5v7pws/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=0)  
   - Ensembl Gene-Uniprot Accession Identifier Mapping: [`ENSEMBL_GENE_UNIPROT_ACCESSION_MAP.txt`](https://www.dropbox.com/s/cue9xgyaquf7hwk/ENSEMBL_GENE_UNIPROT_ACCESSION_MAP.txt?dl=0)   
-  - Ensembl Protein-Uniprot Accession Identifier Mapping: [`ENSEMBL_PROTEIN_UNIPROT_ACCESSION_MAP.txt`](https://www.dropbox.com/s/tqmd254jodmonpp/ENSEMBL_PROTEIN_UNIPROT_ACCESSION_MAP.txt?dl=0)   
-
-<br>   
-
-***        
+  - Ensembl Protein-Uniprot Accession Identifier Mapping: [`ENSEMBL_PROTEIN_UNIPROT_ACCESSION_MAP.txt`](https://www.dropbox.com/s/tqmd254jodmonpp/ENSEMBL_PROTEIN_UNIPROT_ACCESSION_MAP.txt?dl=0)            
 
 [**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)    
+
+<br>  
 
 ***
 
