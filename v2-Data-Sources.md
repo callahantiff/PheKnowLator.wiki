@@ -247,7 +247,7 @@
 **Files:**  
 - Downloaded Data:  
   - Normal Human Tissue Transcription Profiles: [`normal_tissue.tsv`](https://www.proteinatlas.org/download/normal_tissue.tsv.zip)  
-  - HPA, GTEx and FANTOM5 Consensus Transcription Profiles: [`rna_tissue_consensus.tsv`](https://www.proteinatlas.org/download/rna_tissue_consensus.tsv.zip)  
+  - Consensus Transcription Profiles: [`rna_tissue_consensus.tsv`](https://www.proteinatlas.org/download/rna_tissue_consensus.tsv.zip)  
 
 - Mapping Results: [`Zooma_Tissue_Cell_Mapping.csv`](https://www.dropbox.com/s/9xjhc7aygecmtnm/zooma_tissue_cell_mapping_04DEC2019.xlsx?dl=0v)    
 
