@@ -156,6 +156,23 @@
 *** 
 <br>   
 
+<img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771819-c8567880-1d2f-11ea-9668-5b70ef5beff9.png">
+
+## BioPortal: Mapping MESH Identifiers to ChEBI Identifiers  
+            
+**Release:** `2019-08-28` Manually created using the LOOM algorithm via the BioPortal REST API      
+**Homepage:** **[`BioPortal`](http://data.bioontology.org/documentation)**     
+**Citation:**  
+> BioPortal. [Lexical OWL Ontology Matcher (LOOM)](https://www.bioontology.org/wiki/LOOM)  
+>
+>Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
+    
+**Usage:** To obtain mappings between MeSH identifiers and ChEBI identifiers. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/development/scripts/python/NCBO_rest_api.py) script.    
+
+**Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=0)  
+
+<br>
+
 <img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771177-672da580-1d2d-11ea-8451-5f19121ff9e8.jpeg">
 
 ## ClinVar  
@@ -345,23 +362,6 @@
   - Ensembl Protein-Uniprot Accession Identifier Mapping: [`ENSEMBL_PROTEIN_UNIPROT_ACCESSION_MAP.txt`](https://www.dropbox.com/s/tqmd254jodmonpp/ENSEMBL_PROTEIN_UNIPROT_ACCESSION_MAP.txt?dl=0)   
 
 <br>   
-
-<img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771819-c8567880-1d2f-11ea-9668-5b70ef5beff9.png">
-
-## Mapping MESH Identifiers to ChEBI Identifiers  
-            
-**Release:** `2019-08-28` Manually created using the LOOM algorithm via the BioPortal REST API      
-**Homepage:** **[`BioPortal`](http://data.bioontology.org/documentation)**     
-**Citation:**  
-> BioPortal. [Lexical OWL Ontology Matcher (LOOM)](https://www.bioontology.org/wiki/LOOM)  
->
->Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
-    
-**Usage:** To obtain mappings between MeSH identifiers and ChEBI identifiers. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/development/scripts/python/NCBO_rest_api.py) script.    
-
-**Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=0)  
-
-<br>
 
 ***        
 
