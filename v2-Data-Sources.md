@@ -2,7 +2,8 @@
 
 # Release V2.0.0 Knowledge Graph Data Sources  
 
-**Full Documentation:** [Release v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
+**Full Documentation:** **[`Release v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)**    
+
 **Rationale:** The goal of this build was to create a knowledge graph that represented human disease mechanisms and included the central dogma. The data sources utilized in this release include many of the sources used in the initial release, as well as some new data made available by the [Comparative Toxicogenomics Database](https://ctdbase.org/) and experimental data from the [Human Protein Atlas](https://www.proteinatlas.org/). 
 
 * [Ontologies](#ontologies)  
@@ -26,7 +27,7 @@
 **Citation:**  
 > Bard J, Rhee SY, Ashburner M. [An ontology for cell types](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-2-r21). Genome Biology. 2005;6(2):R21 
 
-**Notes:** The Uber-Anatomy Ontology imports the full version of the Cell Ontology. This system utilizes that version of the ontology, but because we choose the version that imports the cell Ontology, we also acknowledge it here. We utilized the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](http://www.obofoundry.org/ontology/pr.html)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`GO`](http://geneontology.org/)**.    
+**Usage:** The Uber-Anatomy Ontology imports the full version of the Cell Ontology. This system utilizes that version of the ontology, but because we choose the version that imports the Cell Ontology, we also acknowledge it here. We utilized the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`GO`](http://geneontology.org/)**    
 
 [**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#releases)   
 
@@ -56,7 +57,7 @@
 > 
 > The Gene Ontology Consortium. [The Gene Ontology Resource: 20 years and still GOing strong](https://academic.oup.com/nar/article/47/D1/D330/5160994). Nucleic Acids Research. 2018;47(D1):D330-8
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](http://www.obofoundry.org/ontology/pr.html)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**        
+**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**        
 
 **Other Gene Ontology Data Used:** [`goa_human.gaf.gz`](http://geneontology.org/gene-associations/goa_human.gaf.gz) 
 
@@ -121,7 +122,7 @@
 ## Relation Ontology 
 
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
-**Homepage:** **[`https://github.com/oborel/obo-relations/wiki`](https://github.com/oborel/obo-relations/)**  
+**Homepage:** **[`GitHub`](https://github.com/oborel/obo-relations/)**  
 **Citation:**  
 > Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-5-r46). Genome Biology. 2005;6(5):R46.   
 
@@ -185,7 +186,7 @@
 >
 >Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
     
-**Usage:** To obtain mappings between MeSH identifiers and ChEBI identifiers. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/development/scripts/python/NCBO_rest_api.py) script.    
+**Usage:** To obtain mappings between MeSH identifiers and ChEBI identifiers. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/NCBO_rest_api.py) script.    
 
 **Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=0)  
 
@@ -197,7 +198,7 @@
 
 ## ClinVar  
            
-**Release:** `2019-12-02`   
+**Release:** `2019-12-20`   
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/clinvar/`](https://www.ncbi.nlm.nih.gov/clinvar/)**     
 **Citations:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
@@ -240,7 +241,7 @@
 **Release:** `v6.0`   
 **Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**     
 **Citations:**    
-> Gene-disease association data retrieved from DisGeNET v6.0 ([http://www.disgenet.org/]((http://www.disgenet.org/)), Integrative Biomedical Informatics Group GRIB/IMIM/UPF. [December, 2019].
+> Gene-disease association data retrieved from DisGeNET v6.0 ([http://www.disgenet.org/](http://www.disgenet.org/)), Integrative Biomedical Informatics Group GRIB/IMIM/UPF. [December, 2019].
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
@@ -306,7 +307,7 @@
 
 ## NCBI Gene  
             
-**Release:** `2019-12-18`       
+**Release:** `2019-12-23`       
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
