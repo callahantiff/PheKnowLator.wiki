@@ -86,7 +86,7 @@ The current build ([v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2
 ***
 
 ###  Maps and Filtering Data
-Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to perform filtering. The [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/Data_Preparation.ipynb) file documents the different files that were created. 
+Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to perform filtering. The [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) file documents the different files that were created. 
 
 <br>  
 
