@@ -31,7 +31,7 @@
 
 **Usage:** The Uber-Anatomy Ontology imports the full version of the Cell Ontology. This system utilizes that version of the ontology, but because we choose the version that imports the Cell Ontology, we also acknowledge it here. We utilized the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`GO`](http://geneontology.org/)**    
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)   
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)   
 
 <br>  
 
@@ -44,7 +44,7 @@
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)      
 
 <br>
 
@@ -63,7 +63,7 @@
 
 **Other Gene Ontology Data Used:** [`goa_human.gaf.gz`](http://geneontology.org/gene-associations/goa_human.gaf.gz) 
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)   
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
 <br>
 
@@ -78,7 +78,7 @@
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`HPO`](https://hpo.jax.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**    
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)  
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
 <br>
 
@@ -95,7 +95,7 @@
 
 **Other Human Phenotype Ontology Data Used:** [`ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt`](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt)  
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources) 
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
 <br>
 
@@ -115,7 +115,7 @@
 **Generated Human Versions of Protein Ontology:** [`human_pro.owl`](https://www.dropbox.com/s/jw8jksgnqbcz9sm/human_pro.owl?dl=0); [`human_pro_closed.owl`](https://www.dropbox.com/s/6ux85agl95ja3wx/human_pro_closed.owl?dl=0) (closed with [hermit reasoner](http://www.hermit-reasoner.com/))    
 **Other Human Phenotype Ontology Data Used:** [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)    
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
 <br>  
 
@@ -134,7 +134,7 @@
 
 **Generated RO Data:** [`RO_INVERSE_RELATIONS.txt`](https://www.dropbox.com/s/osqk3c5cazncmni/RO_INVERSE_RELATIONS.txt?dl=0)  
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
 <br>
 
@@ -149,7 +149,7 @@
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**    
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
 <br>   
 
@@ -166,7 +166,7 @@
 
 **Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**    
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)   
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
 <br>   
 
@@ -192,7 +192,7 @@
 
 **Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=0)  
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
 <br>
 
@@ -209,7 +209,7 @@
 
 **Downloaded Data:** [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
 <br> 
 
@@ -232,7 +232,7 @@
 - Chemical-Disease Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
 - Gene-Pathway relations: [`CTD_genes_pathways.tsv.gz`](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz)  
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
 <br> 
 
@@ -260,7 +260,7 @@
   - Disease Identifier Mapping: [`PHENOTPYE_HPO_MAP.txt`](https://www.dropbox.com/s/5ayl0c5qm7r4tdm/PHENOTYPE_HPO_MAP.txt?dl=0)    
   - Phenotype Identifier Mapping: [`DISEASE_DOID_MAP.txt`](https://www.dropbox.com/s/q30ferujl7k574j/DISEASE_DOID_MAP.txt?dl=0)      
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
 <br>
 
@@ -277,7 +277,7 @@
   
 **Downloaded Data:** [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
 <br>
 
@@ -301,7 +301,7 @@
 
 - Generated Mapping Data: [`HPA_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/dsh1x88u6251w76/HPA_TISSUE_CELL_MAP.txt?dl=0)  
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)   
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
 <br>
 
@@ -321,7 +321,7 @@
 **Files:**  
 - Downloaded Data: Human Gene Information: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)           
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
 <br>
 
@@ -349,7 +349,7 @@
   - Complex-Complex Relations: [`REACTOME_COMPLEX_COMPLEX.txt`](https://www.dropbox.com/s/sojaq8u3hwfw4jz/REACTOME_COMPLEX_COMPLEX.txt?dl=0)  
   - Chemical-Complex Relations: [`REACTOME_CHEMICAL_COMPLEX.txt`](https://www.dropbox.com/s/qoetjt0vfy6qb3y/REACTOME_CHEMICAL_COMPLEX.txt?dl=0)  
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
 <br>
 
@@ -366,7 +366,7 @@
 
 **Downloaded Data:** [`9606.protein.links.v10.5.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)          
  
 <br>
 
@@ -400,7 +400,7 @@
   - Ensembl Gene-Uniprot Accession Identifier Mapping: [`ENSEMBL_GENE_UNIPROT_ACCESSION_MAP.txt`](https://www.dropbox.com/s/cue9xgyaquf7hwk/ENSEMBL_GENE_UNIPROT_ACCESSION_MAP.txt?dl=0)   
   - Ensembl Protein-Uniprot Accession Identifier Mapping: [`ENSEMBL_PROTEIN_UNIPROT_ACCESSION_MAP.txt`](https://www.dropbox.com/s/tqmd254jodmonpp/ENSEMBL_PROTEIN_UNIPROT_ACCESSION_MAP.txt?dl=0)            
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/#release-v200-knowledge-graph-data-sources)    
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
 <br>  
 
