@@ -157,7 +157,7 @@
 
 ## Vaccine Ontology  
            
-**Release:** `2019-08-12` - **[`ontology download`](https://github.com/vaccineontology/VO/blob/master/src/VO_merged.owl)**   
+**Release:** `2019-08-12` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
 **Homepage:** **[`http://www.violinet.org/vaccineontology/`](http://www.violinet.org/vaccineontology/)**   
 **Citations:**  
 > He Y, Racz R, Sayers S, Lin Y, Todd T, Hur J, Li X, Patel M, Zhao B, Chung M, Ostrow J. [Updates on the web-based VIOLIN vaccine database and analysis system](https://academic.oup.com/nar/article-abstract/42/D1/D1124/1053128). Nucleic Acids Research. 2013;42(D1):D1124-32  
