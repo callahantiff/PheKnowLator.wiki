@@ -38,7 +38,7 @@ The first step to building a knowledge graph is to design the blueprint or knowl
 
 <br>
 
-<img src="https://user-images.githubusercontent.com/8030363/71141680-32f53180-21d2-11ea-97b7-8131a6fca2e9.png" width="800" height="500">
+<img src="https://user-images.githubusercontent.com/8030363/71141680-32f53180-21d2-11ea-97b7-8131a6fca2e9.png" width="700" height="400">
 
 <br><br>   
 
