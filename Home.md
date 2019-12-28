@@ -17,7 +17,7 @@
 
 **Translational Research Informatics Team** 
 
-<img width="220" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547964-476cc300-2964-11ea-91af-f5a0fc301ac7.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547960-37ed7a00-2964-11ea-914e-958e3547c627.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547956-1f7d5f80-2964-11ea-9cb9-142bb71dc091.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547919-ac73e900-2963-11ea-9f49-b66e6343e836.png">  
+<img width="200" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548083-49d01c80-2966-11ea-9659-a8e8e75ff43d.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548070-0ecde900-2966-11ea-8d5d-3ab1ea3539a3.png"> | <img width="185" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548075-26a56d00-2966-11ea-8984-5008b9d69261.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548091-76843400-2966-11ea-9c44-5b0787f91c26.png">  
 :--: | :--: | :--: | :--:  
 [Bill Baumgartner](https://github.com/bill-baumgartner)   |   [Ignacio Tripodi](https://github.com/ignaciot)   |   [Adrianne L. Stefanski](https://github.com/stefanskial)  |   [Jordan Wyrwa](https://github.com/jwyrwa)    
 
@@ -25,7 +25,7 @@
 
 **Research Mentors**   
 
-<img width="140" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547984-99ade400-2964-11ea-9c3b-8b4c986517b8.png"> | <img width="160" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547993-c3ffa180-2964-11ea-9b51-b26d8f3cee4f.png"> | <img width="195" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547999-d4178100-2964-11ea-917e-291dd0c8dfed.png"> 
+<img width="150" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548092-856ae680-2966-11ea-9176-42256afbad51.png"> | <img width="160" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548103-a59aa580-2966-11ea-815b-c87dd6f28924.png"> | <img width="160" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548105-b0553a80-2966-11ea-95c5-b062588af06a.png"> 
 :--: | :--: | :--:  
 [Larry Hunter](https://github.com/LEHunter) | [Michael Kahn](https://github.com/mgkahn) | [Tell Bennett](https://github.com/tdbennett)     
 
