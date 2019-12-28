@@ -21,18 +21,15 @@
 :--: | :--: | :--: | :--:  
 [Bill Baumgartner](https://github.com/bill-baumgartner)   |   [Ignacio Tripodi](https://github.com/ignaciot)   |   [Adrianne L. Stefanski](https://github.com/stefanskial)  |   [Jordan Wyrwa](https://github.com/jwyrwa)    
 
-<br><br><br>
-
-**Research Mentors** 
 <br>
-<img width="500" align="left" alt="Screen Shot 2019-12-28 at 10 51 15" src="https://user-images.githubusercontent.com/8030363/71547846-6ff3bd80-2962-11ea-9644-66ccc71aa4d0.png"> 
 
-<br><br><br><br><br><br><br><br>
- 
-[Michael Kahn](https://github.com/mgkahn)   |   [Larry Hunter](https://github.com/LEHunter)    |   [Tell Bennett](https://github.com/tdbennett)    
-:--: | :--: | :--:    
+**Research Mentors**   
 
-<br><br><br>
+<img width="185" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547984-99ade400-2964-11ea-9c3b-8b4c986517b8.png"> | <img width="205" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547993-c3ffa180-2964-11ea-9b51-b26d8f3cee4f.png"> | <img width="230" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71547999-d4178100-2964-11ea-917e-291dd0c8dfed.png"> 
+:--: | :--: | :--:  
+[Larry Hunter](https://github.com/LEHunter) | [Michael Kahn](https://github.com/mgkahn) | [Tell Bennett](https://github.com/tdbennett)     
+
+<br>
 
 ***
 ### Current Release ⚙  
