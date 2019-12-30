@@ -94,7 +94,7 @@ All ontology data sources listed in [`ontology_source_list.txt`](https://github.
 ***
 
 ### Download Other Data  
-All non-ontology data sources listed in the [`abnormal_class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/abnormal_class_source_list.txt) and [`abnormal_instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/abnormal_instance_source_list.txt) files and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a directory.   
+All non-ontology data sources listed in the [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt) and [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt) files and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a directory.   
 
 <br>  
 
