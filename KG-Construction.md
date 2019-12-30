@@ -25,8 +25,7 @@ The [`main.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/main
 * [Prepare Input Dependencies](#prepare-input-dependencies)  
 * [Download and process Ontology Data](#download-and-process-ontology-data)  
 * [Download Other Data](#download-other-data)  
-* [Build Knowledge Graph](#build-knowledge-graph)  
-* [Close Knowledge Graph](#close-knowledge-graph)  
+* [Build Knowledge Graph](#build-knowledge-graph)   
 * [Create Mechanism Embeddings](#create-mechanism-embeddings)  
 
 <br>  
@@ -47,39 +46,17 @@ In this figure, the color of the square represents the data type: yellow (_class
 <br> 
 
 The figure above contains the following edge types:  
-- **Phenotypes-Genes:** The [Human Phenotype Ontology (HP)](http://purl.obolibrary.org/obo/hp.owl) provides  [phenotype-Entrez gene annotations](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastStableBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_genes_to_phenotype.txt) that map 6,651 HP concepts to 120,288 Entrez genes.  
-- **Phenotypes-Diseases:** The \[Human Phenotype Ontology (HP)](http://purl.obolibrary.org/obo/hp.owl) provides [HP-DOID-Gene annotations](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastStableBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt) that map 5,438 HP concepts to 43,817 DOID concepts.  
-- **Biological processes, Molecular Functions, and Cellular Locations-Genes:** The [Gene Ontology (GO)](http://purl.obolibrary.org/obo/go.owl) provides [GO-Gene annotations](http://geneontology.org/gene-associations/goa_human.gaf.gz) that map 17,505 GO concepts to 265,002 Entrez genes.  
-- **Biological processes, Molecular Functions, and Cellular Locations-Pathways:** The [Reactome](https://reactome.org/) provides [GO-Gene links]((https://reactome.org/download/current/gene_association.reactome) that map 17,906 pathways to 1,910 biological processes, molecular functions, and cellular locations.  
-- **Chemicals-Genes:** The [Comparative Toxicogenomics Database (CTD)](http://ctdbase.org/) provides [Chemical-pathway links](http://ctdbase.org/reports/CTD_chem_pathways_enriched.tsv.gz) that map 8,886 MESH concepts to 711,043 Reactome pathways.  
-- **Chemicals-Genes:** The [CTD](http://ctdbase.org/) provides [Chemical-Gene links]((http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz) that map 8,881 MESH concepts 410,379 Entrez genes.  
-- **Chemicals-Diseases:** The [CTD](http://ctdbase.org/) provides [Chemical-Disease links](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz) that map 14,238 MESH concepts 1,216,900 DOID concepts.  
-- **Genes-Genes:** The [STRING Database](https://string-db.org/) provides [Gene-Gene links]((https://stringdb-static.org/download/protein.links.v10.5/9606.protein.links.v10.5.txt.gz) that results in 594,100 mappings. When generating these mappings, only the inferred protein-protein relationships considered to be high confidence were used (score of 700 or better).  
-- **Genes-Disease:** Mappings between genes and diseases were retrieved from [DisGeNet](http://www.disgenet.org/web/DisGeNET/menu) via SPARQL endpoint. A total of 6,051 Entrez genes were mapped to 20,452 DOID concepts.  
-- **Genes-Pathways:** The [CTD](http://ctdbase.org/) provides [Gene-Pathway links](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz) that mapped 110,370 Entrez genes to 107,029 Reactome pathways.  
-- **Pathways-Disease:** The [CTD](http://ctdbase.org/) provides [Pathway-Disease links](http://ctdbase.org/reports/CTD_diseases_pathways.tsv.gz) that mapped 1,818 Reactome pathways to 106,727 DOID concepts.  
-
-
-The current build ([v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)) contains the following node types:  
-* Diseases   
-* Phenotypes  
-* Transcripts
-* Genes  
-* Variants  
-* Proteins  
-* Anatomy Structures (i.e. blood, serum, tissues, and organs)  
-* Cell Types  
-* Gene Ontology Concepts  
-  - Biological Processes  
-  - Molecular Functions 
-  - Cellular Components  
-* Pathways  
-  - Complex  
-  - Reaction   
-* Chemicals 
-  - Cofactors  
-  - Catalysts  
-* Immunizations/Vaccines  
+- Phenotypes ➞ Genes    
+- Phenotypes ➞ Diseases  
+- Biological processes, Molecular Functions, and Cellular Locations ➞ Genes  
+- Biological processes, Molecular Functions, and Cellular Locations ➞ Pathways  
+- Chemicals ➞ Genes 
+- Chemicals ➞ Genes  
+- Chemicals ➞ Diseases   
+- Genes ➞ Genes 
+- Genes ➞ Disease  
+- Genes ➞ Pathways  
+- Pathways ➞ Disease  
 
 <br> 
 
@@ -94,6 +71,12 @@ Prior to generating the required input dependency documents, the first step is t
 
 ### Prepare Input Dependencies
 The current system uses four documents as instructions for building the knowledge graph. We call these instructions dependencies. We will briefly describe these dependencies here, but for more detailed information including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
+
+Users' who would like assistance with correctly assembling these documents should run the [`CreatesInputDocuments.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/CreatesInputDocuments.py) script from the command line by:
+
+```bash
+python ./scripts/python/CreatesInputDocuments.py
+```
 
 <br>  
 
@@ -111,56 +94,44 @@ All ontology data sources listed in [`ontology_source_list.txt`](https://github.
 ***
 
 ### Download Other Data  
-All non-ontology data sources listed in the [`normal_class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/normal_class_source_list.txt)/[`abnormal_class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/abnormal_class_source_list.txt) and [`normal_instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/normal_instance_source_list.txt)/[`abnormal_instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/abnormal_instance_source_list.txt) and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a `temp` directory within a local copy of the repository.   
+All non-ontology data sources listed in the [`abnormal_class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/abnormal_class_source_list.txt) and [`abnormal_instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/abnormal_instance_source_list.txt) files and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a directory.   
 
 <br>  
 
 ***
 
 ### Build Knowledge Graph  
-In order to accommodate all potential users, several versions of the knowledge graph are built. Specifically, due to the experimental data sources we use (see [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#human-protein-atlas) for more detail), we will build a normal and abnormal version of the knowledge graph. For each of these versions, we will generate knowledge graphs with and without inverse edges (i.e. `owl:objectProperty`). In summary, we will generate the following knowledge graphs:  
-- Normal Knowledge Graph  
-  - Edges  
-  - Edges + Inverse Edges  
-- Abnormal Knowledge Graph  
-  - Edges  
-  - Edges + Inverse Edges
+All edges in the knowledge graph have been hand-picked from the [Relation Ontology](http://www.obofoundry.org/ontology/ro.html). In this ontology, there are some edges that have an associated inverse edges (e.g. `located in` and `location of`). To best accommodate all potential users, we generate versions of the knowledge graphs with and without inverse edges. The knowledge graph is built using the following steps:  
 
-<br>
+**1. Merge Ontologies:** Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki)
 
-**The knowledge graph is built using the following steps:**  
-**Merge Ontologies:** Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki)
 <br>   
-**Express New Ontology Concept Annotations:** To add data that is not from an ontology, we need to create new ontology annotations. This is done by asserting a new relation between the instance and an instance of the ontology class the instance is joined with.
 
-  For example to assert the following relations:  
-    Morphine ➞ `isSubstanceThatTreats` ➞ Migraine  
-   
-  We would need to create two new axioms: `isSubstanceThatTreats`(Morphine, x<sub>1</sub>) and `instanceOf`(x<sub>1</sub>, Migraine) 
+**2. Express New Ontology Concept Annotations:** To add data that is not from an ontology, we need to create new ontology annotations. This is done by asserting a new relation between the instance and an instance of the ontology class the instance is joined with.
 
-   While the instance of the HP class Migraines can be treated as an anonymous node in the knowledge graph, we 
+For example to assert the following relations:  Morphine ➞ `isSubstanceThatTreats` ➞ Migraine  
+  - We would need to create two new axioms: `isSubstanceThatTreats`(Morphine, x<sub>1</sub>) and `instanceOf`(x<sub>1</sub>, Migraine)  
+  -  While the instance of the HP class Migraines can be treated as an anonymous node in the knowledge graph, we 
    generate a new international resource identifier for each asserted instance.  
+
 <br>   
-**Remove `owl:disjointWith` Axioms:** The next step is to remove specific properties we know will cause errors when running logical reasoners. All edges containing the following properties need to be removed:  
 
-**`http://www.w3.org/2002/07/owl#disjointWith`**
->The disjointness of a set of classes can be expressed using the owl:disjointWith constructor. It guarantees that an individual that is a member of one class cannot simultaneously be an instance of a specified other class. [W3C Definition](https://www.w3.org/TR/owl-guide/) 
-
-<br>  
-
-***
-
-### Close Knowledge Graph  
-The knowledge graph is deductively closed by using the OWL 2 EL reasoner, ELK via Protégé v5.1.1. ELK is able to classify instances and supports inferences over class hierarchies and object properties. inference over disjointness, intersection, and existential quantification (ontology class hierarchies).
+**3. Close Knowledge Graph:** The knowledge graph is deductively closed by using the OWL 2 EL reasoner, ELK via Protégé v5.1.1. ELK is able to classify instances and supports inferences over class hierarchies and object properties. inference over disjointness, intersection, and existential quantification (ontology class hierarchies).
 
 We are in the process of determining the best reasoner to use. Please see the [Reasoner Evaluation](https://github.com/callahantiff/PheKnowLator/wiki/Reasoner-Evaluation) Wiki page for more information on this analysis. 
 
+<!--
+Remove `owl:disjointWith` Axioms:** The next step is to remove specific properties we know will cause errors when running logical reasoners. All edges containing the following properties need to be removed:  
+
+**`http://www.w3.org/2002/07/owl#disjointWith`**
+>The disjointness of a set of classes can be expressed using the `owl:disjointWith` constructor. It guarantees 
+that an individual that is a member of one class cannot simultaneously be an instance of a specified other 
+class. [W3C Definition](https://www.w3.org/TR/owl-guide/) 
+-->
+
 <br>
 
-***  
-
-### Generate Edge Lists    
-To make the knowledge graph useful for a wide range of use cases, several versions of the knowledge graph will be saved. In addition to making the `.owl` file available, we have also saved two versions of the knowledge graph as edge lists. The versions are:  
+**4. Generate Edge Lists:** To make the knowledge graph useful for a wide range of use cases, several versions of the knowledge graph will be saved. In addition to making the `.owl` file available, we have also saved two versions of the knowledge graph as edge lists. The versions are:  
 1. Edge list with numerical node labels  
 2. Edge list with `URI` node labels  
 
