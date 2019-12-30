@@ -227,10 +227,8 @@
 **Usage:** These data were obtained in order to build specific relationships in the knowledge graph, including: chemical-gene, chemical-Gene Ontology, chemical-disease, and gene-pathway.  
 
 **Downloaded Data:**  
-- Chemical-Gene Relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
-- Chemical-GO Relations: [`CTD_pheno_term_ixns.csv.gz`](http://ctdbase.org/reports/CTD_pheno_term_ixns.csv.gz)         
-- Chemical-Disease Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
-- Gene-Pathway relations: [`CTD_genes_pathways.tsv.gz`](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz)  
+- Chemical-Gene Relations: [`CTD_chem_gene_ixns.csv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
+- Chemical-Disease/Phenotype Relations: [`CTD_chemicals_diseases.csv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
@@ -336,11 +334,14 @@
 
 **Files:**  
 - Downloaded Data:  
-  - Complex Data: [`ComplexParticipantsPubMedIdentifiers_human.txt`](https://reactome.org/download/current/ComplexParticipantsPubMedIdentifiers_human.txt)
+  - All Pathway Identifiers: [`ReactomePathways.txt`](https://reactome.org/download/current/ReactomePathways.txt)
+  - Chemical-Pathway Relations: [`ChEBI2Reactome_All_Levels.txt`](https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt)  
+  - Chemical-Reaction Relations: [`ChEBI2ReactomeReactions.txt`](https://reactome.org/download/current/ChEBI2ReactomeReactions.txt) 
+  - Complex-Complex, Chemical-Complex, Protein-Complex: [`ComplexParticipantsPubMedIdentifiers_human.txt`](https://reactome.org/download/current/ComplexParticipantsPubMedIdentifiers_human.txt)  
+  - Complex-Pathway: [`Complex_2_Pathway_human.txt`](https://reactome.org/download/current/Complex_2_Pathway_human.txt)   
+  - Pathway-GO Relations: [`gene_association.reactome`](https://reactome.org/download/current/gene_association.reactome)
+  - Protein-Pathway Relations: [`UniProt2Reactome_All_Levels.txt`](https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt)    
   - Protein-Reaction Relations: [`UniProt2ReactomeReactions.txt`](https://reactome.org/download/current/UniProt2ReactomeReactions.txt)
-  - Protein-Pathway Relations: [`UniProt2Reactome_All_Levels.txt`](https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt)  
-  - Pathway-GO Relations: [`gene_association.reactome`](https://reactome.org/download/current/gene_association.reactome)  
-  - Chemical-Pathway relations: [`ChEBI2Reactome_All_Levels.txt`](https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt)   
 
 - Generated Data:  
   - Protein-Complex Relations: [`REACTOME_PROTEIN_COMPLEX.txt`](https://www.dropbox.com/s/7meu0cdz1mrnsz7/REACTOME_PROTEIN_COMPLEX.txt?dl=0)  
