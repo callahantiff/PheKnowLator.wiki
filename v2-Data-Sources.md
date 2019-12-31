@@ -312,7 +312,7 @@
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between Ensembl transcripts, Ensembl genes, and Entrez gene identifiers. This data is joined with data listed under the Uniprot Knowledgebase section. 
+**Usage:** Parsing NCBI Gene data to obtain mappings between Ensembl transcripts, Ensembl genes, and Entrez gene identifiers. This data is joined with data listed under the UniProt Knowledgebase section. 
 
 **Files:**  
 - Downloaded Data: Human Gene Information: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)           
@@ -371,7 +371,7 @@
 
 <img align="right" width="190" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771698-3ea6ab00-1d2f-11ea-932f-d0ee223388fa.png">
 
-## Uniprot Knowledgebase 
+## UniProt Knowledgebase 
             
 **Release:** `2019-09-01`  
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
@@ -383,7 +383,7 @@
 - Entrez Gene IDs ➞ Transcript Ensembl IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [NCBI Gene Mappings](#protein-ontology))    
 - Gene Ensembl IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))   
-- Protein Ensembl IDs ➞ Uniprot Protein Accession  
+- Protein Ensembl IDs ➞ UniProt Protein Accession  
 - STRING IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))   
 
 **Files:**  
@@ -399,7 +399,7 @@
   - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/yqnofd8h90luygu/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=0) 
   - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/crghjh2we5v7pws/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=0)  
   - Ensembl Gene-Protein Ontology Identifier Mapping: [`ENSEMBL_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/3rt17t81yqjuc62/ENSEMBL_PROTEIN_PRO_MAP.txt?dl=0)    
-  - Uniprot Accession-Protein Ontology Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/txp8tqdipzwus9p/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=0)         
+  - UniProt Accession-Protein Ontology Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/txp8tqdipzwus9p/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=0)         
   - STRING-Protein Ontology Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mekh5lr3bxp7gvu/STRING_PRO_ONTOLOGY_MAP.txt?dl=0)        
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
