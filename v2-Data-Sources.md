@@ -227,8 +227,8 @@
 **Usage:** These data were obtained in order to build specific relationships in the knowledge graph, including: chemical-gene, chemical-Gene Ontology, chemical-disease, and gene-pathway.  
 
 **Downloaded Data:**  
-- Chemical-Gene Relations: [`CTD_chem_gene_ixns.csv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
-- Chemical-Disease/Phenotype Relations: [`CTD_chemicals_diseases.csv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
+- Chemical-Gene Relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
+- Chemical-Disease/Phenotype Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
