@@ -381,10 +381,11 @@
 **Usage:** To obtain cofactor/catalyst-protein relations, protein-coding gene-protein relations, and mappings between the following identifier types:    
 - Gene Ensembl IDs ➞ Transcript Ensembl IDs 
 - Entrez Gene IDs ➞ Transcript Ensembl IDs 
+- Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))
 - Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [NCBI Gene Mappings](#protein-ontology))    
 - Gene Ensembl IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))   
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
-- STRING IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))   
+- STRING IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))     
 
 **Files:**  
 - Downloaded Data: 
@@ -398,9 +399,10 @@
   - Ensembl Transcript-Protein Ontology Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ckrw11nfyu6a08c/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
   - Ensembl Gene-Ensembl Transcript Identifier Mapping: [`ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/8n1isqytlz2z1g6/ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
   - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/yqnofd8h90luygu/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
+  - Entrez Gene-Protein Ontology Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ufbp5o6zgagriw7/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
   - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/crghjh2we5v7pws/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)      
   - UniProt Accession-Protein Ontology Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/txp8tqdipzwus9p/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)         
-  - STRING-Protein Ontology Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mekh5lr3bxp7gvu/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)        
+  - STRING-Protein Ontology Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mekh5lr3bxp7gvu/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
