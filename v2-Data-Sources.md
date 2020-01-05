@@ -305,7 +305,7 @@
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized Zooma to automatically the 140 unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Onotlogy, and UBERON ontology term. This resulted in a total of 267 mappings (1.91 mappings/concepts).   
+**Usage:** Utilized Zooma to automatically the 153 unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Onotlogy, and UBERON ontology term. This resulted in a total of 281 mappings (1.84 mappings/concepts).   
 
 **Files:**  
 - Downloaded Data:   
