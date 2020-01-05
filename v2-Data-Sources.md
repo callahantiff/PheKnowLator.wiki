@@ -305,7 +305,7 @@
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized Zooma to automatically the 140 unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Cell Line Transcriptome](https://www.proteinatlas.org/humanproteome/cell/cell+line) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology and UBERON ontology term. This resulted in a total of 267 mappings (1.91 mappings/concepts).   
+**Usage:** Utilized Zooma to automatically the 140 unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Onotlogy, and UBERON ontology term. This resulted in a total of 267 mappings (1.91 mappings/concepts).   
 
 **Files:**  
 - Downloaded Data:   
@@ -313,7 +313,9 @@
 
 - Mapping Results: [`zooma_tissue_cell_mapping_04JAN2020.xlsx`](https://www.dropbox.com/s/lxp8vxj39eumvcn/zooma_tissue_cell_mapping_04JAN2020.xlsx?dl=1)    
 
-- Generated Mapping Data: [`HPA_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/dsh1x88u6251w76/HPA_TISSUE_CELL_MAP.txt?dl=1)  
+- Generated Data:  
+  - Final Term Mapping: [`HPA_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/dsh1x88u6251w76/HPA_TISSUE_CELL_MAP.txt?dl=1)   
+  - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_RNA_GENE_PROTEIN_EDGES.txt`](https://www.dropbox.com/s/vww5mif0i8h7bhj/HPA_RNA_GENE_PROTEIN_EDGES.txt?dl=1)
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
