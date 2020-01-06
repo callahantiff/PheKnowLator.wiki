@@ -280,6 +280,22 @@
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
 <br>
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71844582-b1cbe480-3083-11ea-971a-e53e597e5be2.png">
+
+## Ensembl 
+             
+**Release:** `98`   
+**Homepage:** **[`https://uswest.ensembl.org/index.html`](https://uswest.ensembl.org/index.html)**     
+**Citations:**    
+> Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
+
+**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with NCBI Gene identifiers, UniProt Accession identifiers, and Protein Ontology identifiers in the knowledge graph.   
+  
+**Downloaded Data:** [`Homo_sapiens.GRCh38.98.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.uniprot.tsv.gz)      
+
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)         
+
+<br>
 
 <img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771518-9d1f5980-1d2e-11ea-9201-d5aade3fe376.png">
 
@@ -410,9 +426,11 @@
 **Files:**  
 - Downloaded Data: 
   - ChEBI Cofactor/Catalyst-Protein Relations: [`Cofactor/Catalyst Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(PRO)%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity))    
-  - Human Ensembl Identifier Mappings: [`HUMAN_9606_idmapping_selected.tab.gz`](ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/idmapping/by_organism/HUMAN_9606_idmapping_selected.tab.gz)
+  - UniProt Human Protein and Isoform-Gene Relations: [`Human Protein and Isoform-Gene Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(Ensembl)%2Cdatabase(GeneID)%2Ccomment(ALTERNATIVE%20PRODUCTS)&format=tab)
 
 - Generated Data:  
+
+  - UniProt Human Protein and Isoform-Gene Relations: [`uniprot_human_protein_maps.txt`](https://www.dropbox.com/s/lzu8ulig8hywasc/uniprot_human_protein_maps.txt?dl=1)
   - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://www.dropbox.com/s/ij9t89botd8nmmj/UNIPROT_PROTEIN_COFACTOR.txt?dl=1) 
   - Protein-Catalyst Relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://www.dropbox.com/s/pvopvs0iq8x3oq2/UNIPROT_PROTEIN_CATALYST.txt?dl=1)   
   - Protein-Coding Gene-Protein Relations: [`PROTEIN_CODING_GENES_PROTEINS.txt`](https://www.dropbox.com/s/79ce6oe68jt72ph/PROTEIN_CODING_GENES_PROTEINS.txt?dl=1) 
