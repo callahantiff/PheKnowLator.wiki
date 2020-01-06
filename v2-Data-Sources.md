@@ -136,7 +136,7 @@
 
 <img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70915703-90715e80-1fd7-11ea-89ae-b4f85535e198.png">
 
-## Relation Ontology 
+## Relations Ontology 
 
 **Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/oborel/obo-relations/)**  
@@ -222,7 +222,9 @@
 
 **Usage:** This data was used to create variant-gene relations in the knowledge graph.     
 
-**Downloaded Data:** [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
+**Files:**   
+- Downloaded Data: [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
+- Generated Edge Data: [`CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt`](https://www.dropbox.com/s/1doj3lj46ufgdpd/CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt?dl=1)
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
