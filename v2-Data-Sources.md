@@ -291,9 +291,13 @@
 
 **Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with NCBI Gene identifiers, UniProt Accession identifiers, and Protein Ontology identifiers in the knowledge graph.   
   
-**Downloaded Data:**  
-- [`Homo_sapiens.GRCh38.98.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.uniprot.tsv.gz)   
-- [`Homo_sapiens.GRCh38.98.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.entrez.tsv.gz)      
+**Files:**  
+- Downloaded Data: 
+  - [`Homo_sapiens.GRCh38.98.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.uniprot.tsv.gz)   
+  - [`Homo_sapiens.GRCh38.98.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.entrez.tsv.gz)      
+
+- Generated Mapping Data:  
+  - [`Merged_Human_Ensembl_Entrez_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/l79166x1fx6vc4l/Merged_Human_Ensembl_Entrez_Uniprot_Identifiers.txt?dl=1)
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
