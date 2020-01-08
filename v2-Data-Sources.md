@@ -264,7 +264,7 @@
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Data Usage:** Data from this source was used to create mappings between diseases and phenotypes as well as between different types of disease and phenotype identifiers, specifically:      
+**Usage:** Data from this source was used to create mappings between diseases and phenotypes as well as between different types of disease and phenotype identifiers, specifically:      
 - OMIM, ORPHA, UMLS ➞ DOID 
 - OMIM, ORPHA, UMLS ➞ HPO  
 
