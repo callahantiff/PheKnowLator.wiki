@@ -432,7 +432,7 @@
 **Files:**  
 - Downloaded Data: 
   - ChEBI Cofactor/Catalyst-Protein Relations: [`Cofactor/Catalyst Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(PRO)%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity))    
-  - UniProt Human Protein and Isoform-Gene Relations: [`Human Protein and Isoform-Gene Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(Ensembl)%2Cdatabase(GeneID)%2Ccomment(ALTERNATIVE%20PRODUCTS)&format=tab)
+  - UniProt Human Protein and Isoform-Gene Relations: [`Human Protein and Isoform-Gene Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Creviewed%2Cdatabase(Ensembl)%2Cdatabase(GeneID)%2Cdatabase(OpenTargets)%2Cdatabase(STRING)&format=tab)
 
 - Generated Data:  
 
