@@ -24,7 +24,7 @@
 
 ## Cell Ontology 
   
-**Release:** `2019-08-12` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
+**Release:** `2020-Jan-06` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/obophenotype/cell-ontology)**   
 **Citation:**  
 > Bard J, Rhee SY, Ashburner M. [An ontology for cell types](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-2-r21). Genome Biology. 2005;6(2):R21 
@@ -45,7 +45,7 @@
 
 ## Cell Line Ontology 
   
-**Release:** `2019-05-06` - **[`ontology download`](http://purl.obolibrary.org/obo/clo.owl)**   
+**Release:** `2019-May-06` - **[`ontology download`](http://purl.obolibrary.org/obo/clo.owl)**   
 **Homepage:** **[`http://www.clo-ontology.org/`](http://www.clo-ontology.org/)**   
 **Citation:**  
 > Sarntivijai S, Lin Y, Xiang Z, Meehan TF, Diehl AD, Vempati UD, Schürer SC, Pang C, Malone J, Parkinson H, Liu Y. [CLO: the cell line ontology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387853/). Journal of Biomedical Semantics. 2014;5(1):37 
@@ -64,7 +64,7 @@
 
 ## ChEBI Ontology - Lite  
   
-**Release:** `2019-12-27` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
+**Release:** `2019-Dec-31` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
@@ -77,7 +77,7 @@
    
 ## Gene Ontology    
 
-**Release:** `2020-01-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
+**Release:** `2020-Jan-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
 **Homepage:** **[`http://geneontology.org/`](http://geneontology.org/)**  
 **Citations:**   
 > Ashburner M, Ball CA, Blake JA, Botstein D, Butler H, Cherry JM, Davis AP, Dolinski K, Dwight SS, Eppig JT, Harris MA. [Gene ontology: tool for the unification of biology](https://www.nature.com/articles/ng0500_25). Nature Genetics. 2000;25(1):25
@@ -100,7 +100,7 @@
 
 ## Human Disease Ontology
        
-**Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/doid.owl)**   
+**Release:** `2019-Dec-12` - **[`ontology download`](http://purl.obolibrary.org/obo/doid.owl)**   
 **Homepage:** **[`http://disease-ontology.org/`](http://disease-ontology.org/)**  
 **Citation:**  
 > Schriml LM, Mitraka E, Munro J, Tauber B, Schor M, Nickle L, Felix V, Jeng L, Bearer C, Lichenstein R, Bisordi K. [Human Disease Ontology 2018 update: classification, content and workflow expansion](https://academic.oup.com/nar/article-abstract/47/D1/D955/5165342). Nucleic Acids Research. 2018;47(D1):D955-62   
@@ -120,7 +120,7 @@
 
 ## Human Phenotype Ontology  
          
-**Release:** `2019-06-16` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
+**Release:** `2019-Nov-08` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
 **Homepage:** **[`https://hpo.jax.org/`](https://hpo.jax.org/)**  
 **Citation:**  
 > Köhler S, Carmody L, Vasilevsky N, Jacobsen JO, Danis D, Gourdine JP, Gargano M, Harris NL, Matentzoglu N, McMurry JA, Osumi-Sutherland D. [Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources](https://academic.oup.com/nar/article-abstract/47/D1/D1018/5198478). Nucleic Acids Research. 2018;47(D1):D1018-27
@@ -141,7 +141,7 @@
 
 ## Protein Ontology 
 
-**Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
+**Release:** `2019-Nov-27` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
 **Homepage:** **[`https://proconsortium.org/`](https://proconsortium.org/)**  
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
@@ -164,7 +164,7 @@
 
 ## Relations Ontology 
 
-**Release:** `2019-11-27` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
+**Release:** `2019-Nov-27` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/oborel/obo-relations/)**  
 **Citation:**  
 > Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-5-r46). Genome Biology. 2005;6(5):R46.   
@@ -183,7 +183,7 @@
 
 ## Uber-Anatomy Ontology 
             
-**Release:** `2019-06-27` - **[`ontology download`](http://purl.obolibrary.org/obo/uberon/ext.owl)**   
+**Release:** `2019-Nov-22` - **[`ontology download`](http://purl.obolibrary.org/obo/uberon/ext.owl)**   
 **Homepage:** **[`GitHub`](https://uberon.github.io/)**  
 **Citation:**  
 > Mungall CJ, Torniai C, Gkoutos GV, Lewis SE, Haendel MA. [Uberon, an integrative multi-species anatomy ontology](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5). Genome Biology. 2012;13(1):R5   
@@ -202,7 +202,7 @@
 
 ## Vaccine Ontology  
            
-**Release:** `2019-08-12` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
+**Release:** `2019-Dec-20` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
 **Homepage:** **[`http://www.violinet.org/vaccineontology/`](http://www.violinet.org/vaccineontology/)**   
 **Citations:**  
 > He Y, Racz R, Sayers S, Lin Y, Todd T, Hur J, Li X, Patel M, Zhao B, Chung M, Ostrow J. [Updates on the web-based VIOLIN vaccine database and analysis system](https://academic.oup.com/nar/article-abstract/42/D1/D1124/1053128). Nucleic Acids Research. 2013;42(D1):D1124-32  
