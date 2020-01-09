@@ -6,7 +6,8 @@ To successfully run the code included in this repository requires the preparatio
 1. [Master Resources](#master-resources)  
 2. [Ontology Data](#ontology-data)  
 3. [Class Edge Data](#class-edge-data)  
-4. [Instance Edge Data](#instance-edge-data)   
+4. [Instance Edge Data](#instance-edge-data) 
+5. [Creating Mapping, Filtering, and Label Datasets](#creation-of-mapping-filtering-and-labeling-data)  
 
 <br>
 
@@ -20,7 +21,11 @@ python ./scripts/python/CreatesInputDocuments.py
 ***  
 ***
 
+<br>
+
+***   
 ### Master Resources  
+***  
 **GitHub Repository Location:** [`resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/development/resources/resource_info.txt)  
 
 **Purpose:** This file is used as the master organizer for all project resources.   
@@ -61,6 +66,7 @@ pathway-disease|;;|instance-class|RO_0003302|https://reactome.org/content/detail
 ***  
 
 ### Ontology Data
+***  
 **GitHub Repository Location:** [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt)  
 
 **Purpose:** This script is used to identify and download specific ontologies.  
@@ -82,6 +88,7 @@ chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 ***  
 
 ### Class Edge Data
+***  
 **GitHub Repository Location:** [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt)  
 
 **Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between ontology classes and instances of ontology classes.   
@@ -103,6 +110,7 @@ pathway-disease | https://www.dropbox.com/s/0r32bn2ji4m6x6n/pathway-disease_reac
 ***  
 
 ### Instance Edge Data
+***  
 **GitHub Repository Location:** [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt)  
 
 **Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between data instances.   
@@ -117,7 +125,17 @@ Data Source | URL
 :--: | --
 gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz
 
-<br>  
+<br> 
+
+***
+
+### Creation of Mapping, Filtering, and Labeling Data 
+***  
+There were several other files that were needed in order to create data used for filtering, mapping, and labeling. For more details on what and how these data sources were created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook. 
+
+🛑 *<b>NOTE.</b> The algorithm will look for data in this directory and if it is not there, then no node metadata will be created.* 
+
+<br>   
 
 ___  
 ___
