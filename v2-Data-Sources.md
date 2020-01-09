@@ -29,8 +29,14 @@
 **Citation:**  
 > Bard J, Rhee SY, Ashburner M. [An ontology for cell types](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-2-r21). Genome Biology. 2005;6(2):R21 
 
-**Usage:** The Uber-Anatomy Ontology imports the full version of the Cell Ontology. This system utilizes that version of the ontology, but because we choose the version that imports the Cell Ontology, we also acknowledge it here. We utilized the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`GO`](http://geneontology.org/)**    
-
+**Usage:** Utilized to help connect transcripts and proteins to cells. Additionally, the edges between this ontology and the other ontologies it imports were utilized:
+- **[`ChEBI`](https://www.ebi.ac.uk/chebi/)** 
+- **[`GO`](http://geneontology.org/)**  
+- **[`PATO`](https://github.com/pato-ontology/pato/)** 
+- **[`PRO`](https://proconsortium.org/)**  
+- **[`RO`](https://github.com/oborel/obo-relations/)** 
+- **[`UBERON`](https://uberon.github.io/)** 
+ 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)   
 
 <br>  
@@ -44,7 +50,11 @@
 **Citation:**  
 > Sarntivijai S, Lin Y, Xiang Z, Meehan TF, Diehl AD, Vempati UD, Schürer SC, Pang C, Malone J, Parkinson H, Liu Y. [CLO: the cell line ontology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387853/). Journal of Biomedical Semantics. 2014;5(1):37 
 
-**Usage:** Utilizing this ontology to map cell lines to transcripts, genes, and proteins in addition to the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`DOID`](http://disease-ontology.org/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**   
+**Usage:** Utilized this ontology to map cell lines to transcripts, genes, and proteins in addition to the edges between this ontology and the other ontologies it imports: 
+- **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
+- **[`DOID`](http://disease-ontology.org/)**
+- **[`NCBITaxon`](https://github.com/obophenotype/ncbitaxon)**
+- **[`UBERON`](https://uberon.github.io/)**    
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)   
 
@@ -54,7 +64,7 @@
 
 ## ChEBI Ontology - Lite  
   
-**Release:** `2019-11-30` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
+**Release:** `2019-12-27` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
@@ -67,14 +77,18 @@
    
 ## Gene Ontology    
 
-**Release:** `2019-09-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
+**Release:** `2020-01-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
 **Homepage:** **[`http://geneontology.org/`](http://geneontology.org/)**  
 **Citations:**   
 > Ashburner M, Ball CA, Blake JA, Botstein D, Butler H, Cherry JM, Davis AP, Dolinski K, Dwight SS, Eppig JT, Harris MA. [Gene ontology: tool for the unification of biology](https://www.nature.com/articles/ng0500_25). Nature Genetics. 2000;25(1):25
 > 
 > The Gene Ontology Consortium. [The Gene Ontology Resource: 20 years and still GOing strong](https://academic.oup.com/nar/article/47/D1/D330/5160994). Nucleic Acids Research. 2018;47(D1):D330-8
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**        
+**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+- **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
+- **[`NCBITaxon`](https://github.com/obophenotype/ncbitaxon)**
+- **[`RO`](https://github.com/oborel/obo-relations/)**  
+- **[`UBERON`](https://uberon.github.io/)**         
 
 **Other Gene Ontology Data Used:** [`goa_human.gaf.gz`](http://geneontology.org/gene-associations/goa_human.gaf.gz) 
 
@@ -91,7 +105,12 @@
 **Citation:**  
 > Schriml LM, Mitraka E, Munro J, Tauber B, Schor M, Nickle L, Felix V, Jeng L, Bearer C, Lichenstein R, Bisordi K. [Human Disease Ontology 2018 update: classification, content and workflow expansion](https://academic.oup.com/nar/article-abstract/47/D1/D955/5165342). Nucleic Acids Research. 2018;47(D1):D955-62   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`HPO`](https://hpo.jax.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**    
+**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+- **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
+- **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**
+- **[`GO`](http://geneontology.org/)**  
+- **[`HPO`](https://hpo.jax.org/)**
+- **[`UBERON`](https://uberon.github.io/)**     
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
@@ -106,7 +125,11 @@
 **Citation:**  
 > Köhler S, Carmody L, Vasilevsky N, Jacobsen JO, Danis D, Gourdine JP, Gargano M, Harris NL, Matentzoglu N, McMurry JA, Osumi-Sutherland D. [Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources](https://academic.oup.com/nar/article-abstract/47/D1/D1018/5198478). Nucleic Acids Research. 2018;47(D1):D1018-27
    
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
+**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+- **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
+- **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**
+- **[`GO`](http://geneontology.org/)**  
+- **[`UBERON`](https://uberon.github.io/)**
 
 **Other Human Phenotype Ontology Data Used:** [`ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt`](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt)  
 
@@ -123,7 +146,10 @@
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**    
+**Usage:** Utilizing the edges between this ontology and the other ontologies it imports:
+- **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
+- **[`DOID`](http://disease-ontology.org/)**  
+- **[`GO`](http://geneontology.org/)**  
 
 **Notes:** The ontology was filtered to only include human proteins using a list of of human proteins by generating a new human-only version of the ontology. Details on how this version of the ontology was generated can be found [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section. 
 
@@ -162,7 +188,11 @@
 **Citation:**  
 > Mungall CJ, Torniai C, Gkoutos GV, Lewis SE, Haendel MA. [Uberon, an integrative multi-species anatomy ontology](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5). Genome Biology. 2012;13(1):R5   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`CL`](http://www.obofoundry.org/ontology/cl.html)**    
+**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+- **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
+- **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
+- **[`GO`](http://geneontology.org/)**  
+- **[`PRO`](https://proconsortium.org/)**       
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -179,7 +209,12 @@
 >
 > Xiang Z, Todd T, Ku KP, Kovacic BL, Larson CB, Chen F, Hodges AP, Tian Y, Olenzek EA, Zhao B, Colby LA. [VIOLIN: vaccine investigation and online information network](https://academic.oup.com/nar/article-abstract/36/suppl_1/D923/2505793). Nucleic Acids Research. 2007;36(suppl_1):D923-8   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: **[`UBERON`](https://uberon.github.io/)**, **[`GO`](http://geneontology.org/)**, **[`PRO`](https://proconsortium.org/)**, **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**, **[`DOID`](http://disease-ontology.org/)**    
+**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+- **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
+- **[`DOID`](http://disease-ontology.org/)**    
+- **[`GO`](http://geneontology.org/)**  
+- **[`PRO`](https://proconsortium.org/)**  
+- **[`UBERON`](https://uberon.github.io/)**   
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
@@ -289,7 +324,15 @@
 **Citations:**    
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
 
-**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with NCBI Gene identifiers, UniProt Accession identifiers, and Protein Ontology identifiers in the knowledge graph.   
+**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with NCBI Gene identifiers, UniProt Accession identifiers, and Protein Ontology identifiers in the knowledge graph:  
+- Gene Ensembl IDs ➞ Transcript Ensembl IDs
+- Ensembl Transcript IDs ➞ Protein Ontology IDs (when combined with [UniProt Mappings](#uniprot-knowledgebase) and [Protein Ontology Mappings](#protein-ontology))  
+- Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [NCBI Gene Mappings](#ncbi-gene))    
+- Gene Ensembl IDs ➞ Protein Ontology IDs (when combined with [UniProt Mappings](#uniprot-knowledgebase) and [Protein Ontology Mappings](#protein-ontology))   
+- Entrez Gene IDs ➞ Transcript Ensembl IDs (when combined with [NCBI Gene Mappings](#ncbi-gene)) 
+- Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl) and [UniProt Mappings](#uniprot-knowledgebase))
+- Protein Ensembl IDs ➞ UniProt Protein Accession (when combined with [UniProt Mappings](#uniprot-knowledgebase))  
+- STRING IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology) and [UniProt Mappings](#uniprot-knowledgebase)) 
   
 **Files:**  
 - Downloaded Data: 
@@ -354,7 +397,10 @@
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between Ensembl transcripts, Ensembl genes, and Entrez gene identifiers. This data is joined with data listed under the UniProt Knowledgebase section. 
+**Usage:** Parsing NCBI Gene data to obtain mappings between Ensembl transcripts, Ensembl genes, and Entrez gene identifiers. This data is joined with data listed under the UniProt Knowledgebase section, including:    
+- Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [Ensembl Mappings](#ensembl))    
+- Entrez Gene IDs ➞ Transcript Ensembl IDs (when combined with [Ensembl Mappings](#ensembl)) 
+- Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl), and [UniProt Mappings](#uniprot-knowledgebase))  
 
 **Files:**  
 - Downloaded Data: Human Gene Information: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)           
@@ -421,13 +467,11 @@
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
 **Usage:** To obtain cofactor/catalyst-protein relations, protein-coding gene-protein relations, and mappings between the following identifier types:    
-- Gene Ensembl IDs ➞ Transcript Ensembl IDs 
-- Entrez Gene IDs ➞ Transcript Ensembl IDs 
-- Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))
-- Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [NCBI Gene Mappings](#protein-ontology))    
-- Gene Ensembl IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))   
-- Protein Ensembl IDs ➞ UniProt Protein Accession  
-- STRING IDs ➞ Protein Ontology IDs   
+- Ensembl Transcript IDs ➞ Protein Ontology IDs (when combined with [Ensembl Mappings](#ensembl) and [Protein Ontology Mappings](#protein-ontology))     
+- Gene Ensembl IDs ➞ Protein Ontology IDs (when combined with [Ensembl Mappings](#ensembl) and [Protein Ontology Mappings](#protein-ontology))   
+- Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl), and [NCBI Gene Mappings](#ncbi-gene))
+- Protein Ensembl IDs ➞ UniProt Protein Accession (when combined with [Ensembl Mappings](#ensembl))  
+- STRING IDs ➞ Protein Ontology IDs (when combined with [Ensembl Mappings](#ensembl) and [Protein Ontology Mappings](#protein-ontology))     
 
 **Files:**  
 - Downloaded Data: 
