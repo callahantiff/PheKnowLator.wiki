@@ -427,7 +427,7 @@
 - Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [NCBI Gene Mappings](#protein-ontology))    
 - Gene Ensembl IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))   
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
-- STRING IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology))     
+- STRING IDs ➞ Protein Ontology IDs   
 
 **Files:**  
 - Downloaded Data: 
