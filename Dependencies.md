@@ -31,7 +31,7 @@ python ./scripts/python/CreatesInputDocuments.py
 **Purpose:** This file is used as the master organizer for all project resources.   
 
 **File Format:** The program excepts the information stored as a `"|"` delimited file:   
-- `Edge Type:` The edge label should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [instance edge](#instance-edge-data) input files.  
+- `Edge Type:` An edge label (node1-node2) - should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [instance edge](#instance-edge-data) input files.  
 - `Source labels`: Three `;` separated items (e.g.`:`;`GO_`;`GO_`): character to split existing labels (e.g. `:` in `GO:1283834`) and label for subject and object nodes. _If the existing label is correct, leave this blank._   
 - `Data Type`: A label of `class` or `instance` provided for each node and separated by `-`.    
 - `Edge Relation`: A [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) identifier to be used as an edge between the nodes.  
@@ -43,12 +43,15 @@ python ./scripts/python/CreatesInputDocuments.py
 - `Identifier Maps`: A string which is used to indicate the index of the edge node to be mapped and a file containing mapping data (e.g. `0:./resources/processed_data/mapping_file.txt`).    
 - `Evidence Criteria`: Sets of `::` separated items composed of three items separated by a `;` (e.g. `4;!=;IEA`):  
   1. The index of the column to apply the evidence criteria to  
-  2. The operator to use when filtering  
-  3. The value (i.e. character or integer) to filter on       
+  2. The operator to use when filtering (i.e. `==`, `!=`, `<`, `>`, `<=`, `>=`, `in`, `.startswith()`, `.endswith()`)  
+  3. The value (i.e. character or integer) to filter on  (i.e. `int`, `float`, `[]`)         
 - `Filter Criteria`: Sets of `::` separated items composed of three items separated by a `;` (e.g. `5;==;P::7;==;9606`):     
   1. The index of the column to apply the filter to     
-  2. The operator to use when filtering  
-  3. The value (i.e. character or integer) to filter on     
+  2. The operator to use when filtering (i.e. `==`, `!=`, `<`, `>`, `<=`, `>=`, `in`, `.startswith()`, `.endswith()`)   
+  3. The value (i.e. character or integer) to filter on (i.e. `int`, `float`, `[]`)     
+      - Can also pass `dedup` as a **`Filtering Criteria`** (e.g. `2-0;dedup;desc`)  
+        - The column index should be `col1-col2`, where `col1` is the column you want to filter on and `col2` is the primary identifier to dedup  
+        - The <u>value</u> should be `asc` or `desc` to indicate the direction to sort the `pandas.DataFrame` prior to deduplicating
 
 <br>
 
@@ -133,7 +136,31 @@ gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protei
 ***  
 There were several other files that were needed in order to create data used for filtering, mapping, and labeling. For more details on what and how these data sources were created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook. 
 
-🛑 *<b>NOTE.</b> The algorithm will look for data in this directory and if it is not there, then no node metadata will be created.* 
+<br>
+
+🛑 *<b>CONSTRAINTS</b>* 🛑  
+The algorithm makes the following assumptions:
+- All data files with node metadata are in the `./resources/node_data` repository
+- Each metadata file, in addition to the primary node identifier (labeled as `ID`), will contain 1 to 4 columns labeled: `Label`, `Description`, `Synonym`, and `DbXref`. An example of these data types is shown below. 
+
+At this time, the knowledge graph will include the following <u>metadata</u> types for a [`transcript`]() identifier `ENST00000000412`:  
+
+| **Metadata Type** | **Definition** | **Metadata**  | 
+| :---: | :--- | :--- | 
+| ID | Node identifiers for instance data sources | `ENST00000000412` |
+| Label | The primary label or name for the node | `M6PR` |       
+| Description | A definition or other useful details about the node | This transcript was transcribed from `Mannose-6-Phosphate Receptor, Cation Dependent`, a `protein-coding gene` that is located on chromosome `12` (map_location: `12p13.31`). |        
+| Synonym | Alternative terms used for a node | `CD-M6PR, CD-MPR, MPR 46, MPR-46, MPR46, SMPR, cation-dependent mannose-6-phosphate receptor, 46-kDa mannose 6-phosphate receptor, CD Man-6-P receptor, Mr 46,000 Man6PR, small mannose 6-phosphate receptor` |        
+| DbXref | Mapped identifiers used when constructing the knowledge graph | `4074` |    
+
+<br>
+
+The metadata information will be used to create the following edges in the knowledge graph:  
+- **Label** ➞ node `rdfs:label`  
+- **Description** ➞ node `obo:IAO_0000115` description 
+- **Synonyms** ➞ node `oboInOwl:hasExactSynonym` synonym 
+- **DbXref** ➞ node `oboInOwl:hasDbXref` DbXref  
+
 
 <br>   
 
