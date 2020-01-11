@@ -1,13 +1,12 @@
 ***
-***
-
 ## Project Dependencies 
 To successfully run the code included in this repository requires the preparation of four documents:  
 1. [Master Resources](#master-resources)  
 2. [Ontology Data](#ontology-data)  
 3. [Class Edge Data](#class-edge-data)  
 4. [Instance Edge Data](#instance-edge-data) 
-5. [Creating Mapping, Filtering, and Label Datasets](#creation-of-mapping-filtering-and-labeling-data)  
+5. [Creating Mapping, Filtering, and Label Datasets](#creation-of-mapping-filtering-and-labeling-data) 
+6. [Relation Data](#relation-data)  
 
 <br>
 
@@ -20,10 +19,7 @@ python ./scripts/python/CreatesInputDocuments.py
 
 ***  
 ***
-
-<br>
-
-***   
+  
 ### Master Resources  
 ***  
 **GitHub Repository Location:** [`resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/development/resources/resource_info.txt)  
@@ -161,9 +157,28 @@ The metadata information will be used to create the following edges in the knowl
 - **Synonyms** ➞ node `oboInOwl:hasExactSynonym` synonym 
 - **DbXref** ➞ node `oboInOwl:hasDbXref` DbXref  
 
-
 <br>   
 
+***   
+### Relation Data  
+*** 
+PheKnowLator build directed knowledge graphs. For most of the relations in the [Relation Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#relation-ontology), there is an `owl:inverseOf` property, for example:
+
+- [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) `owl:inverseOf` [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025)  
+- [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025) `owl:inverseOf` [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015)
+
+If you would like to construct PheKnowLator with relations + inverse relations, you will need to provide a `.txt` file that contains each edge and its inverse (see example below).
+
+```text
+http://purl.obolibrary.org/obo/RO_0003000  http://www.w3.org/2002/07/owl#inverseOf  http://purl.obolibrary.org/obo/RO_0003001
+http://purl.obolibrary.org/obo/RO_0003001  http://www.w3.org/2002/07/owl#inverseOf  http://purl.obolibrary.org/obo/RO_0003000
+http://purl.obolibrary.org/obo/RO_0002233  http://www.w3.org/2002/07/owl#inverseOf  http://purl.obolibrary.org/obo/RO_0002352
+http://purl.obolibrary.org/obo/RO_0002352  http://www.w3.org/2002/07/owl#inverseOf  http://purl.obolibrary.org/obo/RO_0002233
+```
+
+Please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook for code on how to create this file.
+
+<br>   
 ___  
 ___
 
