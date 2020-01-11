@@ -169,11 +169,11 @@
 **Citation:**  
 > Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-5-r46). Genome Biology. 2005;6(5):R46.   
 
-**Usage:** Utilizing this ontology to connect all data sources in knowledge graph.   
+**Usage:** Utilizing this ontology to connect all data sources in knowledge graph. Additionally, the ontology is queried prior to building the knowledge graph to identify all relations, their inverse properties, and their labels.  
 
-**Notes:** The ontology was queried prior to building the knowledge graph to identify all relations and their inverse properties.  
-
-**Generated RO Data:** [`RO_INVERSE_RELATIONS.txt`](https://www.dropbox.com/s/osqk3c5cazncmni/RO_INVERSE_RELATIONS.txt?dl=1)  
+**Generated RO Data:** 
+- [`INVERSE_RELATIONS.txt`](https://www.dropbox.com/s/sd8qlib8f6gqyz4/INVERSE_RELATIONS.txt?dl=1) 
+- [`RELATIONS_LABELS.txt`](https://www.dropbox.com/s/k2hm9p0r8l9ecj3/RELATIONS_LABELS.txt?dl=1)   
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
