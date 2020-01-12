@@ -168,8 +168,7 @@ PheKnowLator can be built using a single set of provided relations (i.e. the `ow
 
 🛑 *<b>CONSTRAINTS</b>* 🛑   
 If you would like the knowledge graph to include relations and their inverse relations, you must add the following
- tot he `./resources/relations_data` repository (an example of what should eb included in each of these is included
-  below):    
+ to the `./resources/relations_data` repository (an example of what should be included in each of these is included below):    
 - A `.txt` file of all relations and their labels ➞ [Relations and Inverse Relations Data](#relations-and-inverse-relations-data)       
 - A `.txt` file of the relations and their inverse relations ➞ [Relations and Labels](#relations-and-labels)    
 
