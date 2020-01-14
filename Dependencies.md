@@ -145,7 +145,7 @@ At this time, the knowledge graph will include the following <u>metadata</u> typ
 | :---: | :--- | :--- | 
 | ID | Node identifiers for instance data sources | `ENST00000000412` |
 | Label | The primary label or name for the node | `M6PR` |       
-| Description | A definition or other useful details about the node | This transcript was transcribed from `Mannose-6-Phosphate Receptor, Cation Dependent`, a `protein-coding gene` that is located on chromosome `12` (map_location: `12p13.31`). |        
+| Description | A definition or other useful details about the node | This transcript was transcribed from `Mannose-6-Phosphate Receptor, Cation Dependent`, a `protein-coding gene` that is located on chromosome `12` (map_location: `12p13.31`) |        
 | Synonym | Alternative terms used for a node | `CD-M6PR, CD-MPR, MPR 46, MPR-46, MPR46, SMPR, cation-dependent mannose-6-phosphate receptor, 46-kDa mannose 6-phosphate receptor, CD Man-6-P receptor, Mr 46,000 Man6PR, small mannose 6-phosphate receptor` |        
 | DbXref | Mapped identifiers used when constructing the knowledge graph | `4074` |    
 
