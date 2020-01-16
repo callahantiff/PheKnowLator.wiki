@@ -22,7 +22,7 @@ python ./scripts/python/CreatesInputDocuments.py
   
 ### Master Resources  
 ***  
-**GitHub Repository Location:** [`resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/development/resources/resource_info.txt)  
+**GitHub Repository Location:** [`resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/resource_info.txt)  
 
 **Purpose:** This file is used as the master organizer for all project resources.   
 
