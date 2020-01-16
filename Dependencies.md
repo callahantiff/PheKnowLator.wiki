@@ -5,8 +5,9 @@ To successfully run the code included in this repository requires the preparatio
 2. [Ontology Data](#ontology-data)  
 3. [Class Edge Data](#class-edge-data)  
 4. [Instance Edge Data](#instance-edge-data) 
-5. [Creating Mapping, Filtering, and Label Datasets](#creation-of-mapping-filtering-and-labeling-data) 
-6. [Relation Data](#relation-data)  
+5. [Mapping and Filtering Data](#mapping-and-filtering-data) 
+6. [Relations Data](#relations-data)  
+7. [Node Metadata](#node-metadata)  
 
 <br>
 
@@ -128,9 +129,54 @@ gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protei
 
 ***
 
-### Creation of Mapping, Filtering, and Labeling Data 
+### Mapping and Filtering Data 
 ***  
-There were several other files that were needed in order to create data used for filtering, mapping, and labeling. For more details on what and how these data sources were created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook and the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/node_data/README.md) for additional information.
+There were several other files that were needed in order to create data used for filtering and mapping data during the creation of knowledge graph edges. For more details on what and how these data sources were created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook for additional information.   
+
+<br>
+
+***
+### Relations Data 
+***
+
+**Filename:** `INVERSE_RELATIONS.txt`
+
+The `owl:inverseOf` property is used to identify each relation's inverse. To make it easier to look up the inverse relations when building the knowledge graph, each relation/inverse relation pair is listed twice, for example:  
+- [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) `owl:inverseOf` [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025)  
+- [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025) `owl:inverseOf` [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) 
+
+The data in this file should look like:     
+```text
+  RO_0003000  RO_0003001
+  RO_0003001  RO_0003000
+  RO_0002233  RO_0002352
+  RO_0002352  RO_0002233
+```
+
+<br>
+ 
+**Filename:** `RELATIONS_LABELS.txt`
+
+Not all relations have an inverse (e.g. interactions). Even though there might not be an inverse relations, we still want to ensure that all interactions relations are symmetrically represented in the graph. To aid in this process, we need to be able to quickly look-up an edge and determine if it is an interaction. To help make this process more efficient, the algorithm expects a list of all relations and their labels in as a `.txt` file.  
+ 
+The data in this file should look like:     
+```text
+  RO_0002285  developmentally replaces
+  RO_0002287  part of developmental precursor of
+  RO_0002490  existence overlaps
+  RO_0002214  has prototype
+```
+
+<br>
+
+Please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook for code on how to create these files.
+
+<br> 
+
+***
+### Node Metadata
+***  
+The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, synonyms, and DbXrefs). If you's like to create and use node metadata, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook and run the code chunks listed under the **Gather Node Metadata Data** section. These code chunks should only be run once the edge lists have been created, but before the knowledge graph is constructed. For more details on what and how these data sources were created, please see the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/node_data/README.md) for additional information.
 
 <br>
 
@@ -155,60 +201,9 @@ The metadata will be used to create the following edges in the knowledge graph:
 - **Label** ➞ node `rdfs:label`  
 - **Description** ➞ node `obo:IAO_0000115` description 
 - **Synonyms** ➞ node `oboInOwl:hasExactSynonym` synonym 
-- **DbXref** ➞ node `oboInOwl:hasDbXref` DbXref  
-
-<br>   
-
-***   
-### Relation Data  
-*** 
-PheKnowLator can be built using a single set of provided relations (i.e. the `owl:ObjectProperty` or edge which is used to connect the nodes in the graph) with or without the inclusion of each relation's inverse.
+- **DbXref** ➞ node `oboInOwl:hasDbXref` DbXref 
 
 <br>
-
-🛑 *<b>CONSTRAINTS</b>* 🛑   
-If you would like the knowledge graph to include relations and their inverse relations, you must add the following
- to the `./resources/relations_data` repository (an example of what should be included in each of these is included below):    
-- A `.txt` file of all relations and their labels ➞ [Relations and Inverse Relations Data](#relations-and-inverse-relations-data)       
-- A `.txt` file of the relations and their inverse relations ➞ [Relations and Labels](#relations-and-labels)    
-
-<br>
-
-#### Relations and Inverse Relations Data 
-**Filename:** `INVERSE_RELATIONS.txt`
-
-The `owl:inverseOf` property is used to identify each relation's inverse. To make it easier to look up the inverse relations when building the knowledge graph, each relation/inverse relation pair is listed twice, for example:  
-- [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) `owl:inverseOf` [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025)  
-- [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025) `owl:inverseOf` [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) 
-
-The data in this file should look like:     
-```text
-  RO_0003000  RO_0003001
-  RO_0003001  RO_0003000
-  RO_0002233  RO_0002352
-  RO_0002352  RO_0002233
-```
-
-<br>
-
-#### Relations and Labels  
-**Filename:** `RELATIONS_LABELS.txt`
-
-Not all relations have an inverse (e.g. interactions). Even though there might not be an inverse relations, we still want to ensure that all interactions relations are symmetrically represented in the graph. To aid in this process, we need to be able to quickly look-up an edge and determine if it is an interaction. To help make this process more efficient, the algorithm expects a list of all relations and their labels in as a `.txt` file.  
- 
-The data in this file should look like:     
-```text
-  RO_0002285  developmentally replaces
-  RO_0002287  part of developmental precursor of
-  RO_0002490  existence overlaps
-  RO_0002214  has prototype
-```
-
-<br>
-
-Please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook for code on how to create these files.
-
-<br> 
   
 ___  
 ___
