@@ -130,7 +130,7 @@ gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protei
 
 ### Creation of Mapping, Filtering, and Labeling Data 
 ***  
-There were several other files that were needed in order to create data used for filtering, mapping, and labeling. For more details on what and how these data sources were created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook. 
+There were several other files that were needed in order to create data used for filtering, mapping, and labeling. For more details on what and how these data sources were created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook and the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/node_data/README.md) for additional information.
 
 <br>
 
@@ -148,14 +148,6 @@ At this time, the knowledge graph will include the following <u>metadata</u> typ
 | Description | A definition or other useful details about the node | This transcript was transcribed from `Mannose-6-Phosphate Receptor, Cation Dependent`, a `protein-coding gene` that is located on chromosome `12` (map_location: `12p13.31`) |        
 | Synonym | Alternative terms used for a node | `CD-M6PR, CD-MPR, MPR 46, MPR-46, MPR46, SMPR, cation-dependent mannose-6-phosphate receptor, 46-kDa mannose 6-phosphate receptor, CD Man-6-P receptor, Mr 46,000 Man6PR, small mannose 6-phosphate receptor` |        
 | DbXref | Mapped identifiers used when constructing the knowledge graph | `4074` |    
-
-<br>
-
-The metadata information will be used to create the following edges in the knowledge graph:  
-- **Label** ➞ node `rdfs:label`  
-- **Description** ➞ node `obo:IAO_0000115` description 
-- **Synonyms** ➞ node `oboInOwl:hasExactSynonym` synonym 
-- **DbXref** ➞ node `oboInOwl:hasDbXref` DbXref  
 
 <br>   
 
