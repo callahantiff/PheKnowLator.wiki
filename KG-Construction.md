@@ -110,7 +110,7 @@ All ontology data sources listed in [`ontology_source_list.txt`](https://github.
 
 <br>
 
-**Linked Open Data**
+**Linked Open Data**    
 All non-ontology data sources listed in the [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt) and [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt) files and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a directory.  
 
 <br>  
@@ -124,13 +124,15 @@ All non-ontology data sources listed in the [`class_source_list.txt`](https://gi
 
 <br>
 
-**Relations:** PheKnowLator can be built using a single set of provided relations (i.e. the owl:ObjectProperty or edge which is used to connect the nodes in the graph) with or without the inclusion of each relation's inverse. The `owl:inverseOf` property is used to identify each relation's inverse. To make it easier to look up the inverse relations when building the knowledge graph, each relation/inverse relation pair is listed twice, for example:  
+**Relations**   
+PheKnowLator can be built using a single set of provided relations (i.e. the owl:ObjectProperty or edge which is used to connect the nodes in the graph) with or without the inclusion of each relation's inverse. The `owl:inverseOf` property is used to identify each relation's inverse. To make it easier to look up the inverse relations when building the knowledge graph, each relation/inverse relation pair is listed twice, for example:  
 - [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) `owl:inverseOf` [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025)  
 - [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025) `owl:inverseOf` [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) 
 
 <br>
 
-**Node Metadata:** The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, synonyms, and DbXrefs).
+**Node Metadata**   
+The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, synonyms, and DbXrefs).
 
 | **Metadata Type** | **Definition** | **Metadata**  | 
 | :---: | :--- | :--- | 
