@@ -422,7 +422,6 @@
 
 **Files:**  
 - Downloaded Data:  
-  - All Pathway Identifiers: [`ReactomePathways.txt`](https://reactome.org/download/current/ReactomePathways.txt)
   - Chemical-Pathway Relations: [`ChEBI2Reactome_All_Levels.txt`](https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt)  
   - Chemical-Reaction Relations: [`ChEBI2ReactomeReactions.txt`](https://reactome.org/download/current/ChEBI2ReactomeReactions.txt) 
   - Complex-Complex, Chemical-Complex, Protein-Complex: [`ComplexParticipantsPubMedIdentifiers_human.txt`](https://reactome.org/download/current/ComplexParticipantsPubMedIdentifiers_human.txt)  
