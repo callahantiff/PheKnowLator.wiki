@@ -23,8 +23,8 @@ The [`main.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/main
 * [Create Knowledge Representation](#create-knowledge-representation)  
 * [Maps and Filtering Data](#maps-and-filtering-data)  
 * [Prepare Input Dependencies](#prepare-input-dependencies)  
-* [Download and process Ontology Data](#download-and-process-ontology-data)  
-* [Download Other Data](#download-other-data)  
+* [Download and process Edge Data](#download-and-process-ontology-data)  
+* [Prepare Knowledge Graph Relations and Metadata](#prepare-knowledge-graph-relations-and-metadata)  
 * [Build Knowledge Graph](#build-knowledge-graph)   
 * [Create Mechanism Embeddings](#create-mechanism-embeddings)  
 
@@ -62,14 +62,24 @@ The figure above contains the following edge types:
 
 ***
 
-###  Maps and Filtering Data
-Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to perform filtering. The [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) file documents the different files that were created. 
+###  Maps and Filtering Data  
+**Wiki Page:** [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)  
+**Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)    
+**Output:** [`Master_Edge_List_Dict.json`](https://www.dropbox.com/s/4j0vrwx26dh8hd1/Master_Edge_List_Dict.json?dl=1)
+
+<br>
+
+Prior to generating the required input dependency documents, the first step is to prepare the files needed to create mappings between identifiers and files that will be used to build the edges in the knowledge graph. The Jupyter Notebook referenced above documents the different files that were created and assists in their creation. 
 
 <br>  
 
 ***
 
 ### Prepare Input Dependencies
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)   
+
+<br>
+
 The current system uses four documents as instructions for building the knowledge graph. We call these instructions dependencies. We will briefly describe these dependencies here, but for more detailed information including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
 
 Users' who would like assistance with correctly assembling these documents should run the [`CreatesInputDocuments.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/CreatesInputDocuments.py) script from the command line by:
@@ -83,18 +93,53 @@ python ./scripts/python/CreatesInputDocuments.py
 ***
 
 ### Download and process Ontology Data  
+**Wiki Page:** [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)      
+**Output:**  
+- [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt)  
+- [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt)  
+- [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt)
+
+<br>
+
+**Ontology Data**  
 All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltoolshttps://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all ontologies imported by the ontology being downloaded are also downloaded and merged together. The following call is made for each ontology, using the the [`http://purl.obolibrary.org/obo/go.owl`](http://purl.obolibrary.org/obo/go.owl) as an example:  
 
 ```bash
 ./resources/lib/owltools http://purl.obolibrary.org/obo/go.owl --merge-import-closure -o ./resources/processed_data/go_with_imports.owl
 ```
 
+<br>
+
+**Linked Open Data**
+All non-ontology data sources listed in the [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt) and [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt) files and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a directory.  
+
 <br>  
 
 ***
 
-### Download Other Data  
-All non-ontology data sources listed in the [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt) and [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt) files and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a directory.   
+### Prepare Knowledge Graph Relations and Metadata  
+**Wiki Pages:** [Relations Data](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#relations-data), [Node Metadata](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#node-metadata)      
+**Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)   
+**Output:**  See each release sub-wiki page for details      
+
+<br>
+
+**Relations:** PheKnowLator can be built using a single set of provided relations (i.e. the owl:ObjectProperty or edge which is used to connect the nodes in the graph) with or without the inclusion of each relation's inverse. The `owl:inverseOf` property is used to identify each relation's inverse. To make it easier to look up the inverse relations when building the knowledge graph, each relation/inverse relation pair is listed twice, for example:  
+- [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) `owl:inverseOf` [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025)  
+- [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025) `owl:inverseOf` [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) 
+
+<br>
+
+**Node Metadata:** The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, synonyms, and DbXrefs).
+
+| **Metadata Type** | **Definition** | **Metadata**  | 
+| :---: | :--- | :--- | 
+| ID | Node identifiers for instance data sources | `ENST00000000412` |
+| Label | The primary label or name for the node | `M6PR` |       
+| Description | A definition or other useful details about the node | This transcript was transcribed from `Mannose-6-Phosphate Receptor, Cation Dependent`, a `protein-coding gene` that is located on chromosome `12` (map_location: `12p13.31`) |        
+| Synonym | Alternative terms used for a node | `CD-M6PR, CD-MPR, MPR 46, MPR-46, MPR46, SMPR, cation-dependent mannose-6-phosphate receptor, 46-kDa mannose 6-phosphate receptor, CD Man-6-P receptor, Mr 46,000 Man6PR, small mannose 6-phosphate receptor` |        
+| DbXref | Mapped identifiers used when constructing the knowledge graph | `4074` |    
+
 
 <br>  
 
