@@ -149,6 +149,14 @@ At this time, the knowledge graph will include the following <u>metadata</u> typ
 | Synonym | Alternative terms used for a node | `CD-M6PR, CD-MPR, MPR 46, MPR-46, MPR46, SMPR, cation-dependent mannose-6-phosphate receptor, 46-kDa mannose 6-phosphate receptor, CD Man-6-P receptor, Mr 46,000 Man6PR, small mannose 6-phosphate receptor` |        
 | DbXref | Mapped identifiers used when constructing the knowledge graph | `4074` |    
 
+<br>
+
+The metadata will be used to create the following edges in the knowledge graph:  
+- **Label** ➞ node `rdfs:label`  
+- **Description** ➞ node `obo:IAO_0000115` description 
+- **Synonyms** ➞ node `oboInOwl:hasExactSynonym` synonym 
+- **DbXref** ➞ node `oboInOwl:hasDbXref` DbXref  
+
 <br>   
 
 ***   
