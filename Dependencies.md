@@ -182,6 +182,7 @@ The knowledge graph can be built with or without the inclusion of instance node 
 
 🛑 *<b>CONSTRAINTS</b>* 🛑  
 The algorithm makes the following assumptions:
+- If metadata is provided, only those edges with nodes that have metadata will be created. All valid edges without metadata will be discarded.  
 - All data files with node metadata are in the `./resources/node_data` repository
 - Each metadata file, in addition to the primary node identifier (labeled as `ID`), will contain 1 to 3 columns labeled: `Label`, `Description`, and `Synonym`. An example of these data types is shown below. 
 
