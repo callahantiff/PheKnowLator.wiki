@@ -176,14 +176,14 @@ Please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKno
 ***
 ### Node Metadata
 ***  
-The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, synonyms, and DbXrefs). If you'd like to create and use node metadata, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook and run the code chunks listed under the **Gather Node Metadata Data** section. These code chunks should only be run once the edge lists have been created, but before the knowledge graph is constructed. For more details on what and how these data sources were created, please see the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/node_data/README.md) for additional information.
+The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms). If you'd like to create and use node metadata, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook and run the code chunks listed under the **Gather Node Metadata Data** section. These code chunks should only be run once the edge lists have been created, but before the knowledge graph is constructed. For more details on what and how these data sources were created, please see the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/node_data/README.md) for additional information.
 
 <br>
 
 🛑 *<b>CONSTRAINTS</b>* 🛑  
 The algorithm makes the following assumptions:
 - All data files with node metadata are in the `./resources/node_data` repository
-- Each metadata file, in addition to the primary node identifier (labeled as `ID`), will contain 1 to 4 columns labeled: `Label`, `Description`, `Synonym`, and `DbXref`. An example of these data types is shown below. 
+- Each metadata file, in addition to the primary node identifier (labeled as `ID`), will contain 1 to 3 columns labeled: `Label`, `Description`, and `Synonym`. An example of these data types is shown below. 
 
 At this time, the knowledge graph will include the following <u>metadata</u> types for a [`transcript`]() identifier `ENST00000000412`:  
 
@@ -192,8 +192,7 @@ At this time, the knowledge graph will include the following <u>metadata</u> typ
 | ID | Node identifiers for instance data sources | `ENST00000000412` |
 | Label | The primary label or name for the node | `M6PR` |       
 | Description | A definition or other useful details about the node | This transcript was transcribed from `Mannose-6-Phosphate Receptor, Cation Dependent`, a `protein-coding gene` that is located on chromosome `12` (map_location: `12p13.31`) |        
-| Synonym | Alternative terms used for a node | `CD-M6PR, CD-MPR, MPR 46, MPR-46, MPR46, SMPR, cation-dependent mannose-6-phosphate receptor, 46-kDa mannose 6-phosphate receptor, CD Man-6-P receptor, Mr 46,000 Man6PR, small mannose 6-phosphate receptor` |        
-| DbXref | Mapped identifiers used when constructing the knowledge graph | `4074` |    
+| Synonym | Alternative terms used for a node | `CD-M6PR, CD-MPR, MPR 46, MPR-46, MPR46, SMPR, cation-dependent mannose-6-phosphate receptor, 46-kDa mannose 6-phosphate receptor, CD Man-6-P receptor, Mr 46,000 Man6PR, small mannose 6-phosphate receptor` |          
 
 <br>
 
@@ -201,7 +200,6 @@ The metadata will be used to create the following edges in the knowledge graph:
 - **Label** ➞ node `rdfs:label`  
 - **Description** ➞ node `obo:IAO_0000115` description 
 - **Synonyms** ➞ node `oboInOwl:hasExactSynonym` synonym 
-- **DbXref** ➞ node `oboInOwl:hasDbXref` DbXref 
 
 <br>
   
