@@ -12,7 +12,7 @@
 <br>  
 
 ***
-##Knowledge Graph Construction 
+## Knowledge Graph Construction 
 *** 
 #### The primary steps involved in this process include: 
 
