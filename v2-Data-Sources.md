@@ -29,7 +29,7 @@
 **Citation:**  
 > Bard J, Rhee SY, Ashburner M. [An ontology for cell types](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-2-r21). Genome Biology. 2005;6(2):R21 
 
-**Usage:** Utilized to help connect transcripts and proteins to cells. Additionally, the edges between this ontology and the other ontologies it imports were utilized:
+**Usage:** Utilized to connect `transcripts` and `proteins` to `cells`. Additionally, the edges between this ontology and its dependencies are utilized:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)** 
 - **[`GO`](http://geneontology.org/)**  
 - **[`PATO`](https://github.com/pato-ontology/pato/)** 
@@ -50,7 +50,7 @@
 **Citation:**  
 > Sarntivijai S, Lin Y, Xiang Z, Meehan TF, Diehl AD, Vempati UD, Schürer SC, Pang C, Malone J, Parkinson H, Liu Y. [CLO: the cell line ontology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387853/). Journal of Biomedical Semantics. 2014;5(1):37 
 
-**Usage:** Utilized this ontology to map cell lines to transcripts, genes, and proteins in addition to the edges between this ontology and the other ontologies it imports: 
+**Usage:** Utilized this ontology to map `cell lines` to `transcripts` and `proteins`. Additionally, the edges between this ontology and its dependencies are utilized: 
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
 - **[`DOID`](http://disease-ontology.org/)**
 - **[`NCBITaxon`](https://github.com/obophenotype/ncbitaxon)**
@@ -69,6 +69,8 @@
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
 
+**Usage:** Utilized to connect `chemicals` to `complexes`, `diseases`, `genes`, `GO biological processes`, `GO cellular components`, `GO molecular functions`, `pathways`, `phenotypes`, `reactions`, and `transcripts`. 
+
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)      
 
 <br>
@@ -84,7 +86,7 @@
 > 
 > The Gene Ontology Consortium. [The Gene Ontology Resource: 20 years and still GOing strong](https://academic.oup.com/nar/article/47/D1/D330/5160994). Nucleic Acids Research. 2018;47(D1):D330-8
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+**Usage:** Utilized to connect `biological processes`, `cellular components`, and `molecular functions` to `chemicals`, `pathways`, and `proteins`. Additionally, the edges between this ontology and its dependencies are utilized: 
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
 - **[`NCBITaxon`](https://github.com/obophenotype/ncbitaxon)**
 - **[`RO`](https://github.com/oborel/obo-relations/)**  
@@ -105,7 +107,7 @@
 **Citation:**  
 > Schriml LM, Mitraka E, Munro J, Tauber B, Schor M, Nickle L, Felix V, Jeng L, Bearer C, Lichenstein R, Bisordi K. [Human Disease Ontology 2018 update: classification, content and workflow expansion](https://academic.oup.com/nar/article-abstract/47/D1/D955/5165342). Nucleic Acids Research. 2018;47(D1):D955-62   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+**Usage:** Utilized to connect `diseases` to `chemicals`, `phenotypes`, `genes`, and `variants`. Additionally, the edges between this ontology and its dependencies are utilized:
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**
 - **[`GO`](http://geneontology.org/)**  
@@ -125,7 +127,7 @@
 **Citation:**  
 > Köhler S, Carmody L, Vasilevsky N, Jacobsen JO, Danis D, Gourdine JP, Gargano M, Harris NL, Matentzoglu N, McMurry JA, Osumi-Sutherland D. [Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources](https://academic.oup.com/nar/article-abstract/47/D1/D1018/5198478). Nucleic Acids Research. 2018;47(D1):D1018-27
    
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+**Usage:** Utilized to connect `phenotypes` to `chemicals`, `diseases`, `genes`, and `variants`. Additionally, the edges between this ontology and its dependencies are utilized: 
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**
 - **[`GO`](http://geneontology.org/)**  
@@ -146,7 +148,7 @@
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports:
+**Usage:** Utilized to connect `proteins` to `chemicals`, `genes`, `anatomy`, `catalysts`, `cell lines`, `cofactors`, `complexes`, `GO biological processes`, `GO cellular components`, `GO molecular functions`, `pathways`, `proteins`, `reactions`, and `transcripts`. Additionally, the edges between this ontology and its dependencies are utilized:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
 - **[`DOID`](http://disease-ontology.org/)**  
 - **[`GO`](http://geneontology.org/)**  
@@ -188,7 +190,7 @@
 **Citation:**  
 > Mungall CJ, Torniai C, Gkoutos GV, Lewis SE, Haendel MA. [Uberon, an integrative multi-species anatomy ontology](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5). Genome Biology. 2012;13(1):R5   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+**Usage:** Utilized to connect `tissues`, `fluids`, and `cells` to `proteins` and `transcripts`. Additionally, the edges between this ontology and its dependencies are utilized:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
 - **[`GO`](http://geneontology.org/)**  
@@ -209,7 +211,7 @@
 >
 > Xiang Z, Todd T, Ku KP, Kovacic BL, Larson CB, Chen F, Hodges AP, Tian Y, Olenzek EA, Zhao B, Colby LA. [VIOLIN: vaccine investigation and online information network](https://academic.oup.com/nar/article-abstract/36/suppl_1/D923/2505793). Nucleic Acids Research. 2007;36(suppl_1):D923-8   
 
-**Usage:** Utilizing the edges between this ontology and the other ontologies it imports: 
+**Usage:** Utilized the edges between this ontology and its dependencies are utilized:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
 - **[`DOID`](http://disease-ontology.org/)**    
 - **[`GO`](http://geneontology.org/)**  
@@ -238,7 +240,7 @@
 >
 >Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
     
-**Usage:** To obtain mappings between MeSH identifiers and ChEBI identifiers. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/NCBO_rest_api.py) script.    
+**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/NCBO_rest_api.py) script.    
 
 **Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=1)  
 
@@ -255,7 +257,7 @@
 **Citations:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
-**Usage:** This data was used to create variant-gene relations in the knowledge graph.     
+**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records with a GRCH38 assembly,       
 
 **Files:**   
 - Downloaded Data: [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
