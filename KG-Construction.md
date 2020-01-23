@@ -77,6 +77,8 @@ Prior to generating the required input dependency documents, the first step is t
 ***
 ### Build Knowledge Graph  
 ***  
+The knowledge graph build algorithm has been designed to run from three different stages of development: `full` (runs the full knowledge graph build, except graph closure), `partial` (runs the build algorithm up through merging ontologies adding edge data, which excludes closure, the removal of metadata, and the creation of edge lists), and `post-closure` (searches for a closed knowledge graph `.owl` file and then performs the steps to remove owl semantics metadata and create edge lists).
+
 #### The Knowledge Graph is Built Using the Following Steps: 
 
 **STEP 1: Download and process Ontology Data**  
