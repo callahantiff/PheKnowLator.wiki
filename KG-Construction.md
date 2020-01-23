@@ -63,7 +63,7 @@ python ./scripts/python/CreatesInputDocuments.py
 
 ***
 
-###  Maps and Filtering Data  
+### Maps and Filtering Data  
 ***  
 **Wiki Page:** [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)  
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)    
@@ -168,7 +168,7 @@ For both edge lists, we there is a `.txt` file that contains the node labels pro
 <br>  
 
 ***
-###  Close Knowledge Graph  
+### Close Knowledge Graph  
 ***   
 We are in the process of determining the best reasoner to use. Please see the [Reasoner Evaluation](https://github.com/callahantiff/PheKnowLator/wiki/Reasoner-Evaluation) Wiki page for more information on this analysis.If you'd like to close the graph, you can use the reasoners that are available in [OWLTools API](https://github.com/owlcollab/owltools/wiki). If you have installed it, then run this from the command line from project directory root:   
 
@@ -182,7 +182,7 @@ Once you have closed the knowledge graph, make sure that you include `_Closed<<r
 <br>
 
 ***
-###  Create Mechanism Embeddings   
+### Create Mechanism Embeddings   
 ***  
 There are several ways to generate embeddings from a knowledge graph. In this repository, we provide embeddings for a version of the [DeepWalk algorithm](https://github.com/xgfs/deepwalk-c) implemented in `C++`. Using this algorithm, we have generated two types of embeddings:  
 1. **Knowledge Graph - Not Closed:** The merged and cleaned knowledge graph with no additional inference.   
