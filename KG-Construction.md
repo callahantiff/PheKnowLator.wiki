@@ -170,7 +170,7 @@ For both edge lists, we there is a `.txt` file that contains the node labels pro
 ***
 ### Close Knowledge Graph  
 ***   
-We are in the process of determining the best reasoner to use. Please see the [Reasoner Evaluation](https://github.com/callahantiff/PheKnowLator/wiki/Reasoner-Evaluation) Wiki page for more information on this analysis.If you'd like to close the graph, you can use the reasoners that are available in [OWLTools API](https://github.com/owlcollab/owltools/wiki). If you have installed it, then run this from the command line from project directory root:   
+We are in the process of determining the best reasoner to use. Please see the [Reasoner Evaluation](https://github.com/callahantiff/PheKnowLator/wiki/Reasoner-Evaluation) Wiki page for more information on this analysis. If you'd like to close the graph, you can use the reasoners that are available in [OWLTools API](https://github.com/owlcollab/owltools/wiki). If you have installed it, then run this from the command line from project directory root:   
 
   ```bash
 ./resources/lib/owltools ./resources/knowledge_graphs/[input_graph_filename.owl] --reasoner elk --run-reasoner --assert-implied -o resources/knowledge_graphs/[output_graph_name]_Closed_ELK.owl
