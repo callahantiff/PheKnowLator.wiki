@@ -240,7 +240,7 @@
 >
 >Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
     
-**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/NCBO_rest_api.py) script.    
+**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/NCBO_rest_api.py) script.    
 
 **Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=1)  
 
@@ -257,7 +257,10 @@
 **Citations:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
-**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records with a GRCH38 assembly,       
+**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:
+- `Assembly` = "GRCH38"  
+- `ClinSigSimple` = " 1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"  
+- `ReviewStatus` = "criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline", and "criteria provided, single submitter"        
 
 **Files:**   
 - Downloaded Data: [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
@@ -278,7 +281,17 @@
 >
 > Davis AP, Grondin CJ, Johnson RJ, Sciaky D, McMorran R, Wiegers J, Wiegers TC, Mattingly CJ. [The comparative toxicogenomics database: update 2019](https://academic.oup.com/nar/article-abstract/47/D1/D948/5106145). Nucleic Acids Research. 2018;47(D1):D948-54   
 
-**Usage:** These data were obtained in order to build specific relationships in the knowledge graph, including: chemical-gene, chemical-Gene Ontology, chemical-disease, and gene-pathway.  
+**Usage:** Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included: 
+- `chemical-disease`: `DirectEvidence` != "" 
+- `chemical-gene`: `Organism` == "Homo sapiens" and `GeneForms` == "gene"
+- `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` < "0.0001"  
+- `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component" and `Interaction` < "0.0001"    
+- `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" and `Interaction` < "0.0001"    
+- `chemical-phenotype`: `DirectEvidence` != ""
+- `chemical-protein`: `Organism` == "Homo sapiens" and `GeneForms` == "protein"
+- `chemical-rna`: `Organism` == "Homo sapiens" and `GeneForms` == "mRNA"
+- `gene-pathway` edges: `PathwayName` == `R-HSA-`
+
 
 **Downloaded Data:**  
 - Chemical-Gene Relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
@@ -301,7 +314,7 @@
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Usage:** Data from this source was used to create mappings between diseases and phenotypes as well as between different types of disease and phenotype identifiers, specifically:      
+**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `EI` >= "0.70". Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:      
 - OMIM, ORPHA, UMLS ➞ DOID 
 - OMIM, ORPHA, UMLS ➞ HPO  
 
@@ -357,7 +370,7 @@
 **Citations:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
 
-**Usage:** This data was used to create human gene-gene interactions in the knowledge graph.   
+**Usage:** Utilized to create `gene-gene` edges. The original data is filtered such that only records meeting the following criteria were included: `weight` >= "0.00012" (top 25%).
   
 **Downloaded Data:** [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
 
@@ -374,7 +387,7 @@
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized Zooma to automatically the 153 unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Onotlogy, and UBERON ontology term. This resulted in a total of 281 mappings (1.84 mappings/concepts).   
+**Usage:** Utilized Zooma to automatically the 153 unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of 281 mappings (1.84 mappings/concepts).   
 
 **Files:**  
 - Downloaded Data:   
@@ -420,7 +433,16 @@
 **Citation:**   
 > Fabregat A, Jupe S, Matthews L, Sidiropoulos K, Gillespie M, Garapati P, Haw R, Jassal B, Korninger F, May B, Milacic M. [The reactome pathway knowledgebase](https://academic.oup.com/nar/article-abstract/46/D1/D649/4626770). Nucleic Acids Research. 2017;46(D1):D649-55  
 
-**Usage:** These data were obtained in order to build specific relationships in the knowledge graph, including: protein-complex, protein-reaction, complex-complex, chemical-complex, and pathway-Gene Ontology.
+**Usage:** Utilized to create `chemical-complex`, `chemical-pathway`, `chemical-reaction`, `GO Biological process-pathway`, `pathway-GO Cellular component`, `GO Molecular function-pathway`, `protein-complex`, `protein-pathway`, and `protein-reaction` edges. The original data is filtered such that only records meeting the following criteria were included:  
+- `chemical-complex`: No filtering  
+- `chemical-pathway`: column[5] == "Homo sapiens"       
+- `chemical-reaction`: column[5] == "Homo sapiens"    
+- `GO Biological process-pathway`: column[5] startswith "REACTOME", column[8] == "P", and column[12] == "taxon:9606"    
+- `pathway-GO Cellular component`: column[5] startswith "REACTOME", column[8] == "C", and column[12] == "taxon:9606"  
+- `GO Molecular function-pathway`: column[5] startswith "REACTOME", column[8] == "F", and column[12] == "taxon:9606"  
+- `protein-complex`: None  
+- `protein-pathway`: column[5] == "Homo sapiens"  
+- `protein-reaction`: column[5] == "Homo sapiens"  
 
 **Files:**  
 - Downloaded Data:  
@@ -451,7 +473,7 @@
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
 
-**Usage:** This data was used to create human protein-protein interactions in the knowledge graph.    
+**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700".    
 
 **Downloaded Data:** [`9606.protein.links.v10.5.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
 
