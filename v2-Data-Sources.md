@@ -292,7 +292,6 @@
 - `chemical-rna`: `Organism` == "Homo sapiens" and `GeneForms` == "mRNA"
 - `gene-pathway` edges: `PathwayName` == `R-HSA-`
 
-
 **Downloaded Data:**  
 - Chemical-Gene Relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
 - Chemical-Disease/Phenotype Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
@@ -339,7 +338,7 @@
 **Citations:**    
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
 
-**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with NCBI Gene identifiers, UniProt Accession identifiers, and Protein Ontology identifiers in the knowledge graph:  
+**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with NCBI Gene identifiers, UniProt Accession identifiers, and Protein Ontology identifiers in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):  
 - Gene Ensembl IDs ➞ Transcript Ensembl IDs
 - Ensembl Transcript IDs ➞ Protein Ontology IDs (when combined with [UniProt Mappings](#uniprot-knowledgebase) and [Protein Ontology Mappings](#protein-ontology))  
 - Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [NCBI Gene Mappings](#ncbi-gene))    
@@ -412,7 +411,7 @@
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between Ensembl transcripts, Ensembl genes, and Entrez gene identifiers. This data is joined with data listed under the UniProt Knowledgebase section, including:    
+**Usage:** Parsing NCBI Gene data to obtain mappings between Ensembl transcripts, Ensembl genes, and Entrez gene identifiers. This data is joined with data listed under the UniProt Knowledgebase section, including (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):    
 - Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [Ensembl Mappings](#ensembl))    
 - Entrez Gene IDs ➞ Transcript Ensembl IDs (when combined with [Ensembl Mappings](#ensembl)) 
 - Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl), and [UniProt Mappings](#uniprot-knowledgebase))  
@@ -490,7 +489,7 @@
 **Citation:**   
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
-**Usage:** To obtain cofactor/catalyst-protein relations, protein-coding gene-protein relations, and mappings between the following identifier types:    
+**Usage:** To obtain cofactor/catalyst-protein relations, protein-coding gene-protein relations, and mappings between the following identifier types (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):    
 - Ensembl Transcript IDs ➞ Protein Ontology IDs (when combined with [Ensembl Mappings](#ensembl) and [Protein Ontology Mappings](#protein-ontology))     
 - Gene Ensembl IDs ➞ Protein Ontology IDs (when combined with [Ensembl Mappings](#ensembl) and [Protein Ontology Mappings](#protein-ontology))   
 - Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl), and [NCBI Gene Mappings](#ncbi-gene))
