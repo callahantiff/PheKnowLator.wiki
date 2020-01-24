@@ -78,6 +78,7 @@ Prior to generating the required input dependency documents, the first step is t
 ### Build Knowledge Graph  
 ***  
 The knowledge graph build algorithm has been designed to run from three different stages of development: `full` (runs the full knowledge graph build, except graph closure), `partial` (runs the build algorithm up through merging ontologies adding edge data, which excludes closure, the removal of metadata, and the creation of edge lists), and `post-closure` (searches for a closed knowledge graph `.owl` file and then performs the steps to remove owl semantics metadata and create edge lists).
+- if you want to build a knowledge graph and don't care
 
 #### The Knowledge Graph is Built Using the Following Steps: 
 
@@ -111,7 +112,7 @@ Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/
 <br>
 
 ***
-**STEP 3: Build Edge Lists from Non-Ontology Data** 
+**STEP 3: Build Edge Lists from Non-Ontology Data**   
 **Output:** [`Master_Edge_List_Dict.json`](https://www.dropbox.com/s/4j0vrwx26dh8hd1/Master_Edge_List_Dict.json?dl=1)
 
 To add data that is not from an ontology, we need to create new ontology annotations. This is done by asserting a new relation between the instance and an instance of the ontology class the instance is joined with.
@@ -124,7 +125,7 @@ For example to assert the following relations:  Morphine ➞ `isSubstanceThatTre
 <br>
 
 ***
-**STEP 4: Prepare Knowledge Graph Relations and Metadata**  
+**STEP 4: Handle Knowledge Graph Relations and Node Metadata**  
 **Wiki Pages:** [Relations Data](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#relations-data), [Node Metadata](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#node-metadata)      
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)   
 **Output:**  See each release sub-wiki page for details      
