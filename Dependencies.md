@@ -138,6 +138,17 @@ There were several other files that were needed in order to create data used for
 ***
 ### Relations Data 
 ***
+PheKnowLator can be built using a single set of provided relations (i.e. the `owl:ObjectProperty` or edge which is used to connect the nodes in the graph) with or without the inclusion of each relation's inverse.
+
+<br>
+
+🛑 *<b>CONSTRAINTS</b>* 🛑   
+If you would like the knowledge graph to include relations and their inverse relations, you must add the following to
+ the `./resources/relations_data` repository (an example of what should be included in each of these is included  below):    
+- A `.txt` file of all relations and their labels     
+- A `.txt` file of the relations and their inverse relations    
+
+<br>
 
 **Filename:** `INVERSE_RELATIONS.txt`
 
@@ -183,7 +194,7 @@ The knowledge graph can be built with or without the inclusion of instance node 
 🛑 *<b>CONSTRAINTS</b>* 🛑  
 The algorithm makes the following assumptions:
 - If metadata is provided, only those edges with nodes that have metadata will be created. All valid edges without metadata will be discarded.  
-- All data files with node metadata are in the `./resources/node_data` repository
+- All data files with node metadata are in the `./resources/node_data` repository.
 - Each metadata file, in addition to the primary node identifier (labeled as `ID`), will contain 1 to 3 columns labeled: `Label`, `Description`, and `Synonym`. An example of these data types is shown below. 
 
 At this time, the knowledge graph will include the following <u>metadata</u> types for a [`transcript`]() identifier `ENST00000000412`:  
