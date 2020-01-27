@@ -25,7 +25,7 @@
 
 <br>  
 
-The [`main.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/main.ipynb) Juptyper notebook provides a user-friendly walk through of the knowledge graph build process.
+The [Main.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Main.ipynb) Jupyter notebook provides a user-friendly walk through of the knowledge graph build process.
 
 <br>
 
@@ -53,10 +53,10 @@ In this figure, the color of the square represents the data type: yellow (_class
 
 The current system uses four documents as instructions for building the knowledge graph. We call these instructions dependencies. We will briefly describe these dependencies here, but for more detailed information including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
 
-Users' who would like assistance with correctly assembling these documents should run the [`CreatesInputDocuments.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/CreatesInputDocuments.py) script from the command line by:
+Users' who would like assistance with correctly assembling these documents should run the [`creates_input_documents.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/creates_input_documents.py) script from the command line by:
 
 ```bash
-python ./scripts/python/CreatesInputDocuments.py
+python ./scripts/python/creates_input_documents.py
 ```
 
 <br>  
