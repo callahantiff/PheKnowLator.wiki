@@ -12,10 +12,10 @@ To successfully run the code included in this repository requires the preparatio
 <br>
 
 **Programmatic Assistance**  
-Users' who would like assistance with assembling the required input documents should run the [`CreatesInputDocuments.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/CreatesInputDocuments.py) script from the command line:
+Users' who would like assistance with assembling the required input documents should run the [`creates_input_documents.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/creates_input_documents.py) script from the command line:
 
 ```bash
-python ./scripts/python/CreatesInputDocuments.py
+python ./scripts/python/creates_input_documents.py
 ```
 
 ***  
