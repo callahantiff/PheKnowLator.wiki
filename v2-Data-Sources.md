@@ -231,7 +231,7 @@
 
 <img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771819-c8567880-1d2f-11ea-9668-5b70ef5beff9.png">
 
-## BioPortal: Mapping MESH Identifiers to ChEBI Identifiers  
+## BioPortal  
             
 **Release:** `2019-08-28` Manually created using the LOOM algorithm via the BioPortal REST API      
 **Homepage:** **[`BioPortal`](http://data.bioontology.org/documentation)**     
