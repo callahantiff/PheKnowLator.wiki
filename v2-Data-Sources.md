@@ -254,14 +254,14 @@
            
 **Release:** `2019-12-20`   
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/clinvar/`](https://www.ncbi.nlm.nih.gov/clinvar/)**     
-**Citations:**    
+**Citation:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
 **Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:
 - `Assembly` = "GRCH38"  
 - `ClinSigSimple` = `1`  
-  - "1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"  
-- `ReviewStatus` = "criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline", and "criteria provided, single submitter"        
+  - >1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"  
+- `ReviewStatus` in ["criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline", and "criteria provided, single submitter"]        
 
 **Files:**   
 - Downloaded Data: [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
@@ -309,7 +309,7 @@
             
 **Release:** `v6.0`   
 **Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**     
-**Citations:**    
+**Citation:**    
 > Gene-disease association data retrieved from DisGeNET v6.0 ([http://www.disgenet.org/](http://www.disgenet.org/)), Integrative Biomedical Informatics Group GRIB/IMIM/UPF. [December, 2019].
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
@@ -336,7 +336,7 @@
              
 **Release:** `98`   
 **Homepage:** **[`https://uswest.ensembl.org/index.html`](https://uswest.ensembl.org/index.html)**     
-**Citations:**    
+**Citation:**    
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
 
 **Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with NCBI Gene identifiers, UniProt Accession identifiers, and Protein Ontology identifiers in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):  
@@ -367,7 +367,7 @@
              
 **Release:** `2017-03-14`   
 **Homepage:** **[`https://genemania.org/`](https://genemania.org/)**     
-**Citations:**    
+**Citation:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
 
 **Usage:** Utilized to create `gene-gene` edges. The original data is filtered such that only records meeting the following criteria were included: `weight` >= "0.00012" (top 25%).
@@ -390,14 +390,36 @@
 **Usage:** Utilized to create edges between `non-coding rna-cell` and `non-coding rna-anatomy` edges. The original data was filtered such that only those edges were the median TPM `>=1.0` were included. It should also be noted that we chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE) "The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases)." The file contains `54` unique tissue and/or cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON AND EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
 
 **Files:**  
-- Downloaded Data:   
-  - [`GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct`](https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz)
+- Downloaded Data: [`GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct`](https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz)
 
 - Mapping Results: [`zooma_tissue_cell_mapping_04JAN2020.xlsx`](https://www.dropbox.com/s/lxp8vxj39eumvcn/zooma_tissue_cell_mapping_04JAN2020.xlsx?dl=1)    
 
 - Generated Data:  
+The final mapping set was combined with terms from the [Human Protein Atlas](https://www.proteinatlas.org/), see [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/t#human-protein-atlas) for more information.
   - Final Term Mapping: [`HPA_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/dsh1x88u6251w76/HPA_TISSUE_CELL_MAP.txt?dl=1)   
   - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_RNA_GENE_PROTEIN_EDGES.txt`](https://www.dropbox.com/s/vww5mif0i8h7bhj/HPA_RNA_GENE_PROTEIN_EDGES.txt?dl=1)
+
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)        
+
+<br>
+
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73328621-b1081780-4217-11ea-9523-77e2770abd62.png">
+
+## HUGO Gene Nomenclature Committee  
+            
+**Release:** `2020-01-28`       
+**Homepage:** **[`https://www.genenames.org/`](https://www.genenames.org/)**      
+**Citations:** 
+>HGNC Database, HUGO Gene Nomenclature Committee (HGNC), European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton, Cambridge CB10 1SD, United Kingdom [www.genenames.org](https://www.genenames.org/)
+> 
+>Yates B, Braschi B, Gray K, Seal R, Tweedie S, Bruford E. [Genenames.org: the HGNC and VGNC Resources in 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210531/). Nucleic Acids Research. 2017;45(D1):D619-625 
+   
+**Usage:** Parsing HUGO data to obtain mappings between Ensembl genes, Entrez gene, and UniProt protein identifiers. This data was joined with data listed under the UniProt Knowledgebase section, including (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):    
+- Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [Ensembl Mappings](#ensembl))    
+- Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl), and [UniProt Mappings](#uniprot-knowledgebase))  
+
+**Files:**  
+- Downloaded Data: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)           
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -415,8 +437,7 @@
 **Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges. Evidence between gene and RNA expression in specific tissue types was derived by HPA, such that the [consensus normalized expression](https://www.proteinatlas.org/about/assays+annotation#normalization_rna) was `>=1.0`. Zooma was utilized to automatically the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).   
 
 **Files:**  
-- Downloaded Data:   
-  - [`proteinatlas_search.tsv`](https://www.proteinatlas.org/api/search_download.php?search=&columns=g,eg,up,pe,rnatsm,rnaclsm,rnacasm,rnabrsm,rnabcsm,rnablsm,scl,t_RNA_adipose_tissue,t_RNA_adrenal_gland,t_RNA_amygdala,t_RNA_appendix,t_RNA_basal_ganglia,t_RNA_bone_marrow,t_RNA_breast,t_RNA_cerebellum,t_RNA_cerebral_cortex,t_RNA_cervix,_uterine,t_RNA_colon,t_RNA_corpus_callosum,t_RNA_ductus_deferens,t_RNA_duodenum,t_RNA_endometrium_1,t_RNA_epididymis,t_RNA_esophagus,t_RNA_fallopian_tube,t_RNA_gallbladder,t_RNA_heart_muscle,t_RNA_hippocampal_formation,t_RNA_hypothalamus,t_RNA_kidney,t_RNA_liver,t_RNA_lung,t_RNA_lymph_node,t_RNA_midbrain,t_RNA_olfactory_region,t_RNA_ovary,t_RNA_pancreas,t_RNA_parathyroid_gland,t_RNA_pituitary_gland,t_RNA_placenta,t_RNA_pons_and_medulla,t_RNA_prostate,t_RNA_rectum,t_RNA_retina,t_RNA_salivary_gland,t_RNA_seminal_vesicle,t_RNA_skeletal_muscle,t_RNA_skin_1,t_RNA_small_intestine,t_RNA_smooth_muscle,t_RNA_spinal_cord,t_RNA_spleen,t_RNA_stomach_1,t_RNA_testis,t_RNA_thalamus,t_RNA_thymus,t_RNA_thyroid_gland,t_RNA_tongue,t_RNA_tonsil,t_RNA_urinary_bladder,t_RNA_vagina,t_RNA_B-cells,t_RNA_dendritic_cells,t_RNA_granulocytes,t_RNA_monocytes,t_RNA_NK-cells,t_RNA_T-cells,t_RNA_total_PBMC,cell_RNA_A-431,cell_RNA_A549,cell_RNA_AF22,cell_RNA_AN3-CA,cell_RNA_ASC_diff,cell_RNA_ASC_TERT1,cell_RNA_BEWO,cell_RNA_BJ,cell_RNA_BJ_hTERT+,cell_RNA_BJ_hTERT+_SV40_Large_T+,cell_RNA_BJ_hTERT+_SV40_Large_T+_RasG12V,cell_RNA_CACO-2,cell_RNA_CAPAN-2,cell_RNA_Daudi,cell_RNA_EFO-21,cell_RNA_fHDF/TERT166,cell_RNA_HaCaT,cell_RNA_HAP1,cell_RNA_HBEC3-KT,cell_RNA_HBF_TERT88,cell_RNA_HDLM-2,cell_RNA_HEK_293,cell_RNA_HEL,cell_RNA_HeLa,cell_RNA_Hep_G2,cell_RNA_HHSteC,cell_RNA_HL-60,cell_RNA_HMC-1,cell_RNA_HSkMC,cell_RNA_hTCEpi,cell_RNA_hTEC/SVTERT24-B,cell_RNA_hTERT-HME1,cell_RNA_HUVEC_TERT2,cell_RNA_K-562,cell_RNA_Karpas-707,cell_RNA_LHCN-M2,cell_RNA_MCF7,cell_RNA_MOLT-4,cell_RNA_NB-4,cell_RNA_NTERA-2,cell_RNA_PC-3,cell_RNA_REH,cell_RNA_RH-30,cell_RNA_RPMI-8226,cell_RNA_RPTEC_TERT1,cell_RNA_RT4,cell_RNA_SCLC-21H,cell_RNA_SH-SY5Y,cell_RNA_SiHa,cell_RNA_SK-BR-3,cell_RNA_SK-MEL-30,cell_RNA_T-47d,cell_RNA_THP-1,cell_RNA_TIME,cell_RNA_U-138_MG,cell_RNA_U-2_OS,cell_RNA_U-2197,cell_RNA_U-251_MG,cell_RNA_U-266/70,cell_RNA_U-266/84,cell_RNA_U-698,cell_RNA_U-87_MG,cell_RNA_U-937,cell_RNA_WM-115,blood_RNA_basophil,blood_RNA_classical_monocyte,blood_RNA_eosinophil,blood_RNA_gdT-cell,blood_RNA_intermediate_monocyte,blood_RNA_MAIT_T-cell,blood_RNA_memory_B-cell,blood_RNA_memory_CD4_T-cell,blood_RNA_memory_CD8_T-cell,blood_RNA_myeloid_DC,blood_RNA_naive_B-cell,blood_RNA_naive_CD4_T-cell,blood_RNA_naive_CD8_T-cell,blood_RNA_neutrophil,blood_RNA_NK-cell,blood_RNA_non-classical_monocyte,blood_RNA_plasmacytoid_DC,blood_RNA_T-reg,blood_RNA_total_PBMC,brain_RNA_amygdala,brain_RNA_basal_ganglia,brain_RNA_cerebellum,brain_RNA_cerebral_cortex,brain_RNA_hippocampal_formation,brain_RNA_hypothalamus,brain_RNA_midbrain,brain_RNA_olfactory_region,brain_RNA_pons_and_medulla,brain_RNA_thalamus&format=tsv)
+- Downloaded Data: [`proteinatlas_search.tsv`](https://www.proteinatlas.org/api/search_download.php?search=&columns=g,eg,up,pe,rnatsm,rnaclsm,rnacasm,rnabrsm,rnabcsm,rnablsm,scl,t_RNA_adipose_tissue,t_RNA_adrenal_gland,t_RNA_amygdala,t_RNA_appendix,t_RNA_basal_ganglia,t_RNA_bone_marrow,t_RNA_breast,t_RNA_cerebellum,t_RNA_cerebral_cortex,t_RNA_cervix,_uterine,t_RNA_colon,t_RNA_corpus_callosum,t_RNA_ductus_deferens,t_RNA_duodenum,t_RNA_endometrium_1,t_RNA_epididymis,t_RNA_esophagus,t_RNA_fallopian_tube,t_RNA_gallbladder,t_RNA_heart_muscle,t_RNA_hippocampal_formation,t_RNA_hypothalamus,t_RNA_kidney,t_RNA_liver,t_RNA_lung,t_RNA_lymph_node,t_RNA_midbrain,t_RNA_olfactory_region,t_RNA_ovary,t_RNA_pancreas,t_RNA_parathyroid_gland,t_RNA_pituitary_gland,t_RNA_placenta,t_RNA_pons_and_medulla,t_RNA_prostate,t_RNA_rectum,t_RNA_retina,t_RNA_salivary_gland,t_RNA_seminal_vesicle,t_RNA_skeletal_muscle,t_RNA_skin_1,t_RNA_small_intestine,t_RNA_smooth_muscle,t_RNA_spinal_cord,t_RNA_spleen,t_RNA_stomach_1,t_RNA_testis,t_RNA_thalamus,t_RNA_thymus,t_RNA_thyroid_gland,t_RNA_tongue,t_RNA_tonsil,t_RNA_urinary_bladder,t_RNA_vagina,t_RNA_B-cells,t_RNA_dendritic_cells,t_RNA_granulocytes,t_RNA_monocytes,t_RNA_NK-cells,t_RNA_T-cells,t_RNA_total_PBMC,cell_RNA_A-431,cell_RNA_A549,cell_RNA_AF22,cell_RNA_AN3-CA,cell_RNA_ASC_diff,cell_RNA_ASC_TERT1,cell_RNA_BEWO,cell_RNA_BJ,cell_RNA_BJ_hTERT+,cell_RNA_BJ_hTERT+_SV40_Large_T+,cell_RNA_BJ_hTERT+_SV40_Large_T+_RasG12V,cell_RNA_CACO-2,cell_RNA_CAPAN-2,cell_RNA_Daudi,cell_RNA_EFO-21,cell_RNA_fHDF/TERT166,cell_RNA_HaCaT,cell_RNA_HAP1,cell_RNA_HBEC3-KT,cell_RNA_HBF_TERT88,cell_RNA_HDLM-2,cell_RNA_HEK_293,cell_RNA_HEL,cell_RNA_HeLa,cell_RNA_Hep_G2,cell_RNA_HHSteC,cell_RNA_HL-60,cell_RNA_HMC-1,cell_RNA_HSkMC,cell_RNA_hTCEpi,cell_RNA_hTEC/SVTERT24-B,cell_RNA_hTERT-HME1,cell_RNA_HUVEC_TERT2,cell_RNA_K-562,cell_RNA_Karpas-707,cell_RNA_LHCN-M2,cell_RNA_MCF7,cell_RNA_MOLT-4,cell_RNA_NB-4,cell_RNA_NTERA-2,cell_RNA_PC-3,cell_RNA_REH,cell_RNA_RH-30,cell_RNA_RPMI-8226,cell_RNA_RPTEC_TERT1,cell_RNA_RT4,cell_RNA_SCLC-21H,cell_RNA_SH-SY5Y,cell_RNA_SiHa,cell_RNA_SK-BR-3,cell_RNA_SK-MEL-30,cell_RNA_T-47d,cell_RNA_THP-1,cell_RNA_TIME,cell_RNA_U-138_MG,cell_RNA_U-2_OS,cell_RNA_U-2197,cell_RNA_U-251_MG,cell_RNA_U-266/70,cell_RNA_U-266/84,cell_RNA_U-698,cell_RNA_U-87_MG,cell_RNA_U-937,cell_RNA_WM-115,blood_RNA_basophil,blood_RNA_classical_monocyte,blood_RNA_eosinophil,blood_RNA_gdT-cell,blood_RNA_intermediate_monocyte,blood_RNA_MAIT_T-cell,blood_RNA_memory_B-cell,blood_RNA_memory_CD4_T-cell,blood_RNA_memory_CD8_T-cell,blood_RNA_myeloid_DC,blood_RNA_naive_B-cell,blood_RNA_naive_CD4_T-cell,blood_RNA_naive_CD8_T-cell,blood_RNA_neutrophil,blood_RNA_NK-cell,blood_RNA_non-classical_monocyte,blood_RNA_plasmacytoid_DC,blood_RNA_T-reg,blood_RNA_total_PBMC,brain_RNA_amygdala,brain_RNA_basal_ganglia,brain_RNA_cerebellum,brain_RNA_cerebral_cortex,brain_RNA_hippocampal_formation,brain_RNA_hypothalamus,brain_RNA_midbrain,brain_RNA_olfactory_region,brain_RNA_pons_and_medulla,brain_RNA_thalamus&format=tsv)
 
 - Mapping Results: [`zooma_tissue_cell_mapping_04JAN2020.xlsx`](https://www.dropbox.com/s/lxp8vxj39eumvcn/zooma_tissue_cell_mapping_04JAN2020.xlsx?dl=1)    
 
@@ -443,7 +464,7 @@
 - Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl), and [UniProt Mappings](#uniprot-knowledgebase))  
 
 **Files:**  
-- Downloaded Data: Human Gene Information: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)           
+- Downloaded Data: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)           
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -523,8 +544,7 @@
 - STRING IDs ➞ Protein Ontology IDs (when combined with [Ensembl Mappings](#ensembl) and [Protein Ontology Mappings](#protein-ontology))     
 
 **Files:**  
-- Downloaded Data: 
-  - ChEBI Cofactor/Catalyst-Protein Relations: [`Cofactor/Catalyst Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(PRO)%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity))    
+- Downloaded Data: [`Cofactor/Catalyst Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(PRO)%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity))    
 
 - Generated Data:  
   - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://www.dropbox.com/s/ij9t89botd8nmmj/UNIPROT_PROTEIN_COFACTOR.txt?dl=1) 
