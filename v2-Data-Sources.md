@@ -259,7 +259,8 @@
 
 **Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:
 - `Assembly` = "GRCH38"  
-- `ClinSigSimple` = " 1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"  
+- `ClinSigSimple` = `1`  
+  - "1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"  
 - `ReviewStatus` = "criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline", and "criteria provided, single submitter"        
 
 **Files:**   
