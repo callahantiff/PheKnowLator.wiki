@@ -350,7 +350,7 @@
   
 **Files:**  
 - Downloaded Data: 
-  - [`Homo_sapiens.GRCh38.98.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.uniprot.tsv.gz)   
+  - [`Homo_sapiens.GRCh38.98.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-99/tsv/homo_sapiens/Homo_sapiens.GRCh38.99.entrez.tsv.gzv)   
   - [`Homo_sapiens.GRCh38.98.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.entrez.tsv.gz)      
 
 - Generated Mapping Data:  
@@ -377,6 +377,31 @@
 
 <br>
 
+<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73308000-8b115180-41dc-11ea-8757-d2e8831b4663.png">
+
+## The Genotype-Tissue Expression (GTEx) Project
+
+**Release:** `V8`  
+**Homepage:** **[`https://gtexportal.org/home/`](https://gtexportal.org/home/)**          
+**Citation:**  
+> Lonsdale J, Thomas J, Salvatore M, Phillips R, Lo E, Shad S, Hasz R, Walters G, Garcia F, Young N, Foster B. [The genotype-tissue expression (GTEx) project](http://www.nature.com/ng/journal/v45/n6/full/ng.2653.html). Nature Genetics. 2013;45(6):580
+
+**Usage:** Utilized to create edges between `non-coding rna-cell` and `non-coding rna-anatomy` edges. The original data was filtered such that only those edges were the median TPM `>=1.0` were included. It should also be noted that we chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE) "The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases)." The file contains `54` unique tissue and/or cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON AND EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
+
+**Files:**  
+- Downloaded Data:   
+  - [`GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct`](https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz)
+
+- Mapping Results: [`zooma_tissue_cell_mapping_04JAN2020.xlsx`](https://www.dropbox.com/s/lxp8vxj39eumvcn/zooma_tissue_cell_mapping_04JAN2020.xlsx?dl=1)    
+
+- Generated Data:  
+  - Final Term Mapping: [`HPA_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/dsh1x88u6251w76/HPA_TISSUE_CELL_MAP.txt?dl=1)   
+  - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_RNA_GENE_PROTEIN_EDGES.txt`](https://www.dropbox.com/s/vww5mif0i8h7bhj/HPA_RNA_GENE_PROTEIN_EDGES.txt?dl=1)
+
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)        
+
+<br>
+
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771565-c344f980-1d2e-11ea-9425-77ffa83486a6.png">
 
 ## Human Protein Atlas  
@@ -386,7 +411,7 @@
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized Zooma to automatically the 153 unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of 281 mappings (1.84 mappings/concepts).   
+**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges. Evidence between gene and RNA expression in specific tissue types was derived by HPA, such that the [consensus normalized expression](https://www.proteinatlas.org/about/assays+annotation#normalization_rna) was `>=1.0`. Zooma was utilized to automatically the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).   
 
 **Files:**  
 - Downloaded Data:   
@@ -411,7 +436,7 @@
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between Ensembl transcripts, Ensembl genes, and Entrez gene identifiers. This data is joined with data listed under the UniProt Knowledgebase section, including (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):    
+**Usage:** Parsing NCBI Gene data to obtain mappings between Ensembl transcripts, Ensembl genes, and Entrez gene identifiers. This data was joined with data listed under the UniProt Knowledgebase section, including (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):    
 - Gene Ensembl IDs ➞ Entrez Gene IDs (when combined with [Ensembl Mappings](#ensembl))    
 - Entrez Gene IDs ➞ Transcript Ensembl IDs (when combined with [Ensembl Mappings](#ensembl)) 
 - Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl), and [UniProt Mappings](#uniprot-knowledgebase))  
@@ -489,7 +514,7 @@
 **Citation:**   
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
-**Usage:** To obtain cofactor/catalyst-protein relations, protein-coding gene-protein relations, and mappings between the following identifier types (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):    
+**Usage:** To obtain `cofactor`/`catalyst`-`protein and `protein-coding gene`-`protein` edges as well as mappings between the following identifier types (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):    
 - Ensembl Transcript IDs ➞ Protein Ontology IDs (when combined with [Ensembl Mappings](#ensembl) and [Protein Ontology Mappings](#protein-ontology))     
 - Gene Ensembl IDs ➞ Protein Ontology IDs (when combined with [Ensembl Mappings](#ensembl) and [Protein Ontology Mappings](#protein-ontology))   
 - Entrez Gene IDs ➞ Protein Ontology IDs (when combined with [Protein Ontology Mappings](#protein-ontology), Ensembl Mappings](#ensembl), and [NCBI Gene Mappings](#ncbi-gene))
