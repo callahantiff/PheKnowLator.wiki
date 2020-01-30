@@ -363,6 +363,7 @@
   
 **Files:**  
 - Downloaded Data: 
+  - [`Homo_sapiens.GRCh38.99.gtf`](ftp://ftp.ensembl.org/pub/release-99/gtf/homo_sapiens/Homo_sapiens.GRCh38.99.gtf.gz)
   - [`Homo_sapiens.GRCh38.98.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-99/tsv/homo_sapiens/Homo_sapiens.GRCh38.99.entrez.tsv.gzv)   
   - [`Homo_sapiens.GRCh38.98.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.entrez.tsv.gz)      
 
