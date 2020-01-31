@@ -149,7 +149,7 @@ PheKnowLator can be built using a single set of provided relations (i.e. the `ow
 <br>
 
 _Node Metadata_   
-The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, synonyms, and DbXrefs).
+The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms).
 
 | **Metadata Type** | **Definition** | **Metadata**  | 
 | :---: | :--- | :--- | 
