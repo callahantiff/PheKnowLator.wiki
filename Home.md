@@ -23,8 +23,6 @@
 :--: | :--: | :--: | :--:  
 [Bill Baumgartner](https://github.com/bill-baumgartner) | [Ignacio Tripodi](https://github.com/ignaciot) |   [Adrianne L. Stefanski](https://github.com/stefanskial) | [Jordan Wyrwa](https://github.com/jwyrwa)    
 
-<br>
-
 <!--
 **Research Mentors**   
 
