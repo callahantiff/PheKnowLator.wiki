@@ -4,13 +4,15 @@
 
 **Problem:** A deeper understanding of the molecular drivers of disease, within the context of clinical phenotypes, is currently limited by our ability to integration and analyze clinical and molecular knowledge at scale.<sup>[1](https://www.ncbi.nlm.nih.gov/pubmed/29904594),[2](https://www.ncbi.nlm.nih.gov/pubmed/28481991),[3](https://www.ncbi.nlm.nih.gov/pubmed/27773806)</sup>  
 
-**Solution:** Knowledge graphs provide meaningful ways to integrate heterogeneous biological data and represent complex biological mechanisms.<sup>[4](https://www.ncbi.nlm.nih.gov/pubmed/25903923)</sup> Knowledge graphs built using Semantic Web technology resolves knowledge integration problems between clinical concepts and biomedical knowledge by:  
-  - Requiring compliance to standards set forth by the World Wide Web Consortium.  
-  - Facilitating the integration of heterogeneous data using explicit semantics. 
+**Solution:** Knowledge graphs provide meaningful ways to integrate heterogeneous biological data and represent complex biological mechanisms.<sup>[4](https://www.ncbi.nlm.nih.gov/pubmed/25903923)</sup>
 
 **Objective:** This work seeks to explore the utility of incorporating existing knowledge of molecular mechanism from ontologies, publicly available data, and the literature in order to build a biomedical knowledge graph that models unbiased molecular mechanisms of human disease. 
 
 <br>
+
+<img src="https://user-images.githubusercontent.com/8030363/73555295-9ea1ff80-440a-11ea-8438-4d57b48a91b2.png">
+
+<br><br>
 
 ***
 ### Collaborators   
@@ -23,11 +25,14 @@
 
 <br>
 
+<!--
 **Research Mentors**   
 
 <img width="150" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548092-856ae680-2966-11ea-9176-42256afbad51.png"> | <img width="160" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548103-a59aa580-2966-11ea-815b-c87dd6f28924.png"> | <img width="160" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548105-b0553a80-2966-11ea-95c5-b062588af06a.png"> 
 :--: | :--: | :--:  
-[Larry Hunter](https://github.com/LEHunter) | [Michael Kahn](https://github.com/mgkahn) | [Tell Bennett](https://github.com/tdbennett)     
+[Larry Hunter](https://github.com/LEHunter) | [Michael Kahn](https://github.com/mgkahn) | [Tell Bennett](https://github.com/tdbennett)  
+
+-->   
 
 <br>
 
