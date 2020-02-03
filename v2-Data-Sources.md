@@ -504,9 +504,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - STRING IDs ➞ Protein Ontology IDs  
 
 **Files:**  
-- Downloaded Data:  
-  - [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)  
-  - [`gene2accession.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/gene2accession.gz)  
+- Downloaded Data: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)   
 
 - Generated Data:   
   - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
