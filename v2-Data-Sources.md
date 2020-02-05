@@ -157,18 +157,18 @@
 
 
 **Files:**  
-- Generated Human Versions of Protein Ontology: 
+- Generated Human Versions of Protein Ontology (PRO): 
   - [`human_pro.owl`](https://www.dropbox.com/s/jw8jksgnqbcz9sm/human_pro.owl?dl=1)  
   - [`human_pro_closed.owl`](https://www.dropbox.com/s/6ux85agl95ja3wx/human_pro_closed.owl?dl=1) (closed with [hermit reasoner](http://www.hermit-reasoner.com/)) 
 
-- Other Protein Ontology Data Used: [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)   
+- Other PRO Data Used: [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)   
 
 - Generated Mapping Data:  
-  - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
-  - Ensembl Transcript-Protein Ontology Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ckrw11nfyu6a08c/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
-  - Entrez Gene-Protein Ontology Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ufbp5o6zgagriw7/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
-  - UniProt Accession-Protein Ontology Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/txp8tqdipzwus9p/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)         
-  - STRING-Protein Ontology Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mekh5lr3bxp7gvu/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)    
+  - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
+  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ckrw11nfyu6a08c/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
+  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ufbp5o6zgagriw7/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
+  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/txp8tqdipzwus9p/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)         
+  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mekh5lr3bxp7gvu/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)    
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -352,14 +352,14 @@
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
 
 **Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology) in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):  
-- Ensembl Transcript IDs ➞ Protein Ontology IDs 
+- Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
-- Gene Ensembl IDs ➞ Protein Ontology IDs   
+- Gene Ensembl IDs ➞ PRO IDs   
 - Gene Symbols ➞ Transcript Ensembl IDs 
 - Entrez Gene IDs ➞ Transcript Ensembl IDs  
-- Entrez Gene IDs ➞ Protein Ontology IDs
+- Entrez Gene IDs ➞ PRO IDs
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
-- STRING IDs ➞ Protein Ontology IDs 
+- STRING IDs ➞ PRO IDs 
   
 **Files:**  
 - Downloaded Data: 
@@ -369,11 +369,11 @@
 
 - Generated Mapping Data:  
   - Cleaned Ensembl Gene Set: [`cleaned_ensembl_identifiers.txt`](https://www.dropbox.com/s/a85xx4l4t8idcs3/cleaned_ensembl_identifiers.txt?dl=1)  
-  - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
-  - Ensembl Transcript-Protein Ontology Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ckrw11nfyu6a08c/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
+  - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
+  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ckrw11nfyu6a08c/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
   - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/5o8yt7eejbf819x/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
   - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/yqnofd8h90luygu/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
-  - Entrez Gene-Protein Ontology Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ufbp5o6zgagriw7/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
+  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ufbp5o6zgagriw7/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
   - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/crghjh2we5v7pws/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
@@ -437,20 +437,20 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 >Yates B, Braschi B, Gray K, Seal R, Tweedie S, Bruford E. [Genenames.org: the HGNC and VGNC Resources in 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210531/). Nucleic Acids Research. 2017;45(D1):D619-625 
    
 **Usage:** Parsing HUGO data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
-- Ensembl Transcript IDs ➞ Protein Ontology IDs 
+- Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
-- Gene Ensembl IDs ➞ Protein Ontology IDs   
+- Gene Ensembl IDs ➞ PRO IDs   
 - Gene Symbols ➞ Transcript Ensembl IDs 
 - Entrez Gene IDs ➞ Transcript Ensembl IDs  
-- Entrez Gene IDs ➞ Protein Ontology IDs
+- Entrez Gene IDs ➞ PRO IDs
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
-- STRING IDs ➞ Protein Ontology IDs 
+- STRING IDs ➞ PRO IDs 
 
 **Files:**  
 - Downloaded Data: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)     
 
 - Generated Data:  
-  - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
+  - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
   - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/5o8yt7eejbf819x/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
@@ -491,14 +491,14 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
 **Usage:** Parsing NCBI Gene data to obtain mappings between NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
-- Ensembl Transcript IDs ➞ Protein Ontology IDs 
+- Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
-- Gene Ensembl IDs ➞ Protein Ontology IDs   
+- Gene Ensembl IDs ➞ PRO IDs   
 - Gene Symbols ➞ Transcript Ensembl IDs 
 - Entrez Gene IDs ➞ Transcript Ensembl IDs  
-- Entrez Gene IDs ➞ Protein Ontology IDs
+- Entrez Gene IDs ➞ PRO IDs
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
-- STRING IDs ➞ Protein Ontology IDs  
+- STRING IDs ➞ PRO IDs  
 
 **Files:**  
 - Downloaded Data: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)   
@@ -506,7 +506,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Generated Data:   
   - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
   - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/yqnofd8h90luygu/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
-  - Entrez Gene-Protein Ontology Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ufbp5o6zgagriw7/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
+  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ufbp5o6zgagriw7/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
   - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/crghjh2we5v7pws/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)               
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
@@ -568,7 +568,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Downloaded Data: [`9606.protein.links.v10.5.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
 
 - Generated Data:          
-  - STRING-Protein Ontology Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mekh5lr3bxp7gvu/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)     
+  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mekh5lr3bxp7gvu/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)     
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
  
@@ -584,14 +584,14 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
 **Usage:** To obtain `cofactor`/`catalyst`-`protein and `protein-coding gene`-`protein` edges as well as mappings between NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
-- Ensembl Transcript IDs ➞ Protein Ontology IDs 
+- Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
-- Gene Ensembl IDs ➞ Protein Ontology IDs   
+- Gene Ensembl IDs ➞ PRO IDs   
 - Gene Symbols ➞ Transcript Ensembl IDs 
 - Entrez Gene IDs ➞ Transcript Ensembl IDs  
-- Entrez Gene IDs ➞ Protein Ontology IDs
+- Entrez Gene IDs ➞ PRO IDs
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
-- STRING IDs ➞ Protein Ontology IDs      
+- STRING IDs ➞ PRO IDs      
 
 **Files:**  
 - Downloaded Data: [`Cofactor/Catalyst Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(PRO)%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity))    
@@ -600,7 +600,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
   - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
   - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://www.dropbox.com/s/ij9t89botd8nmmj/UNIPROT_PROTEIN_COFACTOR.txt?dl=1) 
   - Protein-Catalyst Relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://www.dropbox.com/s/pvopvs0iq8x3oq2/UNIPROT_PROTEIN_CATALYST.txt?dl=1)       
-  - UniProt Accession-Protein Ontology Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/txp8tqdipzwus9p/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)             
+  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/txp8tqdipzwus9p/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)             
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
