@@ -352,7 +352,6 @@
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
 
 **Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology) in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):  
-- Gene Ensembl IDs ➞ Transcript Ensembl IDs
 - Ensembl Transcript IDs ➞ Protein Ontology IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ Protein Ontology IDs   
@@ -372,7 +371,6 @@
   - Cleaned Ensembl Gene Set: [`cleaned_ensembl_identifiers.txt`](https://www.dropbox.com/s/a85xx4l4t8idcs3/cleaned_ensembl_identifiers.txt?dl=1)  
   - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/fiek6h5rowi7dh0/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
   - Ensembl Transcript-Protein Ontology Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ckrw11nfyu6a08c/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
-  - Ensembl Gene-Ensembl Transcript Identifier Mapping: [`ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/8n1isqytlz2z1g6/ENSEMBL_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
   - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/5o8yt7eejbf819x/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
   - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/yqnofd8h90luygu/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
   - Entrez Gene-Protein Ontology Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/ufbp5o6zgagriw7/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
@@ -439,7 +437,6 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 >Yates B, Braschi B, Gray K, Seal R, Tweedie S, Bruford E. [Genenames.org: the HGNC and VGNC Resources in 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210531/). Nucleic Acids Research. 2017;45(D1):D619-625 
    
 **Usage:** Parsing HUGO data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
-- Gene Ensembl IDs ➞ Transcript Ensembl IDs
 - Ensembl Transcript IDs ➞ Protein Ontology IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ Protein Ontology IDs   
@@ -494,7 +491,6 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
 **Usage:** Parsing NCBI Gene data to obtain mappings between NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
-- Gene Ensembl IDs ➞ Transcript Ensembl IDs
 - Ensembl Transcript IDs ➞ Protein Ontology IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ Protein Ontology IDs   
@@ -588,7 +584,6 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
 **Usage:** To obtain `cofactor`/`catalyst`-`protein and `protein-coding gene`-`protein` edges as well as mappings between NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
-- Gene Ensembl IDs ➞ Transcript Ensembl IDs
 - Ensembl Transcript IDs ➞ Protein Ontology IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ Protein Ontology IDs   
