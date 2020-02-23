@@ -10,10 +10,6 @@
 
 <br>
 
-<img src="https://user-images.githubusercontent.com/8030363/73868979-adbbef80-4806-11ea-80ca-6fd941cdf9af.png">
-
-<br><br>
-
 ***
 ### Collaborators   
 
