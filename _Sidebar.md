@@ -1,6 +1,7 @@
 ## Project Information
 - [[Home]] 
 - [[KG Construction]]   
+- [[OWL-NETS 2.0]]  
 - [[Reasoner Evaluation]]  
 - [[Dependencies]] 
 
