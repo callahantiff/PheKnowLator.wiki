@@ -28,7 +28,7 @@ The algorithm has two goals: (1) decode all owl-encoded classes and (2) remove a
   - `owl:allValuesFrom`
 - Ignore triples that contain `owl:oneOf` (e.g. [`IAO_0000225`](http://purl.obolibrary.org/obo/IAO_0000225))
 - Delete classes built using the `owl:complementOf constructors
-- Include, but don’t modify negative properties (e.g. `lacks_part`)
+- Include, but don’t modify negative `owl:ObjectProperty` or `owl:Class` (e.g. `lacks_part`, `owl:disjointWith`)
 - Decoding `owl:ObjectProperties` in `owl:intersectionOf` or `owl:unionOf` constructors using the following logic:
   - If subject and object are not PATO terms ➞ `rdfs:subClassOf` 
   - If subject and object are PATO terms ➞ `rdfs:subClassOf` 
