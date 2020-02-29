@@ -1,16 +1,3 @@
-***  
-
-# Building PheKnowLator 
-***   
-*** 
-
-## Technical Dependencies  
-***
-- **[`Python 3.6`](https://docs.python.org/3/whatsnew/3.6.html)** - the specific libraries are listed in the [`requirements.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/requirements.txt) file  
-- **[`OWLTools`](https://github.com/owlcollab/owltools)** - the command line tool used to download ontologies and access reasoners from the [OWLAPI](https://github.com/owlcs/owlapi)  
-
-<br>  
-
 ***
 ## Knowledge Graph Construction 
 *** 
@@ -26,6 +13,12 @@
 <br>  
 
 The [`Main.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Main.ipynb) Jupyter notebook provides a user-friendly walk through of the knowledge graph build process.
+
+<br>
+
+#### Technical Dependencies  
+- **[`Python 3.6`](https://docs.python.org/3/whatsnew/3.6.html)** - the specific libraries are listed in the [`requirements.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/requirements.txt) file  
+- **[`OWLTools`](https://github.com/owlcollab/owltools)** - the command line tool used to download ontologies and access reasoners from the [OWLAPI](https://github.com/owlcs/owlapi)  
 
 <br>
 
@@ -166,6 +159,8 @@ The knowledge graph can be built with or without the inclusion of edges that con
   - <u>No OWL Semantics</u>: The knowledge graph has been filtered such that all edges which are not `RDFResources` are removed in addition to removing all `instance-rdf:Type-owl:NamedIndividual` or `instance-rdf:Type-owl:Class` triples.  
   - <u>OWL Semantics</u>: The knowledge graph has not been filtered.  
 
+More more information on how OWL-encoded classes and triples are filtered, please see the **[`OWL-NETS 2.0`](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)** wiki.
+
 <br>
 
 ***
@@ -191,6 +186,9 @@ We are in the process of determining the best reasoner to use. Please see the [R
 
 Once you have closed the knowledge graph, make sure that you include `_Closed<<reasoner_name>>` in the filename and put it in the `.resources/knowledge_graphs/relations_only` or `.resources/knowledge_graphs/inverse_relations` directory.
 
+<!--
+This is performed as means to both extend and check the consistency of the knowledge graph. It should be noted that depending on the system that this software is installed on will impact whether or not the algorithm can be used to close the knowledge graph. If the knowledge graph is large, the closure code will need to be run externally and the resulting `.owl` file added back to the `knowledge_graphs` directory. If available, running the **[`Main.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Main.ipynb)** Juptyer Notebook in a cloud environment. Please note that for the current build, all closed
+-->
 
 <br>
 
