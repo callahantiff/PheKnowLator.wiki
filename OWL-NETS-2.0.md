@@ -51,7 +51,15 @@ The algorithm has two goals: (1) decode all owl-encoded classes and (2) remove a
   - A decoded [RDFLib Graph](https://rdflib.readthedocs.io/)  
   - A dictionary storing each owl-encoded class with the original owl edges and the decoded edges is `pickled` locally, for example:  
     ```python 
-    
+    {'N540b2c09a8084031aa33129e7b0296f6':
+          'owl-encoded' {'onProperty': 'http://purl.obolibrary.org/obo/pato#increased_in_magnitude_relative_to', 
+                         'someValuesFrom': 'http://purl.obolibrary.org/obo/PATO_0000461',
+                         'type': 'http://www.w3.org/2002/07/owl#Restriction')}, 
+          'owl-decoded': {'http://purl.obolibrary.org/obo/PATO_0000380', 
+                          'http://purl.obolibrary.org/obo/pato#increased_in_magnitude_relative_to',
+                          'http://purl.obolibrary.org/obo/PATO_0000461'}
+     }
+
     ```
 
 <br>
@@ -61,8 +69,9 @@ The algorithm has two goals: (1) decode all owl-encoded classes and (2) remove a
 ### How it Works
 
 **Step 1: Decode OWL-Encoded Classes:**   
-- OWL-NETS -- TODO: ADD DETAILS AND A FIGURE
- 
+A high-level overview of the algorithm is provided in the snippet of pseudocode below. 
+
+![Screen Shot 2020-02-28 at 22 06 28](https://user-images.githubusercontent.com/8030363/75601242-a0e19300-5a76-11ea-8cfd-fa61293fe349.png)
 
 <br>
 
