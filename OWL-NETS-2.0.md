@@ -22,7 +22,6 @@ A typical knowledge graph is built using OWL and will usually contain classes th
 
 # owl unionOf constructor
 <!-- http://purl.obolibrary.org/obo/CL_0000995 -->
-
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000995">
         <owl:equivalentClass>		
             <owl:Class>
@@ -37,7 +36,6 @@ A typical knowledge graph is built using OWL and will usually contain classes th
 
 # owl intersectionOf constructor
 <!-- http://purl.obolibrary.org/obo/HP_0000340 -->
-
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/HP_0000340">
         <owl:equivalentClass>		
             <owl:Restriction>			
@@ -64,7 +62,6 @@ A typical knowledge graph is built using OWL and will usually contain classes th
 
 # owl restriction
 <!-- http://purl.obolibrary.org/obo/GO_0000785 -->
-
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/GO_0000785">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/GO_0110165"/>
         <rdfs:subClassOf>
@@ -124,11 +121,10 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
 
 **Step 2: Remove Triples Containing OWL Semantics:**  
 - Map all instances of `OWL:Class` nodes back to the original `OWL:Class` identifier  
+- Remove all triples containing a subject or object that is an `BNode` node (excluding the transformation mentioned in the prior bullet)  
+- Remove all triples containing a subject or object that is an `Literal` node  
 - Remove all triples that contain OWL-encoded nodes (see _Triple without OWL-Encoding_ example above)
-  - Keep triples containing the `owl:Property` types:  
-    - [`rdfs:subClassOf`](http://www.w3.org/2000/01/rdf-schema#subClassOf')   
-    - [`owl:inverseOf`](http://www.w3.org/2002/07/owl#inverseOf)  
-    - [`owl:disjointWith`](http://www.w3.org/2002/07/owl#disjointWith)   
+- Keep triples containing the `owl:Property` listed in this ([`OWL_NETS_Property_Types.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt)) document
 
 <br><br>
 
