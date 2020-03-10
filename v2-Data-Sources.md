@@ -18,6 +18,7 @@
 ## ONTOLOGIES  
 
 *** 
+
 <br>  
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70772087-b1645600-1d30-11ea-9a12-f683867d7c40.png">
@@ -137,6 +138,22 @@
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
+
+<br>
+
+<img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/76281062-920a9580-6259-11ea-8c53-f6a5fb8f4f95.png">
+
+## Pathway Ontology 
+
+**Release:** `2019-Oct-19` - **[`ontology download`](http://purl.obolibrary.org/obo/pw.owl)**   
+**Homepage:** **[`rgd.mcw.edu`](https://rgd.mcw.edu/wg/home/pathway2/)**  
+**Citation:**  
+> Petri V, Jayaraman P, Tutaj M, Hayman GT, Smith JR, De Pons J, Laulederkind SJ, Lowry TF, Nigam R, Wang SJ, Shimoyama M. [The pathway ontology–updates and applications](https://www.ncbi.nlm.nih.gov/pubmed/24499703). Journal of biomedical Semantics. 2014;5(1):7.
+
+**Usage:** Utilized to connect `pathways` to `GO biological processes`, `GO cellular components`, `GO molecular functions`, `RReactome pathways`. 
+
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)          
+
 <br>
 
 <img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770471-c2aa6400-1d2a-11ea-99d8-36a900be7e42.png">
@@ -192,9 +209,27 @@
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
-<br>
+<br> 
 
-<img align="right" width="125" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770970-c212cd00-1d2c-11ea-891b-eea82b298713.png">
+<img align="right" width="225" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/76155015-60e86480-60a3-11ea-8dd2-fe50cb931f68.png">
+
+## Sequence Ontology 
+  
+**Release:** `2019-Oct-30` - **[`ontology download`](http://purl.obolibrary.org/obo/so.owl)**   
+**Homepage:** **[`GitHub`](https://github.com/The-Sequence-Ontology/SO-Ontologies)**   
+**Citation:**  
+> Eilbeck K, Lewis SE, Mungall CJ, Yandell M, Stein L, Durbin R, Ashburner M. [The Sequence Ontology: a tool for the unification of genome annotations](https://link.springer.com/article/10.1186/gb-2005-6-5-r44). Genome Biology. 2005;6(5):R44
+
+**Usage:** Utilized to connect `transcripts` and other genomic material like `genes` and `variants`.  
+
+**Generated SO Data:** 
+- [`SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt`]()  
+ 
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)   
+
+<br>  
+
+<img align="right" width="120" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770970-c212cd00-1d2c-11ea-891b-eea82b298713.png">
 
 ## Uber-Anatomy Ontology 
             
