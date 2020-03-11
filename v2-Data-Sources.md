@@ -150,7 +150,14 @@
 **Citation:**  
 > Petri V, Jayaraman P, Tutaj M, Hayman GT, Smith JR, De Pons J, Laulederkind SJ, Lowry TF, Nigam R, Wang SJ, Shimoyama M. [The pathway ontology–updates and applications](https://www.ncbi.nlm.nih.gov/pubmed/24499703). Journal of biomedical Semantics. 2014;5(1):7.
 
-**Usage:** Utilized to connect `pathways` to `GO biological processes`, `GO cellular components`, `GO molecular functions`, `RReactome pathways`. 
+**Usage:** Utilized to connect `pathways` to `GO biological processes`, `GO cellular components`, `GO molecular functions`, `Reactome pathways`. Several steps are taken in order to connect `Pathway Ontology` identifiers to `Reactome` pathways and `GO biological processes`. To connect `Pathway Ontology` identifiers to `Reactome` pathways, we use [ComPath Pathway Database Mappings](https://github.com/ComPath/resources/tree/master/mappings) developed by Daniel Domingo-Fernández ([PMID:30564458](https://www.ncbi.nlm.nih.gov/pubmed/30564458)).  
+
+**Files:**  
+- Downloaded Mapping Data:  
+  - [`compath_cannonical_pathway_mappings.txt`](http://compath.scai.fraunhofer.de/export_mappings)   
+  - [`kegg_reactome.csv`](https://github.com/ComPath/resources/blob/master/mappings/kegg_reactome.csv). 
+- Generated Mapping Data: 
+  - [`REACTOME_PW_GO_MAPPINGS.txt`](https://www.dropbox.com/s/gtvsjypkwdedu4f/REACTOME_PW_GO_MAPPINGS.txt?dl=1)  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -211,7 +218,7 @@
 
 <br> 
 
-<img align="right" width="225" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/76155015-60e86480-60a3-11ea-8dd2-fe50cb931f68.png">
+<img align="right" width="250" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/76155015-60e86480-60a3-11ea-8dd2-fe50cb931f68.png">
 
 ## Sequence Ontology 
   
@@ -222,8 +229,8 @@
 
 **Usage:** Utilized to connect `transcripts` and other genomic material like `genes` and `variants`.  
 
-**Generated SO Data:** 
-- [`SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt`]()  
+**Files:**  
+- Generated Mapping Data: [`SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt`](https://www.dropbox.com/s/9ry9ju74ett45b1/SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt?dl=1)  
  
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)   
 
