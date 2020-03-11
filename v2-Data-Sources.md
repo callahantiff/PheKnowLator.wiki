@@ -65,7 +65,7 @@
 
 ## ChEBI Ontology - Lite  
   
-**Release:** `2019-Dec-31` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
+**Release:** `2020-Feb-27` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
@@ -80,7 +80,7 @@
    
 ## Gene Ontology    
 
-**Release:** `2020-Jan-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
+**Release:** `2020-Feb-21` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
 **Homepage:** **[`http://geneontology.org/`](http://geneontology.org/)**  
 **Citations:**   
 > Ashburner M, Ball CA, Blake JA, Botstein D, Butler H, Cherry JM, Davis AP, Dolinski K, Dwight SS, Eppig JT, Harris MA. [Gene ontology: tool for the unification of biology](https://www.nature.com/articles/ng0500_25). Nature Genetics. 2000;25(1):25
@@ -103,7 +103,7 @@
 
 ## Human Disease Ontology
        
-**Release:** `2019-Dec-12` - **[`ontology download`](http://purl.obolibrary.org/obo/doid.owl)**   
+**Release:** `2020-Mar-05` - **[`ontology download`](http://purl.obolibrary.org/obo/doid.owl)**   
 **Homepage:** **[`http://disease-ontology.org/`](http://disease-ontology.org/)**  
 **Citation:**  
 > Schriml LM, Mitraka E, Munro J, Tauber B, Schor M, Nickle L, Felix V, Jeng L, Bearer C, Lichenstein R, Bisordi K. [Human Disease Ontology 2018 update: classification, content and workflow expansion](https://academic.oup.com/nar/article-abstract/47/D1/D955/5165342). Nucleic Acids Research. 2018;47(D1):D955-62   
@@ -123,7 +123,7 @@
 
 ## Human Phenotype Ontology  
          
-**Release:** `2019-Nov-08` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
+**Release:** `2020-Feb-27` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
 **Homepage:** **[`https://hpo.jax.org/`](https://hpo.jax.org/)**  
 **Citation:**  
 > Köhler S, Carmody L, Vasilevsky N, Jacobsen JO, Danis D, Gourdine JP, Gargano M, Harris NL, Matentzoglu N, McMurry JA, Osumi-Sutherland D. [Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources](https://academic.oup.com/nar/article-abstract/47/D1/D1018/5198478). Nucleic Acids Research. 2018;47(D1):D1018-27
@@ -259,7 +259,7 @@
 
 ## Vaccine Ontology  
            
-**Release:** `2019-Dec-20` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
+**Release:** `2020-Mar-03` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
 **Homepage:** **[`http://www.violinet.org/vaccineontology/`](http://www.violinet.org/vaccineontology/)**   
 **Citations:**  
 > He Y, Racz R, Sayers S, Lin Y, Todd T, Hur J, Li X, Patel M, Zhao B, Chung M, Ostrow J. [Updates on the web-based VIOLIN vaccine database and analysis system](https://academic.oup.com/nar/article-abstract/42/D1/D1124/1053128). Nucleic Acids Research. 2013;42(D1):D1124-32  
