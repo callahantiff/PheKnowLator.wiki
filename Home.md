@@ -2,11 +2,18 @@
 ## Project Description
 ***
 
-**Problem:** A deeper understanding of the molecular drivers of disease, within the context of clinical phenotypes, is currently limited by our ability to integration and analyze clinical and molecular knowledge at scale.<sup>[1](https://www.ncbi.nlm.nih.gov/pubmed/29904594),[2](https://www.ncbi.nlm.nih.gov/pubmed/28481991),[3](https://www.ncbi.nlm.nih.gov/pubmed/27773806)</sup>  
+**Background:** Knowledge graphs (KGs) facilitate the representation of complex relationships among heterogeneous data types and have been used extensively in biomedical research to model biological phenomena. While many data-driven KG construction methods have been developed, they remain largely unable to:  
+- Construct KGs from multiple disparate data sources  
+- Combine KGs created by different systems  
+- Collaborate or share KGs across institutions due to their inability to account for the use of different schemas, standards, and vocabularies.  
 
-**Solution:** Knowledge graphs provide meaningful ways to integrate heterogeneous biological data and represent complex biological mechanisms.<sup>[4](https://www.ncbi.nlm.nih.gov/pubmed/25903923)</sup>
+Used extensively in life sciences research, the Semantic Web was created to resolve these types of knowledge integration problems. The Web Ontology Language (OWL) is a Semantic Web standard for a graph-based knowledge representation and reasoning framework. OWL is highly expressive, enabling the integration of heterogeneous data using explicit semantics, and allows for the generation of new knowledge using deductive logic. Unfortunately, <u>existing OWL-based KG construction methods are often built using complicated programs or toolsets, in arcane or difficult to use programming languages and require extensive computational resources</u>.   
 
-**Objective:** This work seeks to explore the utility of incorporating existing knowledge of molecular mechanism from ontologies, publicly available data, and the literature in order to build a biomedical knowledge graph that models unbiased molecular mechanisms of human disease. 
+**Solution:** PheKnowLator (Phenotype Knowledge Translator), a fully automated Python 3 library explicitly designed for optimized construction of semantically-rich, large-scale biomedical KGs from complex heterogeneous data. The PheKnowLator framework provides detailed Jupyter Notebooks and scripts which greatly simplify KG construction, assisting even non-technical users through all steps of the build process. To accommodate a wide range of users and use cases, PheKnowLator has: 
+- Three build types (partial, full, and post-reasoner)  
+- Can include inverse edges to link nodes  
+- Outputs KGs with and without OWL semantics (e.g. [OWL-NETS](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0))    
+- Generates KGs in several formats (e.g. triple edge lists `.txt`, OWL API-formatted `RDFXML`, graph-pickled Networkx `MultiDiGraph`) 
 
 <br>
 
