@@ -295,7 +295,7 @@
 >
 >Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
     
-**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/NCBO_rest_api.py) script.    
+**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script.    
 
 **Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/5nr87v5h6x8oc1b/MESH_CHEBI_MAP.txt?dl=1)  
 
