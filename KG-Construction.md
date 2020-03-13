@@ -33,10 +33,6 @@ The first step to building a knowledge graph is to design the blueprint or knowl
 
 <br><br>   
 
-In this figure, the color of the square represents the data type: yellow (_class_: ontologies used for `owl:Class`), green (ontologies for `owl:objectProperties`), and purple (_instance_: publicly available and/or Linked Open Data sources). It should be noted that the DOID is an ontology, but in this representation it is treated as instance.
-
-<br> 
-
 ***
 ### Prepare Input Dependencies  
 ***
