@@ -1,24 +1,25 @@
 ***
 ## Project Dependencies 
-To successfully run the code included in this repository requires the preparation of four documents:  
+To successfully run the code included in this repository requires the preparation of three documents:  
 1. [Master Resources](#master-resources)  
 2. [Ontology Data](#ontology-data)  
-3. [Class Edge Data](#class-edge-data)  
-4. [Instance Edge Data](#instance-edge-data) 
-5. [Mapping and Filtering Data](#mapping-and-filtering-data) 
-6. [Relations Data](#relations-data)  
-7. [Node Metadata](#node-metadata)  
+3. [Class Edge Data](#edge-data)  
+4. [Mapping and Filtering Data](#mapping-and-filtering-data) 
+5. [Relations Data](#relations-data)  
+6. [Node Metadata](#node-metadata)  
+7. [OWL Properties](#owl-properties)   
 
-<br>
+<br><br>
 
 **Programmatic Assistance**  
-Users' who would like assistance with assembling the required input documents should run the [`creates_input_documents.py`](https://github.com/callahantiff/PheKnowLator/blob/master/pkt/generates_dependency_documents) script from the command line:
+Users' who would like assistance with assembling the required input documents should run the [`generates_dependency_documents.py`](https://github.com/callahantiff/PheKnowLator/blob/master/pkt/generates_dependency_documents.py) script from the command line:
 
 ```bash
 python3 pkt/generates_dependency_documents.py
 ```
 
-***  
+<br><br>
+
 ***
   
 ### Master Resources  
@@ -72,7 +73,7 @@ gene-gene|.;;|instance-instance|RO_0002434|http://purl.uniprot.org/geneid/|http:
 gene-gobp|;;|instance-class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|8;==;P|12;==;taxon:9606
 pathway-disease|;;|instance-class|RO_0003302|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|n|t|1;0|1:disease-dbxref-map|None|1;.startswith('R-HSA-');
 
-<br>  
+<br><br>  
 
 ***  
 
@@ -94,13 +95,13 @@ disease | http://purl.obolibrary.org/obo/doid.owl
 go | http://purl.obolibrary.org/obo/go.owl
 chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 
-<br>  
+<br><br>  
 
 ***  
 
-### Class Edge Data
+### Edge Data
 ***  
-**GitHub Repository Location:** [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt)  
+**GitHub Repository Location:** [`edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/edge_source_list.txt)  
 
 **Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between ontology classes and instances of ontology classes.   
 
@@ -108,50 +109,35 @@ chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 
 <br>
 
-**TABLE:** An example `class_source_list.txt` file is provided in the table below.
+**TABLE:** An example `edge_source_list.txt` file is provided in the table below.
 
 Data Source | URL
 :--: | --
 chemical-gene | http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz
 gene-gobp | http://geneontology.org/gene-associations/goa_human.gaf.gz
-pathway-disease | https://www.dropbox.com/s/0r32bn2ji4m6x6n/pathway-disease_reactome_instance_data.txt?dl=0
+pathway-disease | https://www.dropbox.com/s/0r32bn2ji4m6x6n/pathway-disease_reactome_instance_data.txt?dl=1  
+gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz   
 
-<br>  
-
-***  
-
-### Instance Edge Data
-***  
-**GitHub Repository Location:** [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt)  
-
-**Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between data instances.   
-
-**File Format:** The program excepts this information to be stored as a `","` delimited file.
-
-<br>
-
-**TABLE:** An example `instance_source_list.txt` file is provided in the table below.
-
-Data Source | URL
-:--: | --
-gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz
-
-<br> 
+<br><br>  
 
 ***
 
 ### Mapping and Filtering Data 
 ***  
-There were several other files that were needed in order to create data used for filtering and mapping data during the creation of knowledge graph edges. For more details on what and how these data sources were created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook for additional information.   
+**Wiki:** [`v2-Data-Sources`](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)  
+
+**Purpose:** There were several other files that were needed in order to create data used for filtering and mapping data during the creation of knowledge graph edges. For more details on what and how these data sources were created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook for additional information.   
 
 <br>
 
 ***
 ### Relations Data 
 ***
-PheKnowLator can be built using a single set of provided relations (i.e. the `owl:ObjectProperty` or edge which is used to connect the nodes in the graph) with or without the inclusion of each relation's inverse.
+**GitHub Repository Location:** [`relations_data`](https://github.com/callahantiff/PheKnowLator/tree/master/resources/relations_data)  
 
-<br>
+**Purpose:** PheKnowLator can be built using a single set of provided relations (i.e. the `owl:ObjectProperty` or edge which is used to connect the nodes in the graph) with or without the inclusion of each relation's inverse.
+
+<br><br>
 
 🛑 *<b>CONSTRAINTS</b>* 🛑   
 If you would like the knowledge graph to include relations and their inverse relations, you must add the following to
@@ -193,12 +179,14 @@ The data in this file should look like:
 
 Please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook for code on how to create these files.
 
-<br> 
+<br><br> 
 
 ***
 ### Node Metadata
 ***  
-The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms). If you'd like to create and use node metadata, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook and run the code chunks listed under the **Gather Node Metadata Data** section. These code chunks should only be run once the edge lists have been created, but before the knowledge graph is constructed. For more details on what and how these data sources were created, please see the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/node_data/README.md) for additional information.
+**GitHub Repository Location:** [`node_data`](https://github.com/callahantiff/PheKnowLator/tree/master/resources/node_data)  
+
+**Purpose:** The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms). If you'd like to create and use node metadata, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook and run the code chunks listed under the **Gather Node Metadata Data** section. These code chunks should only be run once the edge lists have been created, but before the knowledge graph is constructed. For more details on what and how these data sources were created, please see the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/node_data/README.md) for additional information.
 
 <br>
 
@@ -223,6 +211,17 @@ The metadata will be used to create the following edges in the knowledge graph:
 - **Label** ➞ node `rdfs:label`  
 - **Description** ➞ node `obo:IAO_0000115` description 
 - **Synonyms** ➞ node `oboInOwl:hasExactSynonym` synonym 
+
+<br><br>  
+
+***
+
+### OWL Properties 
+*** 
+**GitHub Repository Location:** [`OWL_NETS_Property_Types.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt)  
+
+**Purpose:** The PheKnowLator program includes functionality to remove OWL semantics from a knowledge graph using an updated implementation of [`OWL-NETS`](http://tiffanycallahan.com/owl-nets/) ([new implementation](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)) if the user chooses to run `OWL-NETS`, then they will need to provide a list of all `owl:ObjectProperty` types they would like to be included. An example list can be found [here](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt).
+
 
 <br>
   
