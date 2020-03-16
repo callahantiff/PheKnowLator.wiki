@@ -42,10 +42,10 @@ The first step to building a knowledge graph is to design the blueprint or knowl
 
 The current system uses four documents as instructions for building the knowledge graph. We call these instructions dependencies. We will briefly describe these dependencies here, but for more detailed information including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
 
-Users' who would like assistance with correctly assembling these documents should run the [`creates_input_documents.py`](https://github.com/callahantiff/PheKnowLator/blob/master/scripts/python/creates_input_documents.py) script from the command line by:
+Users' who would like assistance with correctly assembling these documents should run the [`generates_dependency_documents.py`](https://github.com/callahantiff/PheKnowLator/blob/master/pkt/generates_dependency_documents.py) script from the command line by:
 
 ```bash
-python ./scripts/python/creates_input_documents.py
+python3 pkt/generates_dependency_documents.py
 ```
 
 <br>  
@@ -73,7 +73,7 @@ The knowledge graph build algorithm has been designed to run from three differen
 Build Type | Description | Use Cases  
 :--: | -- | --   
 `full` | Runs all build steps in the algorithm | You want to build a knowledge graph and will not use a reasoner  
-`partial` | Runs all of the build steps in the algorithm through adding the `class-class`, `instance-class`, `class-instance`, and `instance-instance` edges<br><br> If `node_data` is provided, it will not be added to the knowledge graph, but instead used to filter the edges such that only those edges with valid node metadata are added to the knowledge graph<br><br> Node metadata can always be added to a `partial` built knowledge graph by running the build as `post-closure` | You want to build a knowledge graph and plan to run a reasoner over it<br><br> You want to build a knowledge graph, but do not want to include node metadata, filter OWL semantics, or generate triple lists  
+`partial` | Runs all of the build steps in the algorithm through edges<br><br> If `node_data` is provided, it will not be added to the knowledge graph, but instead used to filter the edges such that only those edges with valid node metadata are added to the knowledge graph<br><br> Node metadata can always be added to a `partial` built knowledge graph by running the build as `post-closure` | You want to build a knowledge graph and plan to run a reasoner over it<br><br> You want to build a knowledge graph, but do not want to include node metadata, filter OWL semantics, or generate triple lists  
 `post-closure` | Assumes that a reasoner was run over a knowledge graph and that the remaining build steps should be applied to a closed knowledge graph. The remaining build steps include determining whether OWL semantics should be filtered and creating and writing triple lists | You have run the `partial` build, ran a reasoner over it, and now want to complete the algorithm<br><br> You want to use the algorithm to process metadata and owl semantics for an externally built knowledge graph
 
 ***
@@ -84,8 +84,7 @@ Build Type | Description | Use Cases
 **Wiki Page:** [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)      
 **Output:**  
 - [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt)  
-- [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt)  
-- [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt)
+- [`edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/edge_source_list.txt)  
 
 <br>
 
@@ -99,7 +98,7 @@ All ontology data sources listed in [`ontology_source_list.txt`](https://github.
 <br>
 
 _Linked Open Data_      
-All non-ontology data sources listed in the [`class_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/class_source_list.txt) and [`instance_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/instance_source_list.txt) files and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a directory.  
+All non-ontology data sources listed in the [`edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/edge_source_list.txt) file and on the [v2 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources) page are downloaded. For the majority of data sources, the data are downloaded from a url and saved to a directory.  
 
 <br>
 
@@ -113,12 +112,24 @@ Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/
 **STEP 3: Build Edge Lists from Non-Ontology Data**   
 **Output:** [`Master_Edge_List_Dict.json`](https://www.dropbox.com/s/4j0vrwx26dh8hd1/Master_Edge_List_Dict.json?dl=1)
 
-To add data that is not from an ontology, we need to create new ontology annotations. This is done by asserting a new relation between the instance and an instance of the ontology class the instance is joined with.
+To add data that is not from an ontology, we need to create new ontology annotations. This is done in two ways depending on how the user wants to build the knowledge graph: (1) Instances - Asserting a new relation between the instance and an instance of the ontology class the instance is joined with; (2) Subclasses - Asserting a new relation between the subclass of the ontology class. 
 
-For example to assert the following relations:  Morphine ➞ `isSubstanceThatTreats` ➞ Migraine  
+
+**Instances**  
+Data that is not part of an existing ontology is connected to an existing ontology class by creating an instance of an existing ontology class via `rdf:Type` and then connecting the data to that instance of the ontology class.
+
+<u>Example</u>: Morphine ➞ `isSubstanceThatTreats` ➞ Migraine  
   - We would need to create two new axioms: `isSubstanceThatTreats`(Morphine, x<sub>1</sub>) and `instanceOf`(x<sub>1</sub>, Migraine)  
   -  While the instance of the HP class Migraines can be treated as an anonymous node in the knowledge graph, we 
    generate a new international resource identifier for each asserted instance.  
+
+<br>
+
+**Subclasses**  
+Data that is not part of an existing ontology is connected to an existing ontology class via `rdfs:subClassOf`. This method allows the newly added data to have `rdf:Type` `owl:Class`.  
+
+<u>Example</u>: ATP(4-) ➞ `participatesIn` ➞ Regulation of TP53 Degradation  
+  - We would need to create three new axioms: `subClassOf`(Regulation of TP53 Degradation, Pathway), `rdfType`(Regulation of TP53 Degradation, `owl:Class`), and `participatesIn`(ATP(4-), Regulation of TP53 Degradation)
 
 <br>
 
