@@ -119,7 +119,9 @@ To add data that is not from an ontology, we need to create new ontology annotat
 Data that is not part of an existing ontology is connected to an existing ontology class by creating an instance of an existing ontology class via `rdf:Type` and then connecting the data to that instance of the ontology class.
 
 <u>Example</u>: Morphine ➞ `isSubstanceThatTreats` ➞ Migraine  
-  - We would need to create two new axioms: `isSubstanceThatTreats`(Morphine, x<sub>1</sub>) and `instanceOf`(x<sub>1</sub>, Migraine)  
+  - We would need to create two new axioms:  
+    - `isSubstanceThatTreats`(Morphine, x<sub>1</sub>)  
+    - `instanceOf`(x<sub>1</sub>, Migraine)  
   -  While the instance of the HP class Migraines can be treated as an anonymous node in the knowledge graph, we 
    generate a new international resource identifier for each asserted instance.  
 
@@ -129,7 +131,10 @@ Data that is not part of an existing ontology is connected to an existing ontolo
 Data that is not part of an existing ontology is connected to an existing ontology class via `rdfs:subClassOf`. This method allows the newly added data to have `rdf:Type` `owl:Class`.  
 
 <u>Example</u>: ATP(4-) ➞ `participatesIn` ➞ Regulation of TP53 Degradation  
-  - We would need to create three new axioms: `subClassOf`(Regulation of TP53 Degradation, Pathway), `rdfType`(Regulation of TP53 Degradation, `owl:Class`), and `participatesIn`(ATP(4-), Regulation of TP53 Degradation)
+  - We would need to create three new axioms:  
+    - `subClassOf`(Regulation of TP53 Degradation, Pathway)    
+    - `rdfType`(Regulation of TP53 Degradation, `owl:Class`)  
+    - `participatesIn`(ATP(4-), Regulation of TP53 Degradation)
 
 <br>
 
