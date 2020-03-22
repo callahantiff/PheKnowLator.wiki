@@ -35,8 +35,7 @@ python3 pkt/generates_dependency_documents.py
 - `Edge Relation`: A [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) identifier to be used as an edge between the nodes (e.g. [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)).  
 - `Subject URI`: A [Universal Resource Identifier](https://www.w3.org/Addressing/URL/uri-spec.html) that will be connected to the subject node in the <u>Edge Type</u> (e.g. `http://purl.obolibrary.org/obo/` or `http://purl.uniprot.org/geneid/`).  
 - `Object URI`: A [Universal Resource Identifier](https://www.w3.org/Addressing/URL/uri-spec.html) that will be connected to the object node in the <u>Edge Type</u> (e.g. `http://purl.obolibrary.org/obo/` or `http://purl.uniprot.org/geneid/`).    
-- `Row Splitter`: A character used to split input text into rows (i.e. `n` or `!`).     
-- `Column Splitter`: A character used to split input text rows into columns (e.g. `t` or `tab-delimited` data or `,` for `comma-delimited` data).     
+- `Delimiter`: A character used to split input text rows into columns (e.g. `t` or `tab-delimited` data or `,` for `comma-delimited` data).     
 - `Column Indices`: two column indices separated by `;` (e.g. `0;4` for the first and third columns in the input data source).     
 - `Identifier Maps`: A string which is used to indicate the index of the edge node column in the input data source that needs to be mapped to a different identifier and a file containing a column that contains the data to map to (e.g. `2:mapping_file_1.txt;4:mapping_file_2.txt` - means mapping data from the first node in the edge to the `0th` column in `mapping_file_1.txt` and data from the second node in the edge to the `4th` column in `mapping_file_2.txt`).    
 - `Evidence Criteria`: Sets of 3 `::`-separated items, where each set is composed of three pieces of `;`-separated information (e.g. `4;!=;IEA::8;<;0.0001`):  
@@ -66,12 +65,12 @@ _NOTE._ You can also pass `dedup` as a **`Filtering Criteria`** (e.g. `2-0;dedup
 
 **TABLE:** An example `resource_info.txt` file is provided in the table below.
 
-Edge Type | Source labels | Data Type | Edge Relation | Subject URI | Object URI | Row Splitter | Column Splitter | Column Indicies | Identifier Maps | Evidence Criteria | Filter Criteria
-:--: | :--: | :--: | -- | -- | -- | :--: | :--: | :--: | -- | -- | --
-chemical-gene|;MESH_;|class-instance|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|#|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
-gene-gene|.;;|instance-instance|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|n|' '|0;1|0:./resources/data_maps/STRING_ENTREZ_MAP.txt;1:./resources/data_maps/STRING_ENTREZ_MAP.txt|2;>=;700|None
-gene-gobp|;;|instance-class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|!|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|8;==;P|12;==;taxon:9606
-pathway-disease|;;|instance-class|RO_0003302|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|n|t|1;0|1:disease-dbxref-map|None|1;.startswith('R-HSA-');
+Edge Type | Source labels | Data Type | Edge Relation | Subject URI | Object URI | Delimiter | Column Indicies | Identifier Maps | Evidence Criteria | Filter Criteria
+:--: | :--: | :--: | -- | -- | -- | :--: | :--: | -- | -- | --
+chemical-gene|;MESH_;|class-instance|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
+gene-gene|.;;|instance-instance|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|' '|0;1|0:./resources/data_maps/STRING_ENTREZ_MAP.txt;1:./resources/data_maps/STRING_ENTREZ_MAP.txt|2;>=;700|None
+gene-gobp|;;|instance-class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|8;==;P|12;==;taxon:9606
+pathway-disease|;;|instance-class|RO_0003302|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|t|1;0|1:disease-dbxref-map|None|1;.startswith('R-HSA-');
 
 <br><br>  
 
