@@ -4,7 +4,9 @@
 
 **Release:** **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)**    
 
-**Dependencies:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) documents the creation of all generated data.
+**Dependencies:**  
+- [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) documents the creation of all generated data 
+- [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb) documents all ontology cleaning and preprocessing. 
 
 **Rationale:** The goal of this build was to create a knowledge graph that represented human disease mechanisms and included the central dogma. The data sources utilized in this release include many of the sources used in the initial release, as well as some new data made available by the [Comparative Toxicogenomics Database](https://ctdbase.org/) and experimental data from the [Human Protein Atlas](https://www.proteinatlas.org/). 
 
