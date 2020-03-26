@@ -106,6 +106,13 @@ All non-ontology data sources listed in the [`edge_source_list.txt`](https://git
 **STEP 2: Merge Ontologies**    
 Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki).
 
+After the ontologies have been merged, there are several steps taken that must be performed before the edge data can be added:  
+- <u>Handling Merge Errors</u>: One of the many benefits of using `OWL Tools` is that it will print any errors that occur when merging the ontologies. Most often, it identifies [`punning`]() errors, which result from the redeclaration of the following `ObjectProperties` to `AnnotationProperties`. In these situations, the redeclared `AnnotationProperties` are removed from the merged ontologies.  
+- <u>Class Alignment</u>: As much as we would like alignment between ontologies, often times we have several classes, which are the same, but are not connected (e.g. Protein, which occurs in the [Sequence Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#sequence-ontology), [Protein Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#protein-ontology), and [CheBI](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#chebi-ontology---lite)). While there are many ways one can handle repairing this, we handle it by making all classes a subclass of the primary ontology for that domain. In the protein example, we make the protein classes in the [Sequence Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#sequence-ontology) and [CheBI](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#chebi-ontology---lite) a subclass of the [Protein Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#protein-ontology) protein class.      
+- <u>Non-Ontology Class Normalization</u>:  
+
+_NOTE._ These steps are important and may require consulting with an expert. Thus, PheKnowLator does not provide code to accommodate the first two bullet points. Please make sure that the merged ontology file used when building PheKnowLator points to a cleaned ontology.
+
 <br>
 
 ***
