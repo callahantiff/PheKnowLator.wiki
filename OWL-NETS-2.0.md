@@ -9,6 +9,10 @@
 
 <br>
 
+**Required Input Data:** [`OWL_NETS_Property_Types.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt)
+
+<br>
+
 ***  
 
 ## Overview
