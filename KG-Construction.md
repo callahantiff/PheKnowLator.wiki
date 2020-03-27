@@ -173,7 +173,7 @@ The knowledge graph can be built with or without the inclusion of instance node 
 <br>
 
 ***
-**STEP 5: Remove OWL Semantics**
+**STEP 5: Remove OWL Semantics**. 
 The knowledge graph can be built with or without the inclusion of edges that contain OWL Semantics.
   - <u>No OWL Semantics</u>: The knowledge graph has been filtered such that all edges which are not `RDFResources` are removed in addition to removing all `instance-rdf:Type-owl:NamedIndividual` or `instance-rdf:Type-owl:Class` triples.  
   - <u>OWL Semantics</u>: The knowledge graph has not been filtered.  
@@ -183,7 +183,7 @@ More more information on how OWL-encoded classes and triples are filtered, pleas
 <br>
 
 ***
-**STEP 6: Generate Edge Lists**
+**STEP 6: Generate Edge Lists**  
 To make the knowledge graph useful for a wide range of use cases, several versions of the knowledge graph will be saved. In addition to making the `.owl` file available, we have also saved two versions of the knowledge graph as edge lists. The versions are:  
 1. Edge list with numerical node labels  
 2. Edge list with `URI` node labels  
