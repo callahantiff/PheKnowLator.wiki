@@ -232,7 +232,9 @@
 **Usage:** Utilized to connect `transcripts` and other genomic material like `genes` and `variants`.  
 
 **Files:**  
-- Generated Mapping Data: [`SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt`](https://www.dropbox.com/s/9ry9ju74ett45b1/SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt?dl=1)  
+- Generated Mapping Data:  
+  - [`genomic_sequence_ontology_mappings.xlsx`](https://www.dropbox.com/s/g0blo27qc8ogvk2/genomic_sequence_ontology_mappings.xlsx?dl=1)  
+  - [`SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt`](https://www.dropbox.com/s/9ry9ju74ett45b1/SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt?dl=1)  
  
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)   
 
