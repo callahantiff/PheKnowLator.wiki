@@ -2,13 +2,15 @@
 
 # Logical Reasoners   
 On this page, we will describe the evaluation we performed in order to understand the impact of applying different reasoners.
+
+<!-- http://amc-tantor.ucdenver.pvt:8080/ -->
  
 
 <br>   
 
 ***   
 
-## OWL Reasoner Selection Criteria .   
+## OWL Reasoner Selection Criteria    
 Using the following reviews (shown below), we selected reasoners that met the following criteria:  
 1. Low response time  
 2. Available via the OWLAPI  
