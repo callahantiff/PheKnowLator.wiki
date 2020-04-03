@@ -124,6 +124,8 @@ gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protei
 ***  
 **Wiki:** [`KG-Construction`](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction)  
 
+**GitHub Repository Location:** [`resources/construction_approach`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md)  
+
 **Purpose:** New data can be added to the knowledge graph using 2 different construction approaches: (1) instance-based or (2) subclass-based. Each of these approaches is described further below. For more details, please see the [`resources/construction_approach/README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) Jupyter Notebook for additional information.  
 
 <br>
@@ -202,7 +204,7 @@ Please see the [Reactome Pathways - Pathway Ontology](https://render.githubuserc
 ***
 ### Relations Data 
 ***
-**GitHub Repository Location:** [`relations_data`](https://github.com/callahantiff/PheKnowLator/tree/master/resources/relations_data)  
+**GitHub Repository Location:** [`resources/relations_data`](https://github.com/callahantiff/PheKnowLator/tree/master/resources/relations_data/README.md)  
 
 **Purpose:** PheKnowLator can be built using a single set of provided relations (i.e. the `owl:ObjectProperty` or edge which is used to connect the nodes in the graph) with or without the inclusion of each relation's inverse.
 
@@ -253,7 +255,7 @@ Please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKno
 ***
 ### Node Metadata
 ***  
-**GitHub Repository Location:** [`node_data`](https://github.com/callahantiff/PheKnowLator/tree/master/resources/node_data)  
+**GitHub Repository Location:** [`resources/node_data`](https://github.com/callahantiff/PheKnowLator/tree/master/resources/node_data/README.md)  
 
 **Purpose:** The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms). If you'd like to create and use node metadata, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook and run the code chunks listed under the **Gather Node Metadata Data** section. These code chunks should only be run once the edge lists have been created, but before the knowledge graph is constructed. For more details on what and how these data sources were created, please see the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/node_data/README.md) for additional information.
 
@@ -287,7 +289,7 @@ The metadata will be used to create the following edges in the knowledge graph:
 
 ### OWL Properties 
 *** 
-**GitHub Repository Location:** [`OWL_NETS_Property_Types.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt)  
+**GitHub Repository Location:** [`resources/owl_decoding`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/owl_decoding/README.md)  
 
 **Purpose:** The PheKnowLator program includes functionality to remove OWL semantics from a knowledge graph using an updated implementation of [`OWL-NETS`](http://tiffanycallahan.com/owl-nets/) ([new implementation](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)) if the user chooses to run `OWL-NETS`, then they will need to provide a list of all `owl:ObjectProperty` types they would like to be included. An example list can be found [here](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt).
 
