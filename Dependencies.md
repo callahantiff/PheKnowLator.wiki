@@ -30,7 +30,7 @@ python3 pkt/generates_dependency_documents.py
 **Purpose:** This file is used as the master organizer for all project resources.   
 
 **File Format:** The program excepts the information stored as a `"|"` delimited file:   
-- `Edge Type:` An edge label (node1-node2) - should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [instance edge](#instance-edge-data) input files.  
+- `Edge Type:` An edge label (node1-node2) - should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [non-class edge](#edge-data) input files.  
 - `Source labels`: Three `;` separated items (e.g.`:`;`GO_`;`GO_`): character to split existing labels (e.g. `:` in `GO:1283834`) and label for subject and object nodes. _If the existing label is correct, type `;;`._   
 - `Data Type`: A label of `class` or `instance` provided for each node and separated by `-` (e.g. `class-class`).    
 - `Edge Relation`: A [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) identifier to be used as an edge between the nodes (e.g. [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)).  
@@ -66,12 +66,12 @@ _NOTE._ You can also pass `dedup` as a **`Filtering Criteria`** (e.g. `2-0;dedup
 
 **TABLE:** An example `resource_info.txt` file is provided in the table below.
 
-Edge Type | Source labels | Data Type | Edge Relation | Subject URI | Object URI | Delimiter | Column Indicies | Identifier Maps | Evidence Criteria | Filter Criteria
+Edge Type | Source labels | Data Type | Edge Relation | Subject URI | Object URI | Delimiter | Column Indices | Identifier Maps | Evidence Criteria | Filter Criteria
 :--: | :--: | :--: | -- | -- | -- | :--: | :--: | -- | -- | --
-chemical-gene|;MESH_;|class-instance|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
-gene-gene|.;;|instance-instance|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|' '|0;1|0:./resources/data_maps/STRING_ENTREZ_MAP.txt;1:./resources/data_maps/STRING_ENTREZ_MAP.txt|2;>=;700|None
-gene-gobp|;;|instance-class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|8;==;P|12;==;taxon:9606
-pathway-disease|;;|instance-class|RO_0003302|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|t|1;0|1:disease-dbxref-map|None|1;.startswith('R-HSA-');
+chemical-gene|;MESH_;|class-entity|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
+gene-gene|.;;|entity-entity|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|' '|0;1|0:./resources/data_maps/STRING_ENTREZ_MAP.txt;1:./resources/data_maps/STRING_ENTREZ_MAP.txt|2;>=;700|None
+gene-gobp|;;|entity-class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|8;==;P|12;==;taxon:9606
+pathway-disease|;;|entity-class|RO_0003302|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|t|1;0|1:disease-dbxref-map|None|1;.startswith('R-HSA-');
 
 <br><br>  
 
