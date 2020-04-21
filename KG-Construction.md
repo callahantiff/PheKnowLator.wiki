@@ -154,6 +154,12 @@ The knowledge graph can be built with or without the inclusion of edges that con
 
 **STEP 6: Generate Edge Lists and Metadata**  
 
+_Knowledge Graphs_  
+Three different types of files are included in the table below:  
+- <u>Knowledge Graphs</u>: The knowledge graph can be downloaded in two different formats:    
+  - [`RDFLib Graph`](https://rdflib.readthedocs.io/) serialized and saved as `.owl` file
+  - [`Networkx MultiDiGraph`](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html) saved as an `.gpickle` file
+
 _Edge Lists_  
 Three different types of files are included for each knowledge graph:
 -  <u>Integer Labels</u>: a tab-delimited .txt file containing three columns, one for each part of a triple (i.e. subject, predicate, object). The subject, predicate, and object identifiers have been mapped to integers.
