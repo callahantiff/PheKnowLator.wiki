@@ -7,7 +7,7 @@
 <br>
 
 ### PheKnowVec Reproducibility Guidelines
-Now that you have an idea of what GitHub tools are available, I'd like to provide some additional guidelines for how I would like to make the PheKnowVec project reproducbible. Since there are no agreed upon standards for developing reproducible research repositories, consider what follows as a working draft of my best attempt at defining a new GitHub-based standard:
+Now that you have an idea of what GitHub tools are available, I'd like to provide some additional guidelines for how I would like to make the PheKnowVec project reproducible. Since there are no agreed upon standards for developing reproducible research repositories, consider what follows as a working draft of my best attempt at defining a new GitHub-based standard:
 
 <br>
 
