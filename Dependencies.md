@@ -115,7 +115,7 @@ Data Source | URL
 :--: | --
 chemical-gene | http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz
 gene-gobp | http://geneontology.org/gene-associations/goa_human.gaf.gz
-pathway-disease | https://www.dropbox.com/s/0r32bn2ji4m6x6n/pathway-disease_reactome_instance_data.txt?dl=1  
+gene-disease | https://www.disgenet.org/static/disgenet_ap1/files/downloads/curated_gene_disease_associations.tsv.gz
 gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz   
 
 <br><br>  
@@ -132,7 +132,7 @@ gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protei
 
 🛑 *<b>CONSTRAINTS</b>* 🛑  
 **The algorithm makes the following assumptions:**
-- Make sure that you have created the non-ontology node data to ontology class mapping dictionary (described in the `Subclass-Based Construction section, below) to the `./resources/construction_approach/` directory.  
+- Make sure that you have created the non-ontology node data to ontology class mapping dictionary and added it to the `./resources/construction_approach/` directory.  
 
 <br>
   
