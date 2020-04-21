@@ -36,6 +36,7 @@ The current system uses three documents as instructions for building the knowled
 
 ### Maps and Filtering Data  
 ***  
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#mapping-and-filtering-data)  
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)    
 
 Prior to building a knowledge graph, one may need to prepare files needed to create mappings between identifiers and/or to filter input edge data sources. The Jupyter Notebook referenced above provides several detailed examples for how these data were created for the knowledge graphs available for the **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)** build. 
@@ -65,12 +66,16 @@ Build Type | Description | Use Cases
 
 **STEP 1: Download and process Ontology Data**  
 
-_Ontology Data_    
+_Ontology Data_ 
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)  
+   
 All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltoolshttps://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all ontologies imported by the ontology being downloaded are also downloaded and merged together.
 
 <br>
 
-_Linked Open Data_      
+_Linked Open Data_     
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#edge-data)  
+ 
 All non-ontology data sources listed in the [`edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/edge_source_list.txt) file will be automatically downloaded. 
 
 <br>
@@ -102,6 +107,7 @@ _NOTE._ These steps are important and may require consulting with an expert. Thu
 <br>
 
 **STEP 3: Build Edge Lists from Non-Ontology Data**   
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#construction-approach)  
 
 New edges can be added to the knowledge graph using two different approaches: (1) `Instance-based` - Asserting a new relation between an individual data point and an instance of an ontology class; (2) `Subclass-based` - Asserting a new relation between the subclass of the ontology class and an individual of type `owl:Class`. 
 
@@ -132,7 +138,9 @@ Data that is not part of an existing ontology is connected to an existing ontolo
 **STEP 4: Handling Knowledge Graph Relations and Node Metadata**  
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)   
 
-_Relations_     
+_Relations_   
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#relations-data) 
+  
 PheKnowLator can be built using a single set of provided relations with or without the inclusion of each relation's inverse by leveraging the `owl:inverseOf` property. For example:  
 - [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) `owl:inverseOf` [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025)  
 - [located in](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001025) `owl:inverseOf` [location of](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0001015) 
@@ -140,6 +148,8 @@ PheKnowLator can be built using a single set of provided relations with or witho
 <br>
 
 _Node Metadata_   
+[Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#node-metadata) 
+
 The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms).
 
 | **Metadata Type** | **Definition** | **Metadata**  | 
@@ -152,6 +162,8 @@ The knowledge graph can be built with or without the inclusion of instance node 
 <br>
 
 **STEP 5: Remove OWL Semantics**   
+[Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#owl-properties)
+
 The knowledge graph can be built with or without the inclusion of edges that contain OWL Semantics. For information on how OWL-encoded classes and triples are filtered, please see the **[`OWL-NETS 2.0`](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)** wiki.
 
 <br>
