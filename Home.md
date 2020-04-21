@@ -42,7 +42,7 @@ Used extensively in life sciences research, the Semantic Web was created to reso
  
 The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release. 
 - The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
-- Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)
+- Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0#knowledge-graph-construction-approach)
 
 <br>
 
