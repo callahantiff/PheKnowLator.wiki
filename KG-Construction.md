@@ -26,7 +26,7 @@ The first step to building a knowledge graph is to design the blueprint or knowl
 ***
 ### Prepare Input Dependencies  
 ***
-**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)   
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)    
 
 The current system uses three documents as instructions for building the knowledge graph. For detailed information  on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
 
@@ -36,7 +36,7 @@ The current system uses three documents as instructions for building the knowled
 
 ### Maps and Filtering Data  
 ***  
-**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#mapping-and-filtering-data)  
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#mapping-and-filtering-data)    
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)    
 
 Prior to building a knowledge graph, one may need to prepare files needed to create mappings between identifiers and/or to filter input edge data sources. The Jupyter Notebook referenced above provides several detailed examples for how these data were created for the knowledge graphs available for the **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)** build. 
@@ -66,15 +66,15 @@ Build Type | Description | Use Cases
 
 **STEP 1: Download and process Ontology Data**  
 
-_Ontology Data_ 
-**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)  
+_Ontology Data_   
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)    
    
 All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltoolshttps://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all ontologies imported by the ontology being downloaded are also downloaded and merged together.
 
 <br>
 
-_Linked Open Data_     
-**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#edge-data)  
+_Linked Open Data_       
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#edge-data)    
  
 All non-ontology data sources listed in the [`edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/edge_source_list.txt) file will be automatically downloaded. 
 
@@ -83,7 +83,7 @@ All non-ontology data sources listed in the [`edge_source_list.txt`](https://git
 **STEP 2: Merge Ontologies** 
 **Jupyter Notebook:** [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb) 
 
-_Ontology Cleaning_  
+_Ontology Cleaning_    
 While most ontologies are released with none or minor errors, it is still good practice to verify that the ontology is error free.  
 - WHAT: Specific things you might look for include:  
   - Invalid typing for literals  
@@ -148,7 +148,7 @@ PheKnowLator can be built using a single set of provided relations with or witho
 <br>
 
 _Node Metadata_   
-[Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#node-metadata) 
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#node-metadata) 
 
 The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms).
 
@@ -162,7 +162,7 @@ The knowledge graph can be built with or without the inclusion of instance node 
 <br>
 
 **STEP 5: Remove OWL Semantics**   
-[Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#owl-properties)
+**Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#owl-properties)
 
 The knowledge graph can be built with or without the inclusion of edges that contain OWL Semantics. For information on how OWL-encoded classes and triples are filtered, please see the **[`OWL-NETS 2.0`](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)** wiki.
 
