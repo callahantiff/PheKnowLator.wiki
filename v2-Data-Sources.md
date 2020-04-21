@@ -157,7 +157,7 @@
 **Files:**  
 - Downloaded Mapping Data:  
   - [`compath_cannonical_pathway_mappings.txt`](http://compath.scai.fraunhofer.de/export_mappings)   
-  - [`kegg_reactome.csv`](https://github.com/ComPath/resources/blob/master/mappings/kegg_reactome.csv). 
+  - [`kegg_reactome.csv`](https://github.com/ComPath/resources/blob/master/mappings/kegg_reactome.csv)   
 - Generated Mapping Data: 
   - [`REACTOME_PW_GO_MAPPINGS.txt`](https://www.dropbox.com/s/6752jvjt5p3qf2e/REACTOME_PW_GO_MAPPINGS.txt?dl=1)  
 
@@ -415,7 +415,7 @@
   - [`Homo_sapiens.GRCh38.98.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.entrez.tsv.gz)      
 
 - Generated Mapping Data:  
-  - Cleaned Ensembl Gene Set: [`cleaned_ensembl_identifiers.txt`](https://www.dropbox.com/s/vl2bkballbivqae/cleaned_ensembl_identifiers.txt?dl=1)  
+  - Cleaned Ensembl Gene Set: [`ensembl_identifier_data_cleaned.txt`](https://www.dropbox.com/s/gcq8157cqcdz2d0/ensembl_identifier_data_cleaned.txt?dl=1)  
   - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)  
     - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
   - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/earbb7hlyzow13y/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=11) 
@@ -466,8 +466,9 @@ The file contains `54` unique tissue and/or cell types. GTEx provides [mappings]
 
 - Generated Data:  
 The final mapping set was combined with terms from the [Human Protein Atlas](https://www.proteinatlas.org/), see [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/t#human-protein-atlas) for more information.
-  - Final Term Mapping: [`HPA_GTEx_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/at00xui224syzh8/HPA_GTEx_TISSUE_CELL_MAP.txt?dl=1)   
-  - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://www.dropbox.com/s/us3u516e4vhkuco/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt?dl=1)
+   - All HPA tissue and cell type strings: [`HPA_tissues.txt`](https://www.dropbox.com/s/0w6lbrit4mag92h/HPA_tissues.txt?dl=1) 
+   - Final Term Mapping: [`HPA_GTEx_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/at00xui224syzh8/HPA_GTEx_TISSUE_CELL_MAP.txt?dl=1)   
+    - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://www.dropbox.com/s/us3u516e4vhkuco/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt?dl=1)
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
