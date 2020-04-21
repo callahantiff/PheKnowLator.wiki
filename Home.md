@@ -42,15 +42,15 @@ Used extensively in life sciences research, the Semantic Web was created to reso
  
 The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release. 
 - The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
-- Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0#generated-output)
+- Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)
 
 <br>
 
 ***  
 ### Publications and Presentations 📝📣📊  
-- We presented this work ([poster](https://www.dropbox.com/s/qrg7ibzmjtgr6pa/Callahan_Rocky%202017%20Poster.pdf?dl=0)) at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2018) held December 6-8th in Snowmass, Colorado.  
+- We presented this work ([poster](https://www.dropbox.com/s/qrg7ibzmjtgr6pa/Callahan_Rocky%202017%20Poster.pdf?dl=0)) at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2017) held December 6-8th in Snowmass, Colorado.  
 - [Ignacio Tripodi](https://github.com/ignaciot) will present results on [MechSpy](https://www.biorxiv.org/content/10.1101/782011v1), a novel application that uses PheKnowLator to perform toxicological mechanistic inference at the 2019 meeting of [The American Society for Cellular and Computational Toxicology](https://www.ascctox.org/meetings) held September 24th-26th in Gaithersburg, Maryland.  
-- PheKnowLator is referenced in a [review article](https://arxiv.org/abs/1910.06710) on Knowledge-based Data Science in the biomedical domain.
+- PheKnowLator is referenced in a [review article](https://www.annualreviews.org/doi/abs/10.1146/annurev-biodatasci-010820-091627) on Knowledge-based Data Science in the biomedical domain.
 
 <br>
 
