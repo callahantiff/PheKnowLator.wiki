@@ -28,8 +28,6 @@ The first step to building a knowledge graph is to design the blueprint or knowl
 ***
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)   
 
-<br>
-
 The current system uses three documents as instructions for building the knowledge graph. For detailed information  on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
 
 <br>  
@@ -39,8 +37,6 @@ The current system uses three documents as instructions for building the knowled
 ### Maps and Filtering Data  
 ***  
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)    
-
-<br>
 
 Prior to building a knowledge graph, one may need to prepare files needed to create mappings between identifiers and/or to filter input edge data sources. The Jupyter Notebook referenced above provides several detailed examples for how these data were created for the knowledge graphs available for the **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)** build. 
 
@@ -69,8 +65,6 @@ Build Type | Description | Use Cases
 
 **STEP 1: Download and process Ontology Data**  
 
-<br>
-
 _Ontology Data_    
 All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltoolshttps://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all ontologies imported by the ontology being downloaded are also downloaded and merged together.
 
@@ -83,13 +77,25 @@ All non-ontology data sources listed in the [`edge_source_list.txt`](https://git
 
 **STEP 2: Merge Ontologies** 
 **Jupyter Notebook:** [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb) 
-   
-Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki).
 
-After the ontologies have been merged, there are several steps taken that must be performed before the edge data can be added:  
-- <u>Handling Merge Errors</u>: One of the many benefits of using `OWL Tools` is that it will print any errors that occur when merging the ontologies. Most often, it identifies [`punning`]() errors, which result from the redeclaration of the following `ObjectProperties` to `AnnotationProperties`. In these situations, the redeclared `AnnotationProperties` are removed from the merged ontologies.  
-- <u>Class Alignment</u>: As much as we would like alignment between ontologies, often times we have several classes, which are the same, but are not connected (e.g. Protein, which occurs in the [Sequence Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#sequence-ontology), [Protein Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#protein-ontology), and [CheBI](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#chebi-ontology---lite)). While there are many ways one can handle repairing this, we handle it by making all classes a subclass of the primary ontology for that domain. In the protein example, we make the protein classes in the [Sequence Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#sequence-ontology) and [CheBI](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#chebi-ontology---lite) a subclass of the [Protein Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#protein-ontology) protein class.      
-- <u>Non-Ontology Class Normalization</u>:  
+_Ontology Cleaning_  
+While most ontologies are released with none or minor errors, it is still good practice to verify that the ontology is error free.  
+- WHAT: Specific things you might look for include:  
+  - Invalid typing for literals  
+  - Punning (i.e. illegal redeclarations of entity types)  
+  - Errors or inconsistencies in ontology identifiers  
+  - Remove obsolete ontology classes  
+- HOW: To do this, we reccommend opening the downloaded ontology file using an application like [Protége](https://protege.stanford.edu/) and running the ontology debugger. If you prefer to use Python, we recommend using the [`owlready2`](https://pypi.org/project/Owlready2/) library. 
+
+_Merge Ontologies_     
+Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki). Often times there are errors that only exist in the presence or other ontologies. The most common error which occurs as a result of merging ontology files is punning.
+
+_Normalize Classes_  
+It is important to verify that there is consistency between the ontology classes once the ontology files have been merged together. We recommend veroifying two types of class-class consistency:  
+- _Connectivity Between Existing Classes_: Make sure that all classes that represent the same entity are connected to each other.   
+  - EXAMPLE: The [Sequence Ontology](http://www.sequenceontology.org/), [Chemical Entities of Biological Interest (ChEBI)](https://www.ebi.ac.uk/chebi), and [PRotein Ontology](https://proconsortium.org/) all include terms for protein, but none of these classes are connected to each other.  
+- _Consistency Between Ontology Classes and New Edge Data Nodes_: Make sure that any of the existing ontology classes can be aligned with any of the new data entities that you want to add to the knowledge graph.   
+  - EXAMPLE: There are several gene classes in the [Human Phenotype Ontology](https://hpo.jax.org/) and [PRotein Ontology](https://proconsortium.org/) that use [HGNC](https://www.genenames.org/) identifiers. If you don't want to use HGNC identifiers, then all of these classes will have to be updated.  
 
 _NOTE._ These steps are important and may require consulting with an expert. Thus, PheKnowLator does not provide code to accommodate the first two bullet points. Please make sure that the merged ontology file used when building PheKnowLator points to a cleaned ontology. See the Juptyer Notebook referenced in this section for detailed examples of how to preprocess, clean, and merge ontologies.
 
@@ -125,8 +131,6 @@ Data that is not part of an existing ontology is connected to an existing ontolo
 
 **STEP 4: Handling Knowledge Graph Relations and Node Metadata**  
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)   
-
-<br>
 
 _Relations_     
 PheKnowLator can be built using a single set of provided relations with or without the inclusion of each relation's inverse by leveraging the `owl:inverseOf` property. For example:  
