@@ -87,16 +87,16 @@ _Ontology Cleaning_
 While most ontologies are released with none or minor errors, it is still good practice to verify that the ontology is error free.  
 - WHAT: Specific things you might look for include:  
   - Invalid typing for literals  
-  - Punning (i.e. illegal redeclarations of entity types)  
+  - Punning (i.e. illegal redeclaration of entity types)  
   - Errors or inconsistencies in ontology identifiers  
   - Remove obsolete ontology classes  
-- HOW: To do this, we reccommend opening the downloaded ontology file using an application like [Protége](https://protege.stanford.edu/) and running the ontology debugger. If you prefer to use Python, we recommend using the [`owlready2`](https://pypi.org/project/Owlready2/) library. 
+- HOW: To do this, we recommend opening the downloaded ontology file using an application like [Protége](https://protege.stanford.edu/) and running the ontology debugger. If you prefer to use Python, we recommend using the [`owlready2`](https://pypi.org/project/Owlready2/) library. 
 
 _Merge Ontologies_     
 Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki). Often times there are errors that only exist in the presence or other ontologies. The most common error which occurs as a result of merging ontology files is punning.
 
 _Normalize Classes_  
-It is important to verify that there is consistency between the ontology classes once the ontology files have been merged together. We recommend veroifying two types of class-class consistency:  
+It is important to verify that there is consistency between the ontology classes once the ontology files have been merged together. We recommend verifying two types of class-class consistency:  
 - _Connectivity Between Existing Classes_: Make sure that all classes that represent the same entity are connected to each other.   
   - EXAMPLE: The [Sequence Ontology](http://www.sequenceontology.org/), [Chemical Entities of Biological Interest (ChEBI)](https://www.ebi.ac.uk/chebi), and [PRotein Ontology](https://proconsortium.org/) all include terms for protein, but none of these classes are connected to each other.  
 - _Consistency Between Ontology Classes and New Edge Data Nodes_: Make sure that any of the existing ontology classes can be aligned with any of the new data entities that you want to add to the knowledge graph.   
