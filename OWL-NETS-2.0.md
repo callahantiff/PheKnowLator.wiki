@@ -119,9 +119,10 @@ The algorithm has two goals: (1) decode all owl-encoded classes and (2) remove a
 **Step 1: Decode OWL-Encoded Classes:**   
 A high-level overview of the algorithm is provided in the snippet of pseudocode below. 
 
-![Screen Shot 2020-02-28 at 22 06 28](https://user-images.githubusercontent.com/8030363/75601242-a0e19300-5a76-11ea-8cfd-fa61293fe349.png)
 
-<br>
+<img src="https://user-images.githubusercontent.com/8030363/79798009-89f04c00-8315-11ea-8fd5-9b0d1167d063.png" width="450" height="600" />
+
+<br><br>
 
 **Step 2: Remove Triples Containing OWL Semantics:**  
 - Map all instances of `OWL:Class` nodes back to the original `OWL:Class` identifier  
@@ -140,16 +141,18 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
   - `owl:hasSelf` (_treat as self-loops_)  
   - `owl:hasValue`  
   - `owl:allValuesFrom`
-- Ignore triples that contain `owl:oneOf` (e.g. [`IAO_0000225`](http://purl.obolibrary.org/obo/IAO_0000225))
-- Delete classes built using the `owl:complementOf constructors
-- Include, but don’t modify negative `owl:ObjectProperty` or `owl:Class` (e.g. `lacks_part`, `owl:disjointWith`)
 - Decoding `owl:ObjectProperties` in `owl:intersectionOf` or `owl:unionOf` constructors using the following logic:
   - If subject and object are not PATO terms ➞ `rdfs:subClassOf` 
   - If subject and object are PATO terms ➞ `rdfs:subClassOf` 
   - If object is a PATO term ➞ `RO_0000086` (_has quality_)
+- Include (but don’t modify) properties signifying negation `owl:ObjectProperty` or `owl:Class` (e.g. `lacks_part`, `owl:disjointWith`)
+- Ignore triples that contain `owl:oneOf` (e.g. [`IAO_0000225`](http://purl.obolibrary.org/obo/IAO_0000225))
+- Delete classes built using the `owl:complementOf constructors
 
 <br><br>  
 
+*** 
+ 
 **Inputs and Outputs:**  
 - _Input Data_:  
   - A [Networkx MultiDigraph](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html)  
