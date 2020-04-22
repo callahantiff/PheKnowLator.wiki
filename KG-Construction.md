@@ -69,7 +69,7 @@ Build Type | Description | Use Cases
 _Ontology Data_   
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)    
    
-All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltoolshttps://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all ontologies imported by the ontology being downloaded are also downloaded and merged together.
+All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all secondary ontologies imported by the primary ontology are also downloaded and merged together.
 
 <br>
 
@@ -102,7 +102,7 @@ It is important to verify that there is consistency between the ontology classes
 - _Consistency Between Ontology Classes and New Edge Data Nodes_: Make sure that any of the existing ontology classes can be aligned with any of the new data entities that you want to add to the knowledge graph.   
   - EXAMPLE: There are several gene classes in the [Human Phenotype Ontology](https://hpo.jax.org/) and [PRotein Ontology](https://proconsortium.org/) that use [HGNC](https://www.genenames.org/) identifiers. If you don't want to use HGNC identifiers, then all of these classes will have to be updated.  
 
-_NOTE._ These steps are important and may require consulting with an expert. Thus, PheKnowLator does not provide code to accommodate the first two bullet points. Please make sure that the merged ontology file used when building PheKnowLator points to a cleaned ontology. See the Juptyer Notebook referenced in this section for detailed examples of how to preprocess, clean, and merge ontologies.
+_NOTE._ These steps are important and may require consulting with a biocuration expert/ontologist. Thus, PheKnowLator does not provide code to accommodate the first two bullet points. Please make sure that the merged ontology file used when building PheKnowLator points to a cleaned ontology. See the Juptyer Notebook referenced in this section for detailed examples of how to preprocess, clean, and merge ontologies.
 
 <br>
 
@@ -115,7 +115,7 @@ New edges can be added to the knowledge graph using two different approaches: (1
 _Instance-based_  
 Data that is not part of an existing ontology is connected to an existing ontology class by creating an instance of an existing ontology class via `rdf:Type` and then connecting the data to that instance of the ontology class.
 
-<u>Example</u>: Morphine ➞ `isSubstanceThatTreats` ➞ Migraine  
+EXAMPLE: Morphine ➞ `isSubstanceThatTreats` ➞ Migraine  
   - We would need to create two new axioms:  
     - `isSubstanceThatTreats`(Morphine, x<sub>1</sub>)  
     - `instanceOf`(x<sub>1</sub>, Migraine)  
@@ -127,7 +127,7 @@ Data that is not part of an existing ontology is connected to an existing ontolo
 _Subclass-based_  
 Data that is not part of an existing ontology is connected to an existing ontology class via `rdfs:subClassOf`. This method allows the newly added data to have `rdf:Type` `owl:Class`.  
 
-<u>Example</u>: ATP(4-) ➞ `participatesIn` ➞ Regulation of TP53 Degradation  
+EXAMPLE: ATP(4-) ➞ `participatesIn` ➞ Regulation of TP53 Degradation  
   - We would need to create three new axioms:  
     - `subClassOf`(Regulation of TP53 Degradation, Pathway)    
     - `rdfType`(Regulation of TP53 Degradation, `owl:Class`)  
