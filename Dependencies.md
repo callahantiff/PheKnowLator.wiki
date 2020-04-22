@@ -1,6 +1,6 @@
 ***
 ## Project Dependencies 
-To successfully run the code included in this repository requires the preparation of three documents:  
+To successfully run the code included in this repository requires the preparation of the following items:  
 1. [Master Resources](#master-resources)  
 2. [Ontology Data](#ontology-data)  
 3. [Edge Data](#edge-data)  
@@ -30,8 +30,8 @@ python3 pkt/generates_dependency_documents.py
 **Purpose:** This file is used as the master organizer for all project resources.   
 
 **File Format:** The program expects the information stored as a `"|"` delimited file:   
-- `Edge Type`: an edge label (node1-node2) matching Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [non-class edge](#edge-data) input files 
-- `Source labels`: Three `;`-separated items (e.g.`:`;`GO_`;`GO_`): character to split existing labels (e.g. `:` in `GO:1283834`) and label for subject and object nodes. _If the existing label is correct, type `;;`._   
+- `Edge Type`: an edge label (node1-node2) matching Data Sources in the [ontology](#ontology-data) and [non-class edge](#edge-data) input files 
+- `Source labels`: Three `;`-separated items (e.g.`:`;`GO_`;`GO_`). The first item (i.e. ':') is a character that is used to split existing labels (e.g. `:` in `GO:1283834`), such that all characters that occur before that label are replaced by the content provided after the first and second ';' (i.e. 'GO_' and 'GO_'). _If the existing label is correct, type `;;`._   
 - `Data Type`: a label of `class` or `instance` provided for each node and separated by `-` (e.g. `class-class`)    
 - `Edge Relation`: a [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) identifier to be used as an edge between the nodes (e.g. [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)) 
 - `Subject URI`: a [Universal Resource Identifier](https://www.w3.org/Addressing/URL/uri-spec.html) that will be connected to the subject node in the <u>Edge Type</u> (e.g. `http://purl.obolibrary.org/obo/` or `http://purl.uniprot.org/geneid/`)  
@@ -147,7 +147,7 @@ Would require adding:
 
 In this example, Morphine is a non-ontology data node and Migraine is an HPO ontology term.
 
-_Outputs:_ As mentioned above, a UUID is created for each anonymous node representing an instance of a class. In order to fully utilize the knowledge graph, a `.json` file containing the mapping from each UUID instance to it's ontology class is output to the `./resources/construction_approach/instance` directory. For example, 
+_Outputs:_ As mentioned above, a universally unique identifier (UUID) is created for each anonymous node representing an instance of a class. In order to fully utilize the knowledge graph, a `.json` file containing the mapping from each UUID instance to it's ontology class is output to the `./resources/construction_approach/instance` directory. For example, 
 
 ```json
 {
@@ -291,7 +291,7 @@ The metadata will be used to create the following edges in the knowledge graph:
 *** 
 **GitHub Repository Location:** [`resources/owl_decoding`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/owl_decoding/README.md)  
 
-**Purpose:** The PheKnowLator program includes functionality to remove OWL semantics from a knowledge graph using an updated implementation of [`OWL-NETS`](http://tiffanycallahan.com/owl-nets/) ([new implementation](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)). If the user chooses to run `OWL-NETS`, then they will need to provide a list of all `owl:ObjectProperty` types they would like to be included. An example list can be found [here](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt).
+**Purpose:** The PheKnowLator program includes functionality to remove OWL semantics from a knowledge graph using an updated implementation of [`OWL-NETS`](http://tiffanycallahan.com/owl-nets/) ([new implementation](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)). If the user chooses to run `OWL-NETS`, then they will need to provide a list of all `owl:ObjectProperty` types they would like to be included. An example list can be found [here](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1).
 
 
 <br>
