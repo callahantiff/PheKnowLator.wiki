@@ -93,7 +93,7 @@ While most ontologies are released with none or minor errors, it is still good p
 - HOW: To do this, we recommend opening the downloaded ontology file using an application like [Protége](https://protege.stanford.edu/) and running the ontology debugger. If you prefer to use Python, we recommend using the [`owlready2`](https://pypi.org/project/Owlready2/) library. 
 
 _Merge Ontologies_     
-Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki). Often times there are errors that only exist in the presence or other ontologies. The most common error which occurs as a result of merging ontology files is punning.
+Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki). Sometimes errors only exist in the presence of other ontologies. The most common error after merging ontology files is punning.
 
 _Normalize Classes_  
 It is important to verify that there is consistency between the ontology classes once the ontology files have been merged together. We recommend verifying two types of class-class consistency:  
