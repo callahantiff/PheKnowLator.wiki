@@ -31,7 +31,7 @@ python3 pkt/generates_dependency_documents.py
 
 **File Format:** The program accepts the information stored as a `"|"` delimited file:   
 - `Edge Type`: an edge label (node1-node2) matching Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [non-class edge](#edge-data) input files 
-- `Source labels`: Three `;` separated items (e.g.`:`;`GO_`;`GO_`): character to split existing labels (e.g. `:` in `GO:1283834`) and label for subject and object nodes. _If the existing label is correct, type `;;`._   
+- `Source labels`: Three `;`-separated items (e.g.`:`;`GO_`;`GO_`): character to split existing labels (e.g. `:` in `GO:1283834`) and label for subject and object nodes. _If the existing label is correct, type `;;`._   
 - `Data Type`: a label of `class` or `instance` provided for each node and separated by `-` (e.g. `class-class`)    
 - `Edge Relation`: a [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) identifier to be used as an edge between the nodes (e.g. [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)) 
 - `Subject URI`: a [Universal Resource Identifier](https://www.w3.org/Addressing/URL/uri-spec.html) that will be connected to the subject node in the <u>Edge Type</u> (e.g. `http://purl.obolibrary.org/obo/` or `http://purl.uniprot.org/geneid/`)  
