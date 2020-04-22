@@ -217,7 +217,7 @@ There are several ways to generate embeddings from a knowledge graph. In this re
 
 ***
 
-[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction#building-pheknowlator)    
+[**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction)    
 
 ***
 
