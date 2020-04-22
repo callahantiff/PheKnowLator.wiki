@@ -53,9 +53,9 @@ The knowledge graph build algorithm has been designed to run from three differen
 
 Build Type | Description | Use Cases  
 :--: | -- | --   
-`full` | Runs all build steps in the algorithm | You want to build a knowledge graph and will not use a reasoner  
-`partial` | Runs all of the build steps in the algorithm through adding edges<br><br> Node metadata can always be added to a `partial` built knowledge graph by running the build as `post-closure` | You want to build a knowledge graph and plan to run a reasoner over it<br><br> You want to build a knowledge graph, but do not want to include node metadata, filter OWL semantics, or generate triple lists  
-`post-closure` | Assumes that a reasoner was run over a knowledge graph and that the remaining build steps should be applied to a closed knowledge graph. The remaining build steps include determining whether OWL semantics should be filtered and creating and writing triple lists | You have run the `partial` build, ran a reasoner over it, and now want to complete the algorithm<br><br> You want to use the algorithm to process metadata and owl semantics for an externally built knowledge graph
+`full` | Runs all build steps in the algorithm | You want to build a knowledge graph and will not use a reasoner.  
+`partial` | Runs all of the build steps in the algorithm through adding edges<br><br> Node metadata can always be added to a `partial` built knowledge graph by running the build as `post-closure` | You want to build a knowledge graph and plan to run a reasoner over it.<br><br> You want to build a knowledge graph, but do not want to include node metadata, filter OWL semantics, or generate triple lists.  
+`post-closure` | Assumes that a reasoner was run over a knowledge graph and that the remaining build steps should be applied to a closed knowledge graph. The remaining build steps include determining whether OWL semantics should be filtered and creating and writing triple lists | You have run the `partial` build, ran a reasoner over it, and now want to complete the algorithm.<br><br> You want to use the algorithm to process metadata and OWL semantics for an externally built knowledge graph.
 
 <br>
 
