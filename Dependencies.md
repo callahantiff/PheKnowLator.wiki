@@ -291,7 +291,7 @@ The metadata will be used to create the following edges in the knowledge graph:
 *** 
 **GitHub Repository Location:** [`resources/owl_decoding`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/owl_decoding/README.md)  
 
-**Purpose:** The PheKnowLator program includes functionality to remove OWL semantics from a knowledge graph using an updated implementation of [`OWL-NETS`](http://tiffanycallahan.com/owl-nets/) ([new implementation](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)) if the user chooses to run `OWL-NETS`, then they will need to provide a list of all `owl:ObjectProperty` types they would like to be included. An example list can be found [here](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt).
+**Purpose:** The PheKnowLator program includes functionality to remove OWL semantics from a knowledge graph using an updated implementation of [`OWL-NETS`](http://tiffanycallahan.com/owl-nets/) ([new implementation](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)). If the user chooses to run `OWL-NETS`, then they will need to provide a list of all `owl:ObjectProperty` types they would like to be included. An example list can be found [here](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt).
 
 
 <br>
