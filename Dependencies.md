@@ -197,7 +197,7 @@ Please see the [Reactome Pathways - Pathway Ontology](https://render.githubuserc
 ***  
 **Wiki:** [`v2-Data-Sources`](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)  
 
-**Purpose:** Several other files are needed to create data used for the filtering and mapping during the creation of knowledge graph edges. For more details on what these data sources are and how they are created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook for additional information.   
+**Purpose:** Several other files are needed to create data used for the filtering and mapping during the creation of knowledge graph edges. For more details on what these data sources are and how they are created, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook.   
 
 <br>
 
