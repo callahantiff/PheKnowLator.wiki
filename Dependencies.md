@@ -29,7 +29,7 @@ python3 pkt/generates_dependency_documents.py
 
 **Purpose:** This file is used as the master organizer for all project resources.   
 
-**File Format:** The program accepts the information stored as a `"|"` delimited file:   
+**File Format:** The program expects the information stored as a `"|"` delimited file:   
 - `Edge Type`: an edge label (node1-node2) matching Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [non-class edge](#edge-data) input files 
 - `Source labels`: Three `;`-separated items (e.g.`:`;`GO_`;`GO_`): character to split existing labels (e.g. `:` in `GO:1283834`) and label for subject and object nodes. _If the existing label is correct, type `;;`._   
 - `Data Type`: a label of `class` or `instance` provided for each node and separated by `-` (e.g. `class-class`)    
@@ -83,7 +83,7 @@ pathway-disease|;;|entity-class|RO_0003302|https://reactome.org/content/detail/|
 
 **Purpose:** This script is used to identify and download specific ontologies.  
 
-**File Format:** The program excepts this information to be stored as a `","` delimited file.
+**File Format:** The program expects this information to be stored as a `","` delimited file.
 
 <br>
 
