@@ -30,7 +30,7 @@ python3 pkt/generates_dependency_documents.py
 **Purpose:** This file is used as the master organizer for all project resources.   
 
 **File Format:** The program accepts the information stored as a `"|"` delimited file:   
-- `Edge Type`: An edge label (node1-node2) - should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [non-class edge](#edge-data) input files.  
+- `Edge Type`: An edge label (node1-node2) should match Data Sources in the [ontology](#ontology-data), [class edge](#class-edge-data), and [non-class edge](#edge-data) input files.  
 - `Source labels`: Three `;` separated items (e.g.`:`;`GO_`;`GO_`): character to split existing labels (e.g. `:` in `GO:1283834`) and label for subject and object nodes. _If the existing label is correct, type `;;`._   
 - `Data Type`: A label of `class` or `instance` provided for each node and separated by `-` (e.g. `class-class`).    
 - `Edge Relation`: A [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) identifier to be used as an edge between the nodes (e.g. [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)).  
