@@ -13,7 +13,7 @@ To successfully run the code included in this repository requires the preparatio
 <br><br>
 
 **Programmatic Assistance**  
-Users' who would like assistance with assembling the required input documents should run the [`generates_dependency_documents.py`](https://github.com/callahantiff/PheKnowLator/blob/master/pkt/generates_dependency_documents.py) script from the command line:
+Users who would like assistance with assembling the required input documents should run the [`generates_dependency_documents.py`](https://github.com/callahantiff/PheKnowLator/blob/master/pkt/generates_dependency_documents.py) script from the command line:
 
 ```bash
 python3 pkt/generates_dependency_documents.py
