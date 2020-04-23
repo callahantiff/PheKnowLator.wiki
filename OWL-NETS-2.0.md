@@ -129,7 +129,7 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
 - Remove all triples containing a subject or object that is an `BNode` node (excluding the transformation mentioned in the prior bullet)  
 - Remove all triples containing a subject or object that is an `Literal` node  
 - Remove all triples that contain OWL-encoded nodes (see _Triple without OWL-Encoding_ example above)
-- Keep triples containing the `owl:Property` listed in this ([`OWL_NETS_Property_Types.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/knowledge_graphs/OWL_NETS_Property_Types.txt)) document
+- Keep triples containing the `owl:Property` listed in this ([`OWL_NETS_Property_Types.txt`](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1)) document
 
 <br><br>
 
