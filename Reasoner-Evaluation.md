@@ -61,7 +61,7 @@ MORe | DL+EL | No
     - Including disjointness axioms  
     - Excluding disjointness axioms
 
-3. Clinician Evaluation by [Jordan Wyrwa, DO](https://github.com/jwyrwa)  
+3. Clinician evaluation by [Jordan Wyrwa, DO](https://github.com/jwyrwa)  
     - Create a spreadsheet of the inferred axioms by algorithm and mark them as:
       - Correct or Incorrect  
       - Definitely Clinically relevant, Maybe clinically relevant, or not clinically relevant
