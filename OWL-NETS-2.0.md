@@ -83,8 +83,8 @@ While each of the above components are needed to build a semantically rich knowl
 <br>
 
 **[`http://purl.obolibrary.org/obo/CL_0000995`](http://purl.obolibrary.org/obo/CL_0000995)**   
-From the above snippet we know that the owl class `CL_0000995` (i.e. _CD34-positive, CD38-positive common myeloid progenitor OR CD34-positive, CD38-positive common lymphoid progenitor_) was built by taking the union of two other classes: `CL_0001021` (i.e. _CD10-positive common lymphocyte precursor_) and `CL_0001026` (i.e. _CD71-positive common myeloid precursor_). OWL-NETS would decode this class into: 
-```owl
+From the above snippet we know that the OWL class `CL_0000995` (i.e. _CD34-positive, CD38-positive common myeloid progenitor OR CD34-positive, CD38-positive common lymphoid progenitor_) was built by taking the union of two other classes: `CL_0001021` (i.e. _CD10-positive common lymphocyte precursor_) and `CL_0001026` (i.e. _CD71-positive common myeloid precursor_). OWL-NETS would decode this class into: 
+```OWL
 CL_0000995, rdfs:subClassOf, CL_0001021
 CL_0000995, rdfs:subClassOf, CL_0001026
 ```
