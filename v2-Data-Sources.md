@@ -270,7 +270,7 @@
 >
 > Xiang Z, Todd T, Ku KP, Kovacic BL, Larson CB, Chen F, Hodges AP, Tian Y, Olenzek EA, Zhao B, Colby LA. [VIOLIN: vaccine investigation and online information network](https://academic.oup.com/nar/article-abstract/36/suppl_1/D923/2505793). Nucleic Acids Research. 2007;36(suppl_1):D923-8   
 
-**Usage:** Utilized the edges between this ontology and its dependencies are utilized:
+**Usage:** Utilized the edges between this ontology and its dependencies:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
 - **[`DOID`](http://disease-ontology.org/)**    
 - **[`GO`](http://geneontology.org/)**  
