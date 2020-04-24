@@ -25,7 +25,7 @@ python3 pkt/generates_dependency_documents.py
   
 ### Master Resources  
 ***  
-**GitHub Repository Location:** [`resources/resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources)  
+**GitHub Repository Location:** [`resources/resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/resource_info.txt)  
 
 **Purpose:** This file is used as the master organizer for all project resources.   
 
@@ -79,7 +79,7 @@ pathway-disease|;;|entity-class|RO_0003302|https://reactome.org/content/detail/|
 
 ### Ontology Data
 ***  
-**GitHub Repository Location:** [`resources/ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources)  
+**GitHub Repository Location:** [`resources/ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt)  
 
 **Purpose:** This script is used to identify and download specific ontologies.  
 
@@ -101,7 +101,7 @@ chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 
 ### Edge Data
 ***  
-**GitHub Repository Location:** [`resources/edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources)  
+**GitHub Repository Location:** [`resources/edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/edge_source_list.txt)  
 
 **Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between ontology classes and instances of ontology classes.   
 
@@ -306,7 +306,7 @@ This project is licensed under Apache License 2.0 - see the [LICENSE.md](https:/
   title        = {PheKnowLator},
   month        = mar,
   year         = 2019,
-  doi          = {10.5281/zenodo.3401437},
-  url          = {https://doi.org/10.5281/zenodo.3401437}
+  doi          = {10.5281/zenodo.3401436},
+  url          = {https://doi.org/10.5281/zenodo.3401436}
 }
 ```
