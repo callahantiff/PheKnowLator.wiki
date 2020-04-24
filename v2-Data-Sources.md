@@ -457,7 +457,7 @@
 **Usage:** Utilized to create edges between `non-coding rna-cell` and `non-coding rna-anatomy` edges. The original data was filtered such that only those edges were the median TPM was >=`1.0` and genes were of any type other than protein-coding were included. It should also be noted that we chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE)
 >The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases).
 
-The file contains `54` unique tissue and/or cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON AND EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
+The file contains `54` unique tissue and/or cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON and EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
 
 **Files:**  
 - Downloaded Data: [`GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct`](https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz)
