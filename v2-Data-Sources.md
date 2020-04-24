@@ -136,7 +136,7 @@
 - **[`GO`](http://geneontology.org/)**  
 - **[`UBERON`](https://uberon.github.io/)**
 
-**Other Human Phenotype Ontology Data Used:** [`ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt`](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSuccessfulBuild/artifact/annotation/ALL_SOURCES_ALL_FREQUENCIES_diseases_to_genes_to_phenotypes.txt)  
+**Other Human Phenotype Ontology Data Used:** [`phenotype_annotation.tab`](http://compbio.charite.de/jenkins/job/hpo.annotations/lastStableBuild/artifact/misc/phenotype_annotation.tab)  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
@@ -156,7 +156,7 @@
 
 **Files:**  
 - Downloaded Mapping Data:  
-  - [`compath_cannonical_pathway_mappings.txt`](http://compath.scai.fraunhofer.de/export_mappings)   
+  - [`curated_mappings.txt`](http://compath.scai.fraunhofer.de/export_mappings)   
   - [`kegg_reactome.csv`](https://github.com/ComPath/resources/blob/master/mappings/kegg_reactome.csv)   
 - Generated Mapping Data: 
   - [`REACTOME_PW_GO_MAPPINGS.txt`](https://www.dropbox.com/s/6752jvjt5p3qf2e/REACTOME_PW_GO_MAPPINGS.txt?dl=1)  
@@ -179,7 +179,7 @@
 - **[`DOID`](http://disease-ontology.org/)**  
 - **[`GO`](http://geneontology.org/)**  
 
-**Notes:** The ontology was filtered to only include human proteins using a list of of human proteins by generating a new human-only version of the ontology. Details on how this version of the ontology was generated can be found [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section. 
+**Notes:** A partial, human-only version of this ontology was used. Details on how this version of the ontology was generated can be found here, under the Protein Ontology section [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section. 
 
 
 **Files:**  
@@ -191,7 +191,7 @@
 
 - Generated Mapping Data:  
   - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)  
-    - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
+  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
   - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/9upjijohu0xzf13/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
   - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/e5x7rq4kc2kfq49/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
   - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/wvk1yv28xb06mfr/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)         
@@ -293,7 +293,7 @@
 ## BioPortal  
             
 **Release:** `2019-08-28` Manually created using the LOOM algorithm via the BioPortal REST API      
-**Homepage:** **[`BioPortal`](http://data.bioontology.org/documentation)**     
+**Homepage:** **[`BioPortal`](https://bioportal.bioontology.org/)**     
 **Citation:**  
 > BioPortal. [Lexical OWL Ontology Matcher (LOOM)](https://www.bioontology.org/wiki/LOOM)  
 >
@@ -411,13 +411,13 @@
 **Files:**  
 - Downloaded Data: 
   - [`Homo_sapiens.GRCh38.99.gtf`](ftp://ftp.ensembl.org/pub/release-99/gtf/homo_sapiens/Homo_sapiens.GRCh38.99.gtf.gz)
-  - [`Homo_sapiens.GRCh38.98.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-99/tsv/homo_sapiens/Homo_sapiens.GRCh38.99.entrez.tsv.gzv)   
-  - [`Homo_sapiens.GRCh38.98.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-98/tsv/homo_sapiens/Homo_sapiens.GRCh38.98.entrez.tsv.gz)      
+  - [`Homo_sapiens.GRCh38.99.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-99/tsv/homo_sapiens/Homo_sapiens.GRCh38.99.uniprot.tsv.gz)   
+  - [`Homo_sapiens.GRCh38.98.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-99/tsv/homo_sapiens/Homo_sapiens.GRCh38.99.entrez.tsv.gz)      
 
 - Generated Mapping Data:  
   - Cleaned Ensembl Gene Set: [`ensembl_identifier_data_cleaned.txt`](https://www.dropbox.com/s/gcq8157cqcdz2d0/ensembl_identifier_data_cleaned.txt?dl=1)  
   - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)  
-    - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
+  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
   - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/9upjijohu0xzf13/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
   - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/7wdrbpc79kj3sr7/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
   - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/jxm9v7qfwm2b6ot/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
@@ -454,7 +454,7 @@
 **Citation:**  
 > Lonsdale J, Thomas J, Salvatore M, Phillips R, Lo E, Shad S, Hasz R, Walters G, Garcia F, Young N, Foster B. [The genotype-tissue expression (GTEx) project](http://www.nature.com/ng/journal/v45/n6/full/ng.2653.html). Nature Genetics. 2013;45(6):580
 
-**Usage:** Utilized to create edges between `non-coding rna-cell` and `non-coding rna-anatomy` edges. The original data was filtered such that only those edges were the median TPM was >=`1.0` and genes were of any type other than protein-coding were included. It should also be noted that we chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE)
+**Usage:** Utilized to create edges between `non-coding rna-cell` and `non-coding rna-anatomy` entities. The original data was filtered such that only those edges were the median TPM was >=`1.0` and genes were of any type other than protein-coding were included. It should also be noted that we chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE)
 >The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases).
 
 The file contains `54` unique tissue and/or cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON and EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
@@ -500,7 +500,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 - Generated Data:  
   - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)
-    - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)    
+  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)    
   - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/7wdrbpc79kj3sr7/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
@@ -516,7 +516,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges. Evidence between gene and RNA expression in specific tissue types was derived by HPA, such that the [consensus normalized expression](https://www.proteinatlas.org/about/assays+annotation#normalization_rna) was `>=1.0`. Zooma was utilized to automatically the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).   
+**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges. Evidence between gene and RNA expression in specific tissue types was derived by HPA, such that the [consensus normalized expression](https://www.proteinatlas.org/about/assays+annotation#normalization_rna) was `>=1.0`. Zooma was utilized to automatically annotate the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).   
 
 **Files:**  
 - Downloaded Data: [`proteinatlas_search.tsv`](https://www.proteinatlas.org/api/search_download.php?search=&columns=g,eg,up,pe,rnatsm,rnaclsm,rnacasm,rnabrsm,rnabcsm,rnablsm,scl,t_RNA_adipose_tissue,t_RNA_adrenal_gland,t_RNA_amygdala,t_RNA_appendix,t_RNA_basal_ganglia,t_RNA_bone_marrow,t_RNA_breast,t_RNA_cerebellum,t_RNA_cerebral_cortex,t_RNA_cervix,_uterine,t_RNA_colon,t_RNA_corpus_callosum,t_RNA_ductus_deferens,t_RNA_duodenum,t_RNA_endometrium_1,t_RNA_epididymis,t_RNA_esophagus,t_RNA_fallopian_tube,t_RNA_gallbladder,t_RNA_heart_muscle,t_RNA_hippocampal_formation,t_RNA_hypothalamus,t_RNA_kidney,t_RNA_liver,t_RNA_lung,t_RNA_lymph_node,t_RNA_midbrain,t_RNA_olfactory_region,t_RNA_ovary,t_RNA_pancreas,t_RNA_parathyroid_gland,t_RNA_pituitary_gland,t_RNA_placenta,t_RNA_pons_and_medulla,t_RNA_prostate,t_RNA_rectum,t_RNA_retina,t_RNA_salivary_gland,t_RNA_seminal_vesicle,t_RNA_skeletal_muscle,t_RNA_skin_1,t_RNA_small_intestine,t_RNA_smooth_muscle,t_RNA_spinal_cord,t_RNA_spleen,t_RNA_stomach_1,t_RNA_testis,t_RNA_thalamus,t_RNA_thymus,t_RNA_thyroid_gland,t_RNA_tongue,t_RNA_tonsil,t_RNA_urinary_bladder,t_RNA_vagina,t_RNA_B-cells,t_RNA_dendritic_cells,t_RNA_granulocytes,t_RNA_monocytes,t_RNA_NK-cells,t_RNA_T-cells,t_RNA_total_PBMC,cell_RNA_A-431,cell_RNA_A549,cell_RNA_AF22,cell_RNA_AN3-CA,cell_RNA_ASC_diff,cell_RNA_ASC_TERT1,cell_RNA_BEWO,cell_RNA_BJ,cell_RNA_BJ_hTERT+,cell_RNA_BJ_hTERT+_SV40_Large_T+,cell_RNA_BJ_hTERT+_SV40_Large_T+_RasG12V,cell_RNA_CACO-2,cell_RNA_CAPAN-2,cell_RNA_Daudi,cell_RNA_EFO-21,cell_RNA_fHDF/TERT166,cell_RNA_HaCaT,cell_RNA_HAP1,cell_RNA_HBEC3-KT,cell_RNA_HBF_TERT88,cell_RNA_HDLM-2,cell_RNA_HEK_293,cell_RNA_HEL,cell_RNA_HeLa,cell_RNA_Hep_G2,cell_RNA_HHSteC,cell_RNA_HL-60,cell_RNA_HMC-1,cell_RNA_HSkMC,cell_RNA_hTCEpi,cell_RNA_hTEC/SVTERT24-B,cell_RNA_hTERT-HME1,cell_RNA_HUVEC_TERT2,cell_RNA_K-562,cell_RNA_Karpas-707,cell_RNA_LHCN-M2,cell_RNA_MCF7,cell_RNA_MOLT-4,cell_RNA_NB-4,cell_RNA_NTERA-2,cell_RNA_PC-3,cell_RNA_REH,cell_RNA_RH-30,cell_RNA_RPMI-8226,cell_RNA_RPTEC_TERT1,cell_RNA_RT4,cell_RNA_SCLC-21H,cell_RNA_SH-SY5Y,cell_RNA_SiHa,cell_RNA_SK-BR-3,cell_RNA_SK-MEL-30,cell_RNA_T-47d,cell_RNA_THP-1,cell_RNA_TIME,cell_RNA_U-138_MG,cell_RNA_U-2_OS,cell_RNA_U-2197,cell_RNA_U-251_MG,cell_RNA_U-266/70,cell_RNA_U-266/84,cell_RNA_U-698,cell_RNA_U-87_MG,cell_RNA_U-937,cell_RNA_WM-115,blood_RNA_basophil,blood_RNA_classical_monocyte,blood_RNA_eosinophil,blood_RNA_gdT-cell,blood_RNA_intermediate_monocyte,blood_RNA_MAIT_T-cell,blood_RNA_memory_B-cell,blood_RNA_memory_CD4_T-cell,blood_RNA_memory_CD8_T-cell,blood_RNA_myeloid_DC,blood_RNA_naive_B-cell,blood_RNA_naive_CD4_T-cell,blood_RNA_naive_CD8_T-cell,blood_RNA_neutrophil,blood_RNA_NK-cell,blood_RNA_non-classical_monocyte,blood_RNA_plasmacytoid_DC,blood_RNA_T-reg,blood_RNA_total_PBMC,brain_RNA_amygdala,brain_RNA_basal_ganglia,brain_RNA_cerebellum,brain_RNA_cerebral_cortex,brain_RNA_hippocampal_formation,brain_RNA_hypothalamus,brain_RNA_midbrain,brain_RNA_olfactory_region,brain_RNA_pons_and_medulla,brain_RNA_thalamus&format=tsv)
@@ -540,7 +540,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
+**Usage:** Parsing NCBI Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -555,7 +555,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 - Generated Data:   
   - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
-    - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
+  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
   - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/jxm9v7qfwm2b6ot/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
   - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/e5x7rq4kc2kfq49/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
   - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/ggnue4s5psvywn9/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)               
@@ -637,7 +637,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 - Generated Data:  
   - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
-    - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
+  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
   - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://www.dropbox.com/s/xjtljf21eqign73/UNIPROT_PROTEIN_COFACTOR.txt?dl=1) 
   - Protein-Catalyst Relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://www.dropbox.com/s/w4lh6k9wbo5qkw0/UNIPROT_PROTEIN_CATALYST.txt?dl=1)       
   - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/wvk1yv28xb06mfr/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)             
