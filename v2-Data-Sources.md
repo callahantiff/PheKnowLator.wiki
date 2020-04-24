@@ -620,7 +620,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**   
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
-**Usage:** To obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
+**Usage:** To obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
