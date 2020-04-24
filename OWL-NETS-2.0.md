@@ -78,7 +78,7 @@ A typical knowledge graph is built using OWL and will usually contain classes th
 
 ```
 
-While each of the components included in the above classes are needed to build a semantically rich knowledge graph. From a clinical or biological perspective, it's clear that the majority of the information included in each class is not biologically or clinically meaningful. Thus, the goal of the current algorithm is to decode all owl-encoded classes (like those show above) into something more clinically or biologically meaningful. Each of these classes is decoded into the following:
+While each of the above components are needed to build a semantically rich knowledge graph, the majority of this information is not biologically or clinically meaningful. Thus, the goal of the current algorithm is to decode all OWL-encoded classes (like those shown above) into something more clinically or biologically meaningful. Each of these classes is decoded into the following:
 
 <br>
 
