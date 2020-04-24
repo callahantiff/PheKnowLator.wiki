@@ -158,24 +158,12 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
   - A [Networkx MultiDigraph](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html)  
   - An [RDFLib Graph](https://rdflib.readthedocs.io/)  
   - A `filepath` and `filename` to write output to  
-  - A `json` file or `dict()` mapping an `owl:Class` to an instance of the `owl:class` (primarily used for [PheKnowLator](https://github.com/callahantiff/PheKnowLator/wiki), for example:  
-    ```python
-    {'http://purl.obolibrary.org/obo/CHEBI_24505': 'd1552fc9-a91b-414a-86cb-885f8c4822e7'}
     ```  
 <br>
 
 - _Output Data_: 
   - A decoded [RDFLib Graph](https://rdflib.readthedocs.io/)  
-  - A dictionary storing each OWL-encoded class with the original OWL edges and the decoded edges is `pickled` locally, for example:  
-    ```python 
-    {'N540b2c09a8084031aa33129e7b0296f6':
-          'owl-encoded' {'onProperty': 'http://purl.obolibrary.org/obo/pato#increased_in_magnitude_relative_to', 
-                         'someValuesFrom': 'http://purl.obolibrary.org/obo/PATO_0000461',
-                         'type': 'http://www.w3.org/2002/07/owl#Restriction')}, 
-          'owl-decoded': {'http://purl.obolibrary.org/obo/PATO_0000380', 
-                          'http://purl.obolibrary.org/obo/pato#increased_in_magnitude_relative_to',
-                          'http://purl.obolibrary.org/obo/PATO_0000461'}
-     }
+  - An RDF graph containing all of the owl-encoded (Step 1) and triples containing OWL semantics (Step 2) is serialized in `nt` format.
 
     ```
 
