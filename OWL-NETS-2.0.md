@@ -166,7 +166,7 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
 
 - _Output Data_: 
   - A decoded [RDFLib Graph](https://rdflib.readthedocs.io/)  
-  - A dictionary storing each owl-encoded class with the original owl edges and the decoded edges is `pickled` locally, for example:  
+  - A dictionary storing each OWL-encoded class with the original OWL edges and the decoded edges is `pickled` locally, for example:  
     ```python 
     {'N540b2c09a8084031aa33129e7b0296f6':
           'owl-encoded' {'onProperty': 'http://purl.obolibrary.org/obo/pato#increased_in_magnitude_relative_to', 
