@@ -192,10 +192,10 @@
 - Generated Mapping Data:  
   - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)  
     - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
-  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/earbb7hlyzow13y/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
-  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/3vh2v29vo4rkhre/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
-  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/pgppstv4hy5bz5w/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)         
-  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/7gom7kemi8jde61/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)    
+  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/9upjijohu0xzf13/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
+  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/e5x7rq4kc2kfq49/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
+  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/wvk1yv28xb06mfr/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)         
+  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mpv6rzum0c1lgxe/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)    
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -418,11 +418,11 @@
   - Cleaned Ensembl Gene Set: [`ensembl_identifier_data_cleaned.txt`](https://www.dropbox.com/s/gcq8157cqcdz2d0/ensembl_identifier_data_cleaned.txt?dl=1)  
   - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)  
     - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
-  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/earbb7hlyzow13y/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=11) 
-  - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/oo5w1pvyw8652gk/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
-  - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/elkapikuge1lwaz/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
-  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/3vh2v29vo4rkhre/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
-  - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/skx88559n2g3myr/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)      
+  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/9upjijohu0xzf13/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
+  - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/7wdrbpc79kj3sr7/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
+  - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/jxm9v7qfwm2b6ot/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
+  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/e5x7rq4kc2kfq49/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
+  - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/ggnue4s5psvywn9/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
@@ -501,7 +501,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Generated Data:  
   - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)
     - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)    
-  - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/oo5w1pvyw8652gk/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)      
+  - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/7wdrbpc79kj3sr7/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -556,9 +556,9 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Generated Data:   
   - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
     - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
-  - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/elkapikuge1lwaz/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
-  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/3vh2v29vo4rkhre/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
-  - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/skx88559n2g3myr/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)               
+  - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/jxm9v7qfwm2b6ot/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
+  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/e5x7rq4kc2kfq49/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
+  - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/ggnue4s5psvywn9/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)               
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -605,7 +605,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Downloaded Data: [`9606.protein.links.v10.5.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
 
 - Generated Data:          
-  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/7gom7kemi8jde61/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)     
+  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mpv6rzum0c1lgxe/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)     
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
  
@@ -640,7 +640,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
     - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
   - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://www.dropbox.com/s/xjtljf21eqign73/UNIPROT_PROTEIN_COFACTOR.txt?dl=1) 
   - Protein-Catalyst Relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://www.dropbox.com/s/w4lh6k9wbo5qkw0/UNIPROT_PROTEIN_CATALYST.txt?dl=1)       
-  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/pgppstv4hy5bz5w/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)             
+  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/wvk1yv28xb06mfr/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)             
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
