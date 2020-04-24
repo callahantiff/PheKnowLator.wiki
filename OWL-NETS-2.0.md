@@ -147,7 +147,7 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
   - If object is a PATO term ➞ `RO_0000086` (_has quality_)
 - Include (but don’t modify) properties signifying negation `owl:ObjectProperty` or `owl:Class` (e.g. `lacks_part`, `owl:disjointWith`)
 - Ignore triples that contain `owl:oneOf` (e.g. [`IAO_0000225`](http://purl.obolibrary.org/obo/IAO_0000225))
-- Delete classes built using the `owl:complementOf constructors
+- Delete classes built using the `owl:complementOf constructors`
 
 <br><br>  
 
