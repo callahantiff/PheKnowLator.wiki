@@ -63,13 +63,13 @@ We'd love to hear from you! To get in touch, please [create an issue](https://gi
 #### License
 This project is licensed under Apache License 2.0 - see the [LICENSE.md](https://github.com/callahantiff/PheKnowLator/blob/master/LICENSE) file for details. If you intend to use any of the information on this Wiki, please provide the appropriate attribution by citing this repository:  
 ```
-@misc{callahan_tj_2019_3401437,
+@misc{callahan_tj_2019_3401436,
   author       = {Callahan, TJ},
   title        = {PheKnowLator},
   month        = mar,
   year         = 2019,
-  doi          = {10.5281/zenodo.3401437},
-  url          = {https://doi.org/10.5281/zenodo.3401437}
+  doi          = {10.5281/zenodo.3401436},
+  url          = {https://doi.org/10.5281/zenodo.3401436}
 }
 ```
 
