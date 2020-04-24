@@ -102,8 +102,8 @@ HP_0000340, RO_0002573, PATO_0000460
 <br>
 
 **[`http://purl.obolibrary.org/obo/GO_0000785`](http://purl.obolibrary.org/obo/GO_0000785)**   
-From the above snippet we know that the owl class `GO_0000785` (i.e. _chromatin_) is a restricted to `BFO_0000050` (i.e. _part of_) `GO_0005694` (i.e. _chromosome_). OWL-NETS would decode this class into: 
-```owl
+From the above snippet we know that the OWL class `GO_0000785` (i.e. _chromatin_) is a restricted to `BFO_0000050` (i.e. _part of_) `GO_0005694` (i.e. _chromosome_). OWL-NETS would decode this class into: 
+```OWL
 GO_0000785, BFO_0000050, GO_0005694
 ```
 
@@ -112,7 +112,7 @@ GO_0000785, BFO_0000050, GO_0005694
 ***
 
 ### Algorithm  
-The algorithm has two goals: (1) decode all owl-encoded classes and (2) remove all triples that contain `subjects`, `predicates`, and/or `objects` that are needed to ensure OWL semantics, but are not biologically meaningful. Please note that the steps shown below are run on separate copies of the knowledge graph. This means that the final knowledge graph will include triples with additional `owl:Property` types to those listed in Step 2. 
+The algorithm has two goals: (1) decode all OWL-encoded classes and (2) remove all triples that contain `subjects`, `predicates`, and/or `objects` that are needed to ensure OWL semantics, but are not biologically meaningful. Please note that the steps shown below are run on separate copies of the knowledge graph. The final knowledge graph will include triples with additional `owl:Property` types to those listed in Step 2. 
 
 <br>
 
