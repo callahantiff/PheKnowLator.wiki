@@ -18,13 +18,13 @@ Used extensively in life sciences research, the Semantic Web was created to reso
 <br>
 
 ***
-### 👩‍🔬👨🏽‍⚕️ Collaborators   
+### 👩🏽‍💻👩‍🔬👨🏽‍⚕️ Collaborators   
 
 **Translational Research Informatics Team** 
 
 <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548083-49d01c80-2966-11ea-9659-a8e8e75ff43d.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548070-0ecde900-2966-11ea-8d5d-3ab1ea3539a3.png"> | <img width="185" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548075-26a56d00-2966-11ea-8984-5008b9d69261.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548091-76843400-2966-11ea-9c44-5b0787f91c26.png">  
 :--: | :--: | :--: | :--:  
-[Bill Baumgartner](https://github.com/bill-baumgartner) | [Ignacio Tripodi](https://github.com/ignaciot) |   [Adrianne L. Stefanski](https://github.com/stefanskial) | [Jordan Wyrwa](https://github.com/jwyrwa)    
+[Bill Baumgartner](https://github.com/bill-baumgartner) 🖥️ | [Ignacio Tripodi](https://github.com/ignaciot) 🖥️ |   [Adrianne L. Stefanski](https://github.com/stefanskial) 🔬 | [Jordan Wyrwa](https://github.com/jwyrwa) ⚕️    
 
 <!--
 **Research Mentors**   
