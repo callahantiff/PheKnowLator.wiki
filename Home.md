@@ -18,7 +18,7 @@ Used extensively in life sciences research, the Semantic Web was created to reso
 <br>
 
 ***
-### Collaborators   
+### 👩‍🔬👨🏽‍⚕️ Collaborators   
 
 **Translational Research Informatics Team** 
 
@@ -38,38 +38,34 @@ Used extensively in life sciences research, the Semantic Web was created to reso
 <br>
 
 ***
-### Current Release ⚙  
+### ⚙ Releases ⚙  
  
-The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release. 
-- The current release is [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
-- Data for this release can be downloaded [here](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0#knowledge-graph-construction-approach)
+The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release.  
+
+#### Current Release
+- **`v2.0.0`**  
+  - **Details:** [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
+  - **Data:** [v2.0.0 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)  
+
+#### Past Releases  
+- **`v1.0.0`**  
+  - **Details:** [v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0)  
+  - **Data:** [v1.0.0 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v1-Data-Sources)  
 
 <br>
 
 ***  
-### Publications and Presentations 📝📣📊  
-- We presented this work ([poster](https://www.dropbox.com/s/qrg7ibzmjtgr6pa/Callahan_Rocky%202017%20Poster.pdf?dl=0)) at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2017) held December 6-8th in Snowmass, Colorado.  
-- [Ignacio Tripodi](https://github.com/ignaciot) will present results on [MechSpy](https://www.biorxiv.org/content/10.1101/782011v1), a novel application that uses PheKnowLator to perform toxicological mechanistic inference at the 2019 meeting of [The American Society for Cellular and Computational Toxicology](https://www.ascctox.org/meetings) held September 24th-26th in Gaithersburg, Maryland.  
-- PheKnowLator is referenced in a [review article](https://www.annualreviews.org/doi/abs/10.1146/annurev-biodatasci-010820-091627) on Knowledge-based Data Science in the biomedical domain.  
-- PheKnowLator was mentioned in a recent [blog post](https://douroucouli.wordpress.com/2020/04/06/building-a-covid-19-knowledge-graph/)
+
+### 📝📣📊 Publications and Presentations  
+- We presented this work ([poster](https://www.dropbox.com/s/qrg7ibzmjtgr6pa/Callahan_Rocky%202017%20Poster.pdf?dl=0)) at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2017)
+- [Ignacio Tripodi](https://github.com/ignaciot) will present results on [MechSpy](https://www.biorxiv.org/content/10.1101/782011v1), a novel application that uses PheKnowLator to perform toxicological mechanistic inference at the 2019 meeting of [The American Society for Cellular and Computational Toxicology](https://www.ascctox.org/meetings)   
+- PheKnowLator is referenced in a [review article](https://www.annualreviews.org/doi/abs/10.1146/annurev-biodatasci-010820-091627) on Knowledge-based Data Science in the biomedical domain  
+- PheKnowLator was mentioned in a recent [blog post](https://douroucouli.wordpress.com/2020/04/06/building-a-covid-19-knowledge-graph/)  
+- The computational performance of PheKnowLator will be presented at the 2020 annual International Conference on Intelligent Systems for Molecular Biology (submission can be found [here](https://www.biorxiv.org/content/10.1101/2020.04.30.071407v1))
 
 <br>
 
 ___
 
-### Contact
-We'd love to hear from you! To get in touch, please [create an issue](https://github.com/callahantiff/PheKnowLator/issues/new/choose) or [send us an email](https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&to=callahantiff@gmail.com) 💌
-
-#### License
-This project is licensed under Apache License 2.0 - see the [LICENSE.md](https://github.com/callahantiff/PheKnowLator/blob/master/LICENSE) file for details. If you intend to use any of the information on this Wiki, please provide the appropriate attribution by citing this repository:  
-```
-@misc{callahan_tj_2019_3401436,
-  author       = {Callahan, TJ},
-  title        = {PheKnowLator},
-  month        = mar,
-  year         = 2019,
-  doi          = {10.5281/zenodo.3401436},
-  url          = {https://doi.org/10.5281/zenodo.3401436}
-}
-```
-
+### 💌 Contact
+We'd love to hear from you! To get in touch, please [create an issue](https://github.com/callahantiff/PheKnowLator/issues/new/choose) or [send us an email](https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&to=callahantiff@gmail.com) 
