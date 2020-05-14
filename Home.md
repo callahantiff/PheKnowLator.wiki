@@ -5,15 +5,11 @@
 **Background:** Knowledge graphs (KGs) facilitate the representation of complex relationships among heterogeneous data types and have been used extensively in biomedical research to model biological phenomena. While many data-driven KG construction methods have been developed, they remain largely unable to:  
 - Construct KGs from multiple disparate data sources  
 - Combine KGs created by different systems  
-- Collaborate or share KGs across institutions due to their inability to account for the use of different schemas, standards, and vocabularies.  
+- Collaborate or share KGs across institutions due to their inability to account for the use of different schemas, standards, and vocabularies  
 
 Used extensively in life sciences research, the Semantic Web was created to resolve these types of knowledge integration problems. The Web Ontology Language (OWL) is a Semantic Web standard for a graph-based knowledge representation and reasoning framework. OWL is highly expressive, enabling the integration of heterogeneous data using explicit semantics, and allows for the generation of new knowledge using deductive logic. Unfortunately, <u>existing OWL-based KG construction methods are often built using complicated programs or toolsets, in arcane or difficult to use programming languages and require extensive computational resources</u>.   
 
-**Solution:** PheKnowLator (Phenotype Knowledge Translator), a fully automated Python 3 library explicitly designed for optimized construction of semantically-rich, large-scale biomedical KGs from complex heterogeneous data. The PheKnowLator framework provides detailed Jupyter Notebooks and scripts which greatly simplify KG construction, assisting even non-technical users through all steps of the build process. To accommodate a wide range of users and use cases, PheKnowLator has: 
-- Three build types (partial, full, and post-reasoner)  
-- Can include inverse edges to link nodes  
-- Outputs KGs with and without OWL semantics (e.g. [OWL-NETS](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0))    
-- Generates KGs in several formats (e.g. triple edge lists `.txt`, OWL API-formatted `RDFXML`, graph-pickled Networkx `MultiDiGraph`) 
+**Solution:** PheKnowLator (Phenotype Knowledge Translator), a fully automated Python 3 library explicitly designed for optimized construction of semantically-rich, large-scale biomedical KGs from complex heterogeneous data. The PheKnowLator framework provides detailed Jupyter Notebooks and scripts which greatly simplify KG construction, assisting even non-technical users through all steps of the build process.
 
 <br>
 
@@ -68,4 +64,6 @@ The resulting knowledge graphs and molecular mechanism embeddings are free to do
 ___
 
 ### 💌 Contact
-We'd love to hear from you! To get in touch, please [create an issue](https://github.com/callahantiff/PheKnowLator/issues/new/choose) or [send us an email](https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&to=callahantiff@gmail.com) 
+We'd love to hear from you! To get in touch, please [create an issue](https://github.com/callahantiff/PheKnowLator/issues/new/choose) or [send us an email](https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&to=callahantiff@gmail.com).
+
+*** 
