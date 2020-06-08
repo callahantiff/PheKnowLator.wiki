@@ -28,7 +28,7 @@
 
 ## Cell Ontology 
   
-**Release:** `2020-Jan-02` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
+**Release:** `2020-May-21` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/obophenotype/cell-ontology)**   
 **Citation:**  
 > Bard J, Rhee SY, Ashburner M. [An ontology for cell types](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-2-r21). Genome Biology. 2005;6(2):R21 
@@ -49,7 +49,7 @@
 
 ## Cell Line Ontology 
   
-**Release:** `2020-Feb-02` - **[`ontology download`](http://purl.obolibrary.org/obo/clo.owl)**   
+**Release:** `2019-Feb-02` - **[`ontology download`](http://purl.obolibrary.org/obo/clo.owl)**   
 **Homepage:** **[`http://www.clo-ontology.org/`](http://www.clo-ontology.org/)**   
 **Citation:**  
 > Sarntivijai S, Lin Y, Xiang Z, Meehan TF, Diehl AD, Vempati UD, Schürer SC, Pang C, Malone J, Parkinson H, Liu Y. [CLO: the cell line ontology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387853/). Journal of Biomedical Semantics. 2014;5(1):37 
@@ -68,7 +68,7 @@
 
 ## ChEBI Ontology - Lite  
   
-**Release:** `2020-Feb-27` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
+**Release:** `2020-May-27` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
@@ -83,7 +83,7 @@
    
 ## Gene Ontology    
 
-**Release:** `2020-Feb-21` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
+**Release:** `2020-Jun-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
 **Homepage:** **[`http://geneontology.org/`](http://geneontology.org/)**  
 **Citations:**   
 > Ashburner M, Ball CA, Blake JA, Botstein D, Butler H, Cherry JM, Davis AP, Dolinski K, Dwight SS, Eppig JT, Harris MA. [Gene ontology: tool for the unification of biology](https://www.nature.com/articles/ng0500_25). Nature Genetics. 2000;25(1):25
@@ -102,31 +102,11 @@
 
 <br>
 
-<img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770872-67797100-1d2c-11ea-9b78-88bd46fd6cae.png">
-
-## Human Disease Ontology
-       
-**Release:** `2020-Mar-05` - **[`ontology download`](http://purl.obolibrary.org/obo/doid.owl)**   
-**Homepage:** **[`http://disease-ontology.org/`](http://disease-ontology.org/)**  
-**Citation:**  
-> Schriml LM, Mitraka E, Munro J, Tauber B, Schor M, Nickle L, Felix V, Jeng L, Bearer C, Lichenstein R, Bisordi K. [Human Disease Ontology 2018 update: classification, content and workflow expansion](https://academic.oup.com/nar/article-abstract/47/D1/D955/5165342). Nucleic Acids Research. 2018;47(D1):D955-62   
-
-**Usage:** Utilized to connect `diseases` to `chemicals`, `phenotypes`, `genes`, and `variants`. Additionally, the edges between this ontology and its dependencies are utilized:
-- **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
-- **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**
-- **[`GO`](http://geneontology.org/)**  
-- **[`HPO`](https://hpo.jax.org/)**
-- **[`UBERON`](https://uberon.github.io/)**     
-
-[**Return to Top**](#release-v200-knowledge-graph-data-sources)       
-
-<br>
-
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771045-0736ff00-1d2d-11ea-8bad-79aa2014f077.png">
 
 ## Human Phenotype Ontology  
          
-**Release:** `2020-Feb-27` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
+**Release:** `2020-Jun-08` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
 **Homepage:** **[`https://hpo.jax.org/`](https://hpo.jax.org/)**  
 **Citation:**  
 > Köhler S, Carmody L, Vasilevsky N, Jacobsen JO, Danis D, Gourdine JP, Gargano M, Harris NL, Matentzoglu N, McMurry JA, Osumi-Sutherland D. [Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources](https://academic.oup.com/nar/article-abstract/47/D1/D1018/5198478). Nucleic Acids Research. 2018;47(D1):D1018-27
@@ -141,6 +121,27 @@
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
+<br>
+
+<img align="right" width="270" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/84067699-07832080-a985-11ea-965b-5505c4af82e3.png">
+
+## Mondo Disease Ontology
+       
+**Release:** `2020-Jun-01` - **[`ontology download`](http://purl.obolibrary.org/obo/mondo.owl)**   
+**Homepage:** **[`https://mondo.monarchinitiative.org/`](https://mondo.monarchinitiative.org/)**  
+**Citation:**  
+> Mungall CJ, McMurry JA, Köhler S, Balhoff JP, Borromeo C, Brush M, Carbon S, Conlin T, Dunn N, Engelstad M, Foster E. [The Monarch Initiative: an integrative data and analytic platform connecting phenotypes to genotypes across species](https://academic.oup.com/nar/article-abstract/45/D1/D712/2605791). Nucleic Acids Research. 2017;45(D1):D712-22  
+
+**Usage:** Utilized to connect `diseases` to `chemicals`, `phenotypes`, `genes`, and `variants`. Additionally, the edges between this ontology and its dependencies are utilized:
+- **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
+- **[`NCBITaxon`](https://www.ncbi.nlm.nih.gov/taxonomy)**
+- **[`GO`](http://geneontology.org/)**  
+- **[`HPO`](https://hpo.jax.org/)**
+- **[`UBERON`](https://uberon.github.io/)**     
+
+**Other Mondo Ontology Data Used:** [`Mondo_DOID_Identifier_Map.txt`](ADD ME HERE)  
+
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
 <br>
 
@@ -170,7 +171,7 @@
 
 ## Protein Ontology 
 
-**Release:** `2019-Nov-27` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
+**Release:** `2020-Apr-22` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
 **Homepage:** **[`https://proconsortium.org/`](https://proconsortium.org/)**  
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
@@ -225,7 +226,7 @@
 
 ## Sequence Ontology 
   
-**Release:** `2019-Oct-30` - **[`ontology download`](http://purl.obolibrary.org/obo/so.owl)**   
+**Release:** `2020-May-28` - **[`ontology download`](http://purl.obolibrary.org/obo/so.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/The-Sequence-Ontology/SO-Ontologies)**   
 **Citation:**  
 > Eilbeck K, Lewis SE, Mungall CJ, Yandell M, Stein L, Durbin R, Ashburner M. [The Sequence Ontology: a tool for the unification of genome annotations](https://link.springer.com/article/10.1186/gb-2005-6-5-r44). Genome Biology. 2005;6(5):R44
@@ -264,7 +265,7 @@
 
 ## Vaccine Ontology  
            
-**Release:** `2020-Mar-03` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
+**Release:** `2020-Jun-02` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
 **Homepage:** **[`http://www.violinet.org/vaccineontology/`](http://www.violinet.org/vaccineontology/)**   
 **Citations:**  
 > He Y, Racz R, Sayers S, Lin Y, Todd T, Hur J, Li X, Patel M, Zhao B, Chung M, Ostrow J. [Updates on the web-based VIOLIN vaccine database and analysis system](https://academic.oup.com/nar/article-abstract/42/D1/D1124/1053128). Nucleic Acids Research. 2013;42(D1):D1124-32  
