@@ -63,7 +63,7 @@ The resulting knowledge graphs and molecular mechanism embeddings are free to do
 - [Ignacio Tripodi](https://github.com/ignaciot) will present results on [MechSpy](https://www.biorxiv.org/content/10.1101/782011v1), a novel application that uses PheKnowLator to perform toxicological mechanistic inference at the 2019 meeting of [The American Society for Cellular and Computational Toxicology](https://www.ascctox.org/meetings)   
 - PheKnowLator is referenced in a [review article](https://www.annualreviews.org/doi/abs/10.1146/annurev-biodatasci-010820-091627) on Knowledge-based Data Science in the biomedical domain  
 - PheKnowLator was mentioned in a recent [blog post](https://douroucouli.wordpress.com/2020/04/06/building-a-covid-19-knowledge-graph/)  
-- The computational performance of PheKnowLator will be presented at the 2020 annual International Conference on Intelligent Systems for Molecular Biology ([Prerecorded Talk](https://www.dropbox.com/s/5dvszemarb70qgw/ISMB_BioCOSI_2020_Callahan.mp4?dl=0); [Submission](https://www.biorxiv.org/content/10.1101/2020.04.30.071407v1))
+- The computational performance of PheKnowLator will be presented at the 2020 annual International Conference on Intelligent Systems for Molecular Biology ([Prerecorded Talk](https://youtu.be/uNAFd6GgwGE); [Submission](https://www.biorxiv.org/content/10.1101/2020.04.30.071407v1))
 
 <br>
 
