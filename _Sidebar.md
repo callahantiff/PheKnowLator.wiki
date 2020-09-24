@@ -13,6 +13,9 @@
   - [[v1.0.0]]  
     - [[v1 Data Sources]]   
 
+## FAQs  
+- [[How to Get Involved]]  
+
 ## Enabling Reproducible Research  
 - [[Using GitHub as a Reproducible Research Platform]]  
 - [[Our Reproducible Repository Guidelines 😃]]
