@@ -126,8 +126,8 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
 
 **Step 2: Remove Triples Containing OWL Semantics:**  
 - Map all instances of `OWL:Class` nodes back to the original `OWL:Class` identifier  
-- Remove all triples containing a subject or object that is an `BNode` node (excluding the transformation mentioned in the prior bullet)  
-- Remove all triples containing a subject or object that is an `Literal` node  
+- Remove all triples containing a subject or object of type `BNode` (excluding the transformation mentioned in the prior bullet)  
+- Remove all triples containing a subject or object of type `Literal` 
 - Remove all triples that contain OWL-encoded nodes (see _Triple without OWL-Encoding_ example above)
 - Keep triples containing the `owl:Property` listed in this ([`OWL_NETS_Property_Types.txt`](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1)) document
 
@@ -158,13 +158,11 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
   - A [Networkx MultiDigraph](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html)  
   - An [RDFLib Graph](https://rdflib.readthedocs.io/)  
   - A `filepath` and `filename` to write output to  
-    ```  
+
 <br>
 
 - _Output Data_: 
   - A decoded [RDFLib Graph](https://rdflib.readthedocs.io/)  
-  - An RDF graph containing all of the owl-encoded (Step 1) and triples containing OWL semantics (Step 2) is serialized in `nt` format.
-
-    ```
+  - An RDF graph containing all of the owl-encoded (Step 1) and triples containing OWL semantics (Step 2) are serialized in `nt` format.
 
 <br>
