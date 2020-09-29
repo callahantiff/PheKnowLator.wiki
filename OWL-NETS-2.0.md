@@ -126,7 +126,7 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
 
 **Step 2: Remove Triples Containing OWL Semantics:**  
 - Map all instances of `OWL:Class` nodes back to the original `OWL:Class` identifier  
-- Remove all triples containing a subject or object of type `BNode` (excluding the transformation mentioned in the prior bullet)  
+- Remove all triples containing a subject or object of type `BNode` (excluding those in the prior bullet)  
 - Remove all triples containing a subject or object of type `Literal` 
 - Remove all triples that contain OWL-encoded nodes (see _Triple without OWL-Encoding_ example above)
 - Keep triples containing the `owl:Property` listed in this ([`OWL_NETS_Property_Types.txt`](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1)) document
