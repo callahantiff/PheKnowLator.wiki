@@ -83,7 +83,11 @@ While each of the above components are needed to build a semantically rich knowl
 <br>
 
 **[`http://purl.obolibrary.org/obo/CL_0000995`](http://purl.obolibrary.org/obo/CL_0000995)**   
-From the above snippet we know that the OWL class `CL_0000995` (i.e. _CD34-positive, CD38-positive common myeloid progenitor OR CD34-positive, CD38-positive common lymphoid progenitor_) was built by taking the union of two other classes: `CL_0001021` (i.e. _CD10-positive common lymphocyte precursor_) and `CL_0001026` (i.e. _CD71-positive common myeloid precursor_). OWL-NETS would decode this class into: 
+The OWL class `CL_0000995` (i.e. _CD34-positive, CD38-positive common myeloid progenitor OR CD34-positive, CD38-positive common lymphoid progenitor_) was built by taking the union of two other classes:   
+- `CL_0001021` (i.e. _CD10-positive common lymphocyte precursor_)    
+- `CL_0001026` (i.e. _CD71-positive common myeloid precursor_)   
+
+OWL-NETS would decode this class into: 
 ```OWL
 CL_0000995, rdfs:subClassOf, CL_0001021
 CL_0000995, rdfs:subClassOf, CL_0001026
@@ -92,7 +96,11 @@ CL_0000995, rdfs:subClassOf, CL_0001026
 <br>
 
 **[`http://purl.obolibrary.org/obo/HP_0000340`](http://purl.obolibrary.org/obo/HP_0000340)**  
-From the above snippet we know that the owl class `HP_0000340` (i.e. _sloping forehead_) was built by taking the intersection of two other triples: `PATO_0001481, RO_0000052, UBERON_0008200` (i.e. _sloped_, _inheres in_, _forehead_) and `PATO_0001481, RO_0002573, PATO_0000460` (i.e. _sloped_, _has modifier_, _abnorma_). OWL-NETS would decode this class into: 
+The owl class `HP_0000340` (i.e. _sloping forehead_) was built by taking the intersection of two other triples:  
+- `PATO_0001481, RO_0000052, UBERON_0008200` (i.e. _sloped_, _inheres in_, _forehead_)  
+- `PATO_0001481, RO_0002573, PATO_0000460` (i.e. _sloped_, _has modifier_, _abnorma_)   
+
+OWL-NETS would decode this class into: 
 ```owl
 HP_0000340, RO_0000086, PATO_0001481
 HP_0000340, RO_0000052, UBERON_0008200
@@ -102,7 +110,9 @@ HP_0000340, RO_0002573, PATO_0000460
 <br>
 
 **[`http://purl.obolibrary.org/obo/GO_0000785`](http://purl.obolibrary.org/obo/GO_0000785)**   
-From the above snippet we know that the OWL class `GO_0000785` (i.e. _chromatin_) is a restricted to `BFO_0000050` (i.e. _part of_) `GO_0005694` (i.e. _chromosome_). OWL-NETS would decode this class into: 
+The OWL class `GO_0000785` (i.e. _chromatin_) is a restricted to `BFO_0000050` (i.e. _part of_) `GO_0005694` (i.e. _chromosome_)   
+
+OWL-NETS would decode this class into: 
 ```OWL
 GO_0000785, BFO_0000050, GO_0005694
 ```
@@ -125,29 +135,28 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
 <br><br>
 
 **Step 2: Remove Triples Containing OWL Semantics:**  
-- Map all instances of `OWL:Class` nodes back to the original `OWL:Class` identifier  
-- Remove all triples containing a subject or object of type `BNode` (excluding those in the prior bullet)  
-- Remove all triples containing a subject or object of type `Literal` 
-- Remove all triples that contain OWL-encoded nodes (see _Triple without OWL-Encoding_ example above)
-- Keep triples containing the `owl:Property` listed in this ([`OWL_NETS_Property_Types.txt`](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1)) document
+- Map `OWL:Class` instances back to the original `OWL:Class`    
+- Remove all triples containing a subject or object of type `BNode` or `Literal` 
+- Keep triples containing any `owl:Property` listed in `resources/owl_decoding/`[`OWL_NETS_Property_Types.txt`](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1)  
 
 <br><br>
 
-**Assumptions:**  
-- Decode triples containing [cardinality constraints](https://www.w3.org/TR/owl-ref/#CardinalityRestriction), but ignore cardinality
-- Decode the following property types: 
-  - `owl:someValuesFrom`  
-  - `owl:onClass`  
-  - `owl:hasSelf` (_treat as self-loops_)  
-  - `owl:hasValue`  
-  - `owl:allValuesFrom`
-- Decoding `owl:ObjectProperties` in `owl:intersectionOf` or `owl:unionOf` constructors using the following logic:
-  - If subject and object are not PATO terms ➞ `rdfs:subClassOf` 
-  - If subject and object are PATO terms ➞ `rdfs:subClassOf` 
-  - If object is a PATO term ➞ `RO_0000086` (_has quality_)
-- Include (but don’t modify) properties signifying negation `owl:ObjectProperty` or `owl:Class` (e.g. `lacks_part`, `owl:disjointWith`)
-- Ignore triples that contain `owl:oneOf` (e.g. [`IAO_0000225`](http://purl.obolibrary.org/obo/IAO_0000225))
+*ASSUMPTIONS:*  
+**Don't Decode**  
+- Ignore triples that contain `oneOf` (e.g. [`IAO_0000225`](http://purl.obolibrary.org/obo/IAO_0000225))
 - Delete classes built using the `owl:complementOf` constructors
+
+**Decode**
+- Triples containing [cardinality constraints](https://www.w3.org/TR/owl-ref/#CardinalityRestriction), but ignore cardinality
+- Triples containing properties signifying negation `ObjectProperty` or `owl:Class` (e.g. `lacks_part`, `disjointWith`)
+- The following property types: `someValuesFrom`, `onClass`, `hasSelf`, `hasValue`, `allValuesFrom`  
+
+To determine `owl:ObjectProperties` in decoded `owl:intersectionOf` or `owl:unionOf` constructors:  
+- `rdfs:subClassOf`:
+  - If both subject and object <u>ARE</u> PATO terms **AND** there is not an `onProperty`  
+  - If both subject and object <u>ARE NOT</u> PATO terms **AND** there is not an `onProperty`      
+- `RO_0000086` (_has quality_): If subject is <u>NOT</u> a PATO term and object <u>IS</u> a PATO term  
+- Provided `onProperty`: If both subject and object <u>ARE</u> PATO terms **AND** there is an `onProperty`      
 
 <br><br>  
 
