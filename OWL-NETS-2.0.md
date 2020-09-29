@@ -83,7 +83,7 @@ While each of the above components are needed to build a semantically rich knowl
 <br>
 
 **[`http://purl.obolibrary.org/obo/CL_0000995`](http://purl.obolibrary.org/obo/CL_0000995)**   
-The OWL class `CL_0000995` (i.e. _CD34-positive, CD38-positive common myeloid progenitor OR CD34-positive, CD38-positive common lymphoid progenitor_) was built by taking the union of two other classes:   
+The OWL class `CL_0000995` (i.e. _CD34-positive, CD38-positive common myeloid progenitor OR CD34-positive, CD38-positive common lymphoid progenitor_) was built by taking the union:   
 - `CL_0001021` (i.e. _CD10-positive common lymphocyte precursor_)    
 - `CL_0001026` (i.e. _CD71-positive common myeloid precursor_)   
 
@@ -96,9 +96,9 @@ CL_0000995, rdfs:subClassOf, CL_0001026
 <br>
 
 **[`http://purl.obolibrary.org/obo/HP_0000340`](http://purl.obolibrary.org/obo/HP_0000340)**  
-The owl class `HP_0000340` (i.e. _sloping forehead_) was built by taking the intersection of two other triples:  
+The owl class `HP_0000340` (i.e. _sloping forehead_) was built by taking the intersection of:  
 - `PATO_0001481, RO_0000052, UBERON_0008200` (i.e. _sloped_, _inheres in_, _forehead_)  
-- `PATO_0001481, RO_0002573, PATO_0000460` (i.e. _sloped_, _has modifier_, _abnorma_)   
+- `PATO_0001481, RO_0002573, PATO_0000460` (i.e. _sloped_, _has modifier_, _abnormal_)   
 
 OWL-NETS would decode this class into: 
 ```owl
