@@ -91,6 +91,7 @@ OWL-NETS would decode this class into:
 ```OWL
 CL_0000995, rdfs:subClassOf, CL_0001021
 CL_0000995, rdfs:subClassOf, CL_0001026
+CL_0000995, rdfs:subClassOf, CL_0001060
 ```
 
 <br>
@@ -105,6 +106,7 @@ OWL-NETS would decode this class into:
 HP_0000340, RO_0000086, PATO_0001481
 HP_0000340, RO_0000052, UBERON_0008200
 HP_0000340, RO_0002573, PATO_0000460
+HP_0000340, rdfs:subClassOf, HP_0000290
 ```
 
 <br>
@@ -115,6 +117,7 @@ The OWL class `GO_0000785` (i.e. _chromatin_) is a restricted to `BFO_0000050` (
 OWL-NETS would decode this class into: 
 ```OWL
 GO_0000785, BFO_0000050, GO_0005694
+GO_0000785, rdfs:subClassOf, GO_0110165
 ```
 
 <br>
