@@ -18,7 +18,7 @@
 ***  
 
 ## ONTOLOGIES   
-**Download Date:** 04/07/2020
+**Download Date:** 12/01/2020
 
 *** 
 
@@ -28,7 +28,7 @@
 
 ## Cell Ontology 
   
-**Release:** `2020-May-21` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
+**Release:** `2020-Sept-16` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/obophenotype/cell-ontology)**   
 **Citation:**  
 > Bard J, Rhee SY, Ashburner M. [An ontology for cell types](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-2-r21). Genome Biology. 2005;6(2):R21 
@@ -49,7 +49,7 @@
 
 ## Cell Line Ontology 
   
-**Release:** `2019-Feb-02` - **[`ontology download`](http://purl.obolibrary.org/obo/clo.owl)**   
+**Release:** `2019-Feb-10` - **[`ontology download`](http://purl.obolibrary.org/obo/clo.owl)**   
 **Homepage:** **[`http://www.clo-ontology.org/`](http://www.clo-ontology.org/)**   
 **Citation:**  
 > Sarntivijai S, Lin Y, Xiang Z, Meehan TF, Diehl AD, Vempati UD, Schürer SC, Pang C, Malone J, Parkinson H, Liu Y. [CLO: the cell line ontology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387853/). Journal of Biomedical Semantics. 2014;5(1):37 
@@ -68,7 +68,7 @@
 
 ## ChEBI Ontology - Lite  
   
-**Release:** `2020-May-27` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
+**Release:** `2020-Nov-27` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
@@ -83,7 +83,7 @@
    
 ## Gene Ontology    
 
-**Release:** `2020-Jun-01` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
+**Release:** `2020-Nov-18` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
 **Homepage:** **[`http://geneontology.org/`](http://geneontology.org/)**  
 **Citations:**   
 > Ashburner M, Ball CA, Blake JA, Botstein D, Butler H, Cherry JM, Davis AP, Dolinski K, Dwight SS, Eppig JT, Harris MA. [Gene ontology: tool for the unification of biology](https://www.nature.com/articles/ng0500_25). Nature Genetics. 2000;25(1):25
@@ -106,7 +106,7 @@
 
 ## Human Phenotype Ontology  
          
-**Release:** `2020-Jun-08` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
+**Release:** `2020-Oct-12` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
 **Homepage:** **[`https://hpo.jax.org/`](https://hpo.jax.org/)**  
 **Citation:**  
 > Köhler S, Carmody L, Vasilevsky N, Jacobsen JO, Danis D, Gourdine JP, Gargano M, Harris NL, Matentzoglu N, McMurry JA, Osumi-Sutherland D. [Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources](https://academic.oup.com/nar/article-abstract/47/D1/D1018/5198478). Nucleic Acids Research. 2018;47(D1):D1018-27
@@ -127,7 +127,7 @@
 
 ## Mondo Disease Ontology
        
-**Release:** `2020-Jun-01` - **[`ontology download`](http://purl.obolibrary.org/obo/mondo.owl)**   
+**Release:** `2020-Nov-06` - **[`ontology download`](http://purl.obolibrary.org/obo/mondo.owl)**   
 **Homepage:** **[`https://mondo.monarchinitiative.org/`](https://mondo.monarchinitiative.org/)**  
 **Citation:**  
 > Mungall CJ, McMurry JA, Köhler S, Balhoff JP, Borromeo C, Brush M, Carbon S, Conlin T, Dunn N, Engelstad M, Foster E. [The Monarch Initiative: an integrative data and analytic platform connecting phenotypes to genotypes across species](https://academic.oup.com/nar/article-abstract/45/D1/D712/2605791). Nucleic Acids Research. 2017;45(D1):D712-22  
@@ -171,7 +171,7 @@
 
 ## Protein Ontology 
 
-**Release:** `2020-Apr-22` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
+**Release:** `2020-Aug-18` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
 **Homepage:** **[`https://proconsortium.org/`](https://proconsortium.org/)**  
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
@@ -207,7 +207,7 @@
 
 ## Relations Ontology 
 
-**Release:** `2020-Feb-26` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
+**Release:** `2020-Jul-21` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/oborel/obo-relations/)**  
 **Citation:**  
 > Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-5-r46). Genome Biology. 2005;6(5):R46.   
@@ -226,7 +226,7 @@
 
 ## Sequence Ontology 
   
-**Release:** `2020-May-28` - **[`ontology download`](http://purl.obolibrary.org/obo/so.owl)**   
+**Release:** `2020-Nov-10` - **[`ontology download`](http://purl.obolibrary.org/obo/so.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/The-Sequence-Ontology/SO-Ontologies)**   
 **Citation:**  
 > Eilbeck K, Lewis SE, Mungall CJ, Yandell M, Stein L, Durbin R, Ashburner M. [The Sequence Ontology: a tool for the unification of genome annotations](https://link.springer.com/article/10.1186/gb-2005-6-5-r44). Genome Biology. 2005;6(5):R44
@@ -246,7 +246,7 @@
 
 ## Uber-Anatomy Ontology 
             
-**Release:** `2019-Nov-21` - **[`ontology download`](http://purl.obolibrary.org/obo/uberon/ext.owl)**   
+**Release:** `2020-Sep-16` - **[`ontology download`](http://purl.obolibrary.org/obo/uberon/ext.owl)**   
 **Homepage:** **[`GitHub`](https://uberon.github.io/)**  
 **Citation:**  
 > Mungall CJ, Torniai C, Gkoutos GV, Lewis SE, Haendel MA. [Uberon, an integrative multi-species anatomy ontology](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5). Genome Biology. 2012;13(1):R5   
@@ -265,7 +265,7 @@
 
 ## Vaccine Ontology  
            
-**Release:** `2020-Jun-02` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
+**Release:** `2020-Sep-22` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
 **Homepage:** **[`http://www.violinet.org/vaccineontology/`](http://www.violinet.org/vaccineontology/)**   
 **Citations:**  
 > He Y, Racz R, Sayers S, Lin Y, Todd T, Hur J, Li X, Patel M, Zhao B, Chung M, Ostrow J. [Updates on the web-based VIOLIN vaccine database and analysis system](https://academic.oup.com/nar/article-abstract/42/D1/D1124/1053128). Nucleic Acids Research. 2013;42(D1):D1124-32  
@@ -286,7 +286,7 @@
 ***  
 
 ## DATA SOURCES 
-**Download Date:** 05/12/2020
+**Download Date:** 12/01/2020
 
 *** 
 <br>   
@@ -304,7 +304,7 @@
     
 **Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script.    
 
-**Downloaded Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/1mbd6a12dmjslae/MESH_CHEBI_MAP.txt?dl=1)  
+**Generated Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/1mbd6a12dmjslae/MESH_CHEBI_MAP.txt?dl=1)  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -314,7 +314,7 @@
 
 ## ClinVar  
            
-**Release:** `2020-Mar-10`   
+**Release:** `2020-Aug-18`   
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/clinvar/`](https://www.ncbi.nlm.nih.gov/clinvar/)**     
 **Citation:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
@@ -337,7 +337,7 @@
 
 ## Comparative Toxicogenomics Database 
             
-**Release:** `2020-Mar-29`   
+**Release:** `2020-Oct`   
 **Homepage:** **[`http://ctdbase.org/`](http://ctdbase.org/)**     
 **Citations:**    
 > Curated [chemical–gene interactions|chemical-go interactions|chemical–disease interactions|gene–pathway interactions] data were retrieved from the Comparative Toxicogenomics Database (CTD), MDI Biological Laboratory, Salisbury Cove, Maine, and NC State University, Raleigh, North Carolina. World Wide Web (URL: http://ctdbase.org/)  
@@ -369,7 +369,7 @@
 
 ## DisGeNET  
             
-**Release:** `v6.0`   
+**Release:** `v7.0`   
 **Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**     
 **Citation:**    
 > Gene-disease association data retrieved from DisGeNET v6.0 ([http://www.disgenet.org/](http://www.disgenet.org/)), Integrative Biomedical Informatics Group GRIB/IMIM/UPF. [December, 2019].
@@ -396,7 +396,7 @@
 
 ## Ensembl 
              
-**Release:** `98`   
+**Release:** `102`   
 **Homepage:** **[`https://uswest.ensembl.org/index.html`](https://uswest.ensembl.org/index.html)**     
 **Citation:**    
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
@@ -413,9 +413,9 @@
   
 **Files:**  
 - Downloaded Data: 
-  - [`Homo_sapiens.GRCh38.99.gtf`](ftp://ftp.ensembl.org/pub/release-99/gtf/homo_sapiens/Homo_sapiens.GRCh38.99.gtf.gz)
-  - [`Homo_sapiens.GRCh38.99.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-99/tsv/homo_sapiens/Homo_sapiens.GRCh38.99.uniprot.tsv.gz)   
-  - [`Homo_sapiens.GRCh38.98.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-99/tsv/homo_sapiens/Homo_sapiens.GRCh38.99.entrez.tsv.gz)      
+  - [`Homo_sapiens.GRCh38.102.gtf`](ftp://ftp.ensembl.org/pub/release-102/gtf/homo_sapiens/Homo_sapiens.GRCh38.102.gtf.gz)
+  - [`Homo_sapiens.GRCh38.102.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-102/tsv/homo_sapiens/Homo_sapiens.GRCh38.102.uniprot.tsv.gz)   
+  - [`Homo_sapiens.GRCh38.102.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-102/tsv/homo_sapiens/Homo_sapiens.GRCh38.102.entrez.tsv.gz)      
 
 - Generated Mapping Data:  
   - Cleaned Ensembl Gene Set: [`ensembl_identifier_data_cleaned.txt`](https://www.dropbox.com/s/gcq8157cqcdz2d0/ensembl_identifier_data_cleaned.txt?dl=1)  
@@ -481,7 +481,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## HUGO Gene Nomenclature Committee  
             
-**Release:** `2020-Mar-19`       
+**Release:** `2020-Nov-29`       
 **Homepage:** **[`https://www.genenames.org/`](https://www.genenames.org/)**      
 **Citations:** 
 >HGNC Database, HUGO Gene Nomenclature Committee (HGNC), European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton, Cambridge CB10 1SD, United Kingdom [www.genenames.org](https://www.genenames.org/)
@@ -514,7 +514,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## Human Protein Atlas  
            
-**Release:** `HPA v19`; `Ensembl v92.38`  
+**Release:** `HPA v20`; `Ensembl v102.38`  
 **Homepage:** **[`https://www.proteinatlas.org/`](https://www.proteinatlas.org/)**          
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
@@ -538,7 +538,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## NCBI Gene  
             
-**Release:** `2020-Mar-19`       
+**Release:** `2020-Nov-30`       
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
@@ -605,7 +605,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700".    
 
 **Files:**  
-- Downloaded Data: [`9606.protein.links.v10.5.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
+- Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
 
 - Generated Data:          
   - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mpv6rzum0c1lgxe/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)     
@@ -618,7 +618,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## UniProt Knowledgebase 
             
-**Release:** `2020-Jan`  
+**Release:** `2020-May`  
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
 **Citation:**   
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
