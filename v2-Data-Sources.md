@@ -18,7 +18,7 @@
 ***  
 
 ## ONTOLOGIES   
-**Download Date:** 12/01/2020
+**Download Date:** December 2020
 
 *** 
 
@@ -181,7 +181,7 @@
 - **[`DOID`](http://disease-ontology.org/)**  
 - **[`GO`](http://geneontology.org/)**  
 
-**Notes:** A partial, human-only version of this ontology was used. Details on how this version of the ontology was generated can be found here, under the Protein Ontology section [here](https://render.githubusercontent.com/view/ipynb?commit=80d578582532310d386dda291c1274b6a1dc6431&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f63616c6c6168616e746966662f5068654b6e6f774c61746f722f383064353738353832353332333130643338366464613239316331323734623661316463363433312f736372697074732f707974686f6e2f446174615f5072657061726174696f6e2e6970796e62&nwo=callahantiff%2FPheKnowLator&path=scripts%2Fpython%2FData_Preparation.ipynb&repository_id=149909076&repository_type=Repository#protein-ontology), under the `Protein Ontology` section. 
+**Notes:** A partial, human-only version of this ontology was used. Details on how this version of the ontology was generated can be found under the Protein Ontology section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook. 
 
 
 **Files:**  
