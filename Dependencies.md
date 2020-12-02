@@ -1,7 +1,7 @@
 ***
 ## Project Dependencies 
 To successfully run the code included in this repository requires the preparation of the following items:  
-1. [Master Resources](#master-resources)  
+1. [Resource Information](#resource-information)  
 2. [Ontology Data](#ontology-data)  
 3. [Edge Data](#edge-data)  
 4. [Construction Approach](#construction-approach)
@@ -22,8 +22,13 @@ python3 pkt/generates_dependency_documents.py
 <br><br>
 
 ***
+
+### Resource Information  
+
+The figure below provides an overview of how the `resources/resource_info.txt`, `resources/ontology_source_list.txt`, and `resources/edge_source_list.txt` data sources are connected as well as how they work together.
+
+<a target="_blank" href="https://user-images.githubusercontent.com/8030363/100829717-4b7c4d00-341f-11eb-9e91-5d4de8b07c60.png"> <img src="https://user-images.githubusercontent.com/8030363/100829717-4b7c4d00-341f-11eb-9e91-5d4de8b07c60.png"></a> 
   
-### Master Resources  
 ***  
 **GitHub Repository Location:** [`resources/resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/resource_info.txt)  
 
