@@ -139,7 +139,7 @@
 - **[`HPO`](https://hpo.jax.org/)**
 - **[`UBERON`](https://uberon.github.io/)**     
 
-**Other Mondo Ontology Data Used:** [`Mondo_DOID_Identifier_Map.txt`](ADD ME HERE)  
+**Other Mondo Ontology Data Used:** [`Mondo_DOID_Identifier_Map.pkl`](ADD ME HERE)  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
