@@ -2,6 +2,10 @@
 
 # Release V2.0.0 Knowledge Graph Data Sources  
 
+## *!! UPDATE IN PROGRESS - LINKS BELOW WILL BE UPDATED SHORTLY !!*
+
+<br>
+
 **Release:** **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)**    
 
 **Dependencies:**  
