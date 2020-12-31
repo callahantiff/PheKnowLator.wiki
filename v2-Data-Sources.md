@@ -306,7 +306,16 @@
 >
 >Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
     
-**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script.    
+**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script. 
+
+**ALTERNATIVE METHOD:** Since the above approach can take over two days to process, we have developed an alternative solution which downloads the [`mesh2021.nt`](ftp://nlmpubs.nlm.nih.gov/online/mesh/rdf/2021/mesh2021.nt) data file directly from MeSH and the [`lat_file_tab_delimited/names.tsv.gz`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/Flat_file_tab_delimited/names.tsv.gz) file directly from ChEBI. Using these files, we have recapitulated the [`LOOM`](https://www.bioontology.org/wiki/BioPortal_Mappings) algorithm implemented by BioPortal when creating mappings between resources. The procedure is relatively straightforward and utilizes the following information from each resource:
+- For all MeSH `SCR Chemicals`, obtain the following information:  
+  - <u>Identifiers</u>: MeSH identifiers     
+  - <u>Labels</u>: string labels using the `RDFS:label` object property  
+  - <u>Synonyms</u>: track down all synonyms using the `vocab:concept` and `vocab:preferredConcept` object properties   
+- For all ChEBI classes, obtain the following information:  
+  - <u>Labels</u>: string labels using the `RDFS:label` object property  
+  - <u>Synonyms</u>: track down all synonyms using all `synonym` object properties  
 
 **Generated Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/1mbd6a12dmjslae/MESH_CHEBI_MAP.txt?dl=1)  
 
