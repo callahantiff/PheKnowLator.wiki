@@ -2,15 +2,15 @@
 
 # Release V2.0.0 Knowledge Graph Data Sources  
 
-## *!! `12/3/20` UPDATE IN PROGRESS - RESULTS AND LINKS BELOW WILL BE UPDATED SHORTLY !!*
-
 <br>
 
 **Release:** **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)**    
 
+**Data Access:** [`https://console.cloud.google.com/storage/browser/pheknowlator/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
+
 **Dependencies:**  
-- [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) documents the creation of all generated data.
-- [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb) documents all ontology cleaning and preprocessing. 
+- [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) documents the creation of all generated data
+- [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb) documents all ontology cleaning and preprocessing 
 
 **Rationale:** The goal of this build was to create a knowledge graph that represented human disease mechanisms and included the central dogma. The data sources utilized in this release include many of the sources used in the initial release, as well as some new data made available by the [Comparative Toxicogenomics Database](https://ctdbase.org/) and experimental data from the [Human Protein Atlas](https://www.proteinatlas.org/). 
 
@@ -165,7 +165,7 @@
   - [`curated_mappings.txt`](http://compath.scai.fraunhofer.de/export_mappings)   
   - [`kegg_reactome.csv`](https://github.com/ComPath/resources/blob/master/mappings/kegg_reactome.csv)   
 - Generated Mapping Data: 
-  - [`REACTOME_PW_GO_MAPPINGS.txt`](https://www.dropbox.com/s/6752jvjt5p3qf2e/REACTOME_PW_GO_MAPPINGS.txt?dl=1)  
+  - `REACTOME_PW_GO_MAPPINGS.txt`
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -190,18 +190,18 @@
 
 **Files:**  
 - Generated Human Versions of Protein Ontology (PRO): 
-  - [`human_pro.owl`](https://www.dropbox.com/s/t7sq1dshu2usmkj/human_pro.owl?dl=1)  
-  - [`human_pro_closed.owl`](https://www.dropbox.com/s/khtyja0zw14rp32/human_pro_closed.owl?dl=1) (closed with [hermit reasoner](http://www.hermit-reasoner.com/)) 
+  - `human_pro.owl`  
+  - `human_pro_closed.owl` (closed with [hermit reasoner](http://www.hermit-reasoner.com/)) 
 
 - Other PRO Data Used: [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)   
 
 - Generated Mapping Data:  
-  - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)  
-  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
-  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/9upjijohu0xzf13/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
-  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/e5x7rq4kc2kfq49/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
-  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/wvk1yv28xb06mfr/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)         
-  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mpv6rzum0c1lgxe/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)    
+  - Merged RNA, Gene, and PRO Identifiers: `Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`  
+  - Merged Gene, RNA, Protein Map: `Merged_gene_rna_protein_identifiers.pkl`   
+  - Ensembl Transcript-PRO Identifier Mapping: `ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt` 
+  - Entrez Gene-PRO Identifier Mapping: `ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`  
+  - UniProt Accession-PRO Identifier Mapping: `UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`         
+  - STRING-PRO Identifier Mapping: `STRING_PRO_ONTOLOGY_MAP.txt`    
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -219,8 +219,8 @@
 **Usage:** Utilizing this ontology to connect all data sources in knowledge graph. Additionally, the ontology is queried prior to building the knowledge graph to identify all relations, their inverse properties, and their labels.  
 
 **Generated RO Data:** 
-- [`INVERSE_RELATIONS.txt`](https://www.dropbox.com/s/4gq1iebdxta7qr8/INVERSE_RELATIONS.txt?dl=1) 
-- [`RELATIONS_LABELS.txt`](https://www.dropbox.com/s/vr0tj22am192ubw/RELATIONS_LABELS.txt?dl=1)   
+- `INVERSE_RELATIONS.txt` 
+- `RELATIONS_LABELS.txt`  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
@@ -239,8 +239,8 @@
 
 **Files:**  
 - Generated Mapping Data:  
-  - [`genomic_sequence_ontology_mappings.xlsx`](https://www.dropbox.com/s/d8lbmrtk5c5nt1k/genomic_sequence_ontology_mappings.xlsx?dl=1)  
-  - [`SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt`](https://www.dropbox.com/s/6dl73a3470u1hcr/SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt?dl=1)  
+  - `genomic_sequence_ontology_mappings.xlsx` 
+  - `SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt` 
  
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)   
 
@@ -317,7 +317,7 @@
   - <u>Labels</u>: string labels using the `RDFS:label` object property  
   - <u>Synonyms</u>: track down all synonyms using all `synonym` object properties  
 
-**Generated Data:** [`MESH_CHEBI_MAP.txt`](https://www.dropbox.com/s/1mbd6a12dmjslae/MESH_CHEBI_MAP.txt?dl=1)  
+**Generated Data:** `MESH_CHEBI_MAP.txt`  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -340,7 +340,7 @@
 
 **Files:**   
 - Downloaded Data: [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
-- Generated Edge Data: [`CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt`](https://www.dropbox.com/s/px3dlywz0q6gb6d/CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt?dl=1)
+- Generated Edge Data: `CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt`
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -399,8 +399,8 @@
   - Disease Identifier Mapping: [`disease_mappings.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/disease_mappings.tsv.gz)    
 
 - Generated Mapping Data:   
-  - Disease Identifier Mapping: [`PHENOTPYE_HPO_MAP.txt`](https://www.dropbox.com/s/71ts7kw44vm70tg/PHENOTYPE_HPO_MAP.txt?dl=1)    
-  - Phenotype Identifier Mapping: [`DISEASE_DOID_MAP.txt`](https://www.dropbox.com/s/ziv0glx4ph9jidc/DISEASE_DOID_MAP.txt?dl=1)      
+  - Disease Identifier Mapping: `PHENOTPYE_HPO_MAP.txt`   
+  - Phenotype Identifier Mapping: `DISEASE_DOID_MAP.txt`      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -431,14 +431,14 @@
   - [`Homo_sapiens.GRCh38.102.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-102/tsv/homo_sapiens/Homo_sapiens.GRCh38.102.entrez.tsv.gz)      
 
 - Generated Mapping Data:  
-  - Cleaned Ensembl Gene Set: [`ensembl_identifier_data_cleaned.txt`](https://www.dropbox.com/s/gcq8157cqcdz2d0/ensembl_identifier_data_cleaned.txt?dl=1)  
-  - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)  
-  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
-  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/9upjijohu0xzf13/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt?dl=1) 
-  - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/7wdrbpc79kj3sr7/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1) 
-  - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/jxm9v7qfwm2b6ot/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
-  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/e5x7rq4kc2kfq49/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
-  - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/ggnue4s5psvywn9/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)      
+  - Cleaned Ensembl Gene Set: `ensembl_identifier_data_cleaned.txt`  
+  - Merged RNA, Gene, and PRO Identifiers: `Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`  
+  - Merged Gene, RNA, Protein Map: `Merged_gene_rna_protein_identifiers.pkl`   
+  - Ensembl Transcript-PRO Identifier Mapping: `ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt` 
+  - Gene Symbol-Ensembl Transcript Identifier Mapping: `GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt` 
+  - Entrez Gene-Ensembl Transcript Identifier Mapping: `ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`
+  - Entrez Gene-PRO Identifier Mapping: `ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`  
+  - Ensembl Gene-Entrez Gene Identifier Mapping: `ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`     
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
@@ -478,13 +478,13 @@ The file contains `54` unique tissue and/or cell types. GTEx provides [mappings]
 **Files:**  
 - Downloaded Data: [`GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct`](https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz)
 
-- Mapping Results: [`zooma_tissue_cell_mapping_04JAN2020.xlsx`](https://www.dropbox.com/s/0dh8tg8g4yvrl06/zooma_tissue_cell_mapping_04JAN2020.xlsx?dl=1)    
+- Mapping Results: `zooma_tissue_cell_mapping_04JAN2020.xlsx`    
 
 - Generated Data:  
 The final mapping set was combined with terms from the [Human Protein Atlas](https://www.proteinatlas.org/), see [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/t#human-protein-atlas) for more information.
-   - All HPA tissue and cell type strings: [`HPA_tissues.txt`](https://www.dropbox.com/s/0w6lbrit4mag92h/HPA_tissues.txt?dl=1) 
-   - Final Term Mapping: [`HPA_GTEx_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/at00xui224syzh8/HPA_GTEx_TISSUE_CELL_MAP.txt?dl=1)   
-    - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://www.dropbox.com/s/us3u516e4vhkuco/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt?dl=1)
+   - All HPA tissue and cell type strings: `HPA_tissues.txt` 
+   - Final Term Mapping: `HPA_GTEx_TISSUE_CELL_MAP.txt`   
+    - Final RNA, Gene, Protein-Tissues and Cell Types Relations: `HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -515,9 +515,9 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Downloaded Data: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)     
 
 - Generated Data:  
-  - Merged RNA, Gene, and PRO Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1)
-  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)    
-  - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/7wdrbpc79kj3sr7/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)      
+  - Merged RNA, Gene, and PRO Identifiers: `Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`
+  - Merged Gene, RNA, Protein Map: `Merged_gene_rna_protein_identifiers.pkl`    
+  - Gene Symbol-Ensembl Transcript Identifier Mapping: `GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`      
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -537,11 +537,11 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Files:**  
 - Downloaded Data: [`proteinatlas_search.tsv`](https://www.proteinatlas.org/api/search_download.php?search=&columns=g,eg,up,pe,rnatsm,rnaclsm,rnacasm,rnabrsm,rnabcsm,rnablsm,scl,t_RNA_adipose_tissue,t_RNA_adrenal_gland,t_RNA_amygdala,t_RNA_appendix,t_RNA_basal_ganglia,t_RNA_bone_marrow,t_RNA_breast,t_RNA_cerebellum,t_RNA_cerebral_cortex,t_RNA_cervix,_uterine,t_RNA_colon,t_RNA_corpus_callosum,t_RNA_ductus_deferens,t_RNA_duodenum,t_RNA_endometrium_1,t_RNA_epididymis,t_RNA_esophagus,t_RNA_fallopian_tube,t_RNA_gallbladder,t_RNA_heart_muscle,t_RNA_hippocampal_formation,t_RNA_hypothalamus,t_RNA_kidney,t_RNA_liver,t_RNA_lung,t_RNA_lymph_node,t_RNA_midbrain,t_RNA_olfactory_region,t_RNA_ovary,t_RNA_pancreas,t_RNA_parathyroid_gland,t_RNA_pituitary_gland,t_RNA_placenta,t_RNA_pons_and_medulla,t_RNA_prostate,t_RNA_rectum,t_RNA_retina,t_RNA_salivary_gland,t_RNA_seminal_vesicle,t_RNA_skeletal_muscle,t_RNA_skin_1,t_RNA_small_intestine,t_RNA_smooth_muscle,t_RNA_spinal_cord,t_RNA_spleen,t_RNA_stomach_1,t_RNA_testis,t_RNA_thalamus,t_RNA_thymus,t_RNA_thyroid_gland,t_RNA_tongue,t_RNA_tonsil,t_RNA_urinary_bladder,t_RNA_vagina,t_RNA_B-cells,t_RNA_dendritic_cells,t_RNA_granulocytes,t_RNA_monocytes,t_RNA_NK-cells,t_RNA_T-cells,t_RNA_total_PBMC,cell_RNA_A-431,cell_RNA_A549,cell_RNA_AF22,cell_RNA_AN3-CA,cell_RNA_ASC_diff,cell_RNA_ASC_TERT1,cell_RNA_BEWO,cell_RNA_BJ,cell_RNA_BJ_hTERT+,cell_RNA_BJ_hTERT+_SV40_Large_T+,cell_RNA_BJ_hTERT+_SV40_Large_T+_RasG12V,cell_RNA_CACO-2,cell_RNA_CAPAN-2,cell_RNA_Daudi,cell_RNA_EFO-21,cell_RNA_fHDF/TERT166,cell_RNA_HaCaT,cell_RNA_HAP1,cell_RNA_HBEC3-KT,cell_RNA_HBF_TERT88,cell_RNA_HDLM-2,cell_RNA_HEK_293,cell_RNA_HEL,cell_RNA_HeLa,cell_RNA_Hep_G2,cell_RNA_HHSteC,cell_RNA_HL-60,cell_RNA_HMC-1,cell_RNA_HSkMC,cell_RNA_hTCEpi,cell_RNA_hTEC/SVTERT24-B,cell_RNA_hTERT-HME1,cell_RNA_HUVEC_TERT2,cell_RNA_K-562,cell_RNA_Karpas-707,cell_RNA_LHCN-M2,cell_RNA_MCF7,cell_RNA_MOLT-4,cell_RNA_NB-4,cell_RNA_NTERA-2,cell_RNA_PC-3,cell_RNA_REH,cell_RNA_RH-30,cell_RNA_RPMI-8226,cell_RNA_RPTEC_TERT1,cell_RNA_RT4,cell_RNA_SCLC-21H,cell_RNA_SH-SY5Y,cell_RNA_SiHa,cell_RNA_SK-BR-3,cell_RNA_SK-MEL-30,cell_RNA_T-47d,cell_RNA_THP-1,cell_RNA_TIME,cell_RNA_U-138_MG,cell_RNA_U-2_OS,cell_RNA_U-2197,cell_RNA_U-251_MG,cell_RNA_U-266/70,cell_RNA_U-266/84,cell_RNA_U-698,cell_RNA_U-87_MG,cell_RNA_U-937,cell_RNA_WM-115,blood_RNA_basophil,blood_RNA_classical_monocyte,blood_RNA_eosinophil,blood_RNA_gdT-cell,blood_RNA_intermediate_monocyte,blood_RNA_MAIT_T-cell,blood_RNA_memory_B-cell,blood_RNA_memory_CD4_T-cell,blood_RNA_memory_CD8_T-cell,blood_RNA_myeloid_DC,blood_RNA_naive_B-cell,blood_RNA_naive_CD4_T-cell,blood_RNA_naive_CD8_T-cell,blood_RNA_neutrophil,blood_RNA_NK-cell,blood_RNA_non-classical_monocyte,blood_RNA_plasmacytoid_DC,blood_RNA_T-reg,blood_RNA_total_PBMC,brain_RNA_amygdala,brain_RNA_basal_ganglia,brain_RNA_cerebellum,brain_RNA_cerebral_cortex,brain_RNA_hippocampal_formation,brain_RNA_hypothalamus,brain_RNA_midbrain,brain_RNA_olfactory_region,brain_RNA_pons_and_medulla,brain_RNA_thalamus&format=tsv)
 
-- Mapping Results: [`zooma_tissue_cell_mapping_04JAN2020.xlsx`](https://www.dropbox.com/s/0dh8tg8g4yvrl06/zooma_tissue_cell_mapping_04JAN2020.xlsx?dl=1)    
+- Mapping Results: `zooma_tissue_cell_mapping_04JAN2020.xlsx`    
 
 - Generated Data:  
-  - Final Term Mapping: [`HPA_GTEx_TISSUE_CELL_MAP.txt`](https://www.dropbox.com/s/at00xui224syzh8/HPA_GTEx_TISSUE_CELL_MAP.txt?dl=1)   
-  - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://www.dropbox.com/s/us3u516e4vhkuco/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt?dl=1)
+  - Final Term Mapping: `HPA_GTEx_TISSUE_CELL_MAP.txt`   
+  - Final RNA, Gene, Protein-Tissues and Cell Types Relations: `HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -570,11 +570,11 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Downloaded Data: [`Homo_sapiens.gene_info.gz`](ftp://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)   
 
 - Generated Data:   
-  - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
-  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
-  - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://www.dropbox.com/s/jxm9v7qfwm2b6ot/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt?dl=1)
-  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/e5x7rq4kc2kfq49/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt?dl=1)  
-  - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://www.dropbox.com/s/ggnue4s5psvywn9/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt?dl=1)               
+  - Merged RNA, Gene, and Protein Identifiers: `Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt` 
+  - Merged Gene, RNA, Protein Map: `Merged_gene_rna_protein_identifiers.pkl`  
+  - Entrez Gene-Ensembl Transcript Identifier Mapping: `ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`
+  - Entrez Gene-PRO Identifier Mapping: `ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt` 
+  - Ensembl Gene-Entrez Gene Identifier Mapping: `ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`               
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -621,7 +621,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
 
 - Generated Data:          
-  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/mpv6rzum0c1lgxe/STRING_PRO_ONTOLOGY_MAP.txt?dl=1)     
+  - STRING-PRO Identifier Mapping: `STRING_PRO_ONTOLOGY_MAP.txt`     
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
  
@@ -652,11 +652,11 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
   - UniProt Identifier Mapping: [`UniProt Identifier Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Cdatabase(GeneID)%2Cdatabase(Ensembl)%2Cdatabase(HGNC)%2Cgenes(PREFERRED)%2Cgenes(ALTERNATIVE))
 
 - Generated Data:  
-  - Merged RNA, Gene, and Protein Identifiers: [`Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`](https://www.dropbox.com/s/qnxqnm88rqcerh9/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt?dl=1) 
-  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://www.dropbox.com/s/6idnt7b3i322hlh/Merged_gene_rna_protein_identifiers.pkl?dl=1)   
-  - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://www.dropbox.com/s/xjtljf21eqign73/UNIPROT_PROTEIN_COFACTOR.txt?dl=1) 
-  - Protein-Catalyst Relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://www.dropbox.com/s/w4lh6k9wbo5qkw0/UNIPROT_PROTEIN_CATALYST.txt?dl=1)       
-  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://www.dropbox.com/s/wvk1yv28xb06mfr/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt?dl=1)             
+  - Merged RNA, Gene, and Protein Identifiers: `Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt` 
+  - Merged Gene, RNA, Protein Map: `Merged_gene_rna_protein_identifiers.pkl`  
+  - Protein-Cofactor Relations: `UNIPROT_PROTEIN_COFACTOR.txt` 
+  - Protein-Catalyst Relations: `UNIPROT_PROTEIN_CATALYST.txt`       
+  - UniProt Accession-PRO Identifier Mapping: `UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`            
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
