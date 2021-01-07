@@ -146,20 +146,21 @@ A high-level overview of the algorithm is provided in the snippet of pseudocode 
 
 *ASSUMPTIONS:*  
 **Don't Decode**  
-- Ignore triples that contain `oneOf` (e.g. [`IAO_0000225`](http://purl.obolibrary.org/obo/IAO_0000225))
-- Delete classes built using the `owl:complementOf` constructors
+- Classes built using the `owl:complementOf` constructors  
+- Triples containing annotations  
+- Triples that contain `oneOf` (e.g. [`IAO_0000225`](http://purl.obolibrary.org/obo/IAO_0000225))
+- Triples containing properties signifying negation `ObjectProperty` or `owl:Class` (e.g. `lacks_part`, `disjointWith`)
 
 **Decode**
-- Triples containing [cardinality constraints](https://www.w3.org/TR/owl-ref/#CardinalityRestriction), but ignore cardinality
-- Triples containing properties signifying negation `ObjectProperty` or `owl:Class` (e.g. `lacks_part`, `disjointWith`)
 - The following property types: `someValuesFrom`, `onClass`, `hasSelf`, `hasValue`, `allValuesFrom`  
+- Triples containing [cardinality constraints](https://www.w3.org/TR/owl-ref/#CardinalityRestriction), but <u>ignore cardinality</u>  
 
-To determine `owl:ObjectProperties` in decoded `owl:intersectionOf` or `owl:unionOf` constructors:  
-- `rdfs:subClassOf`:
-  - If both subject and object <u>ARE</u> PATO terms **AND** there is not an `onProperty`  
-  - If both subject and object <u>ARE NOT</u> PATO terms **AND** there is not an `onProperty`      
+To determine `owl:ObjectProperties` in decoded `owl:intersectionOf` or `owl:unionOf` constructors:      
 - `RO_0000086` (_has quality_): If subject is <u>NOT</u> a PATO term and object <u>IS</u> a PATO term  
-- Provided `onProperty`: If both subject and object <u>ARE</u> PATO terms **AND** there is an `onProperty`      
+- Provided `onProperty`: If both subject and object <u>ARE</u> PATO terms **AND** there is an `onProperty` provided    
+- `rdfs:subClassOf` (`subclass` build) / `rdf:type` (`instance` build):
+  - If both subject and object <u>ARE</u> PATO terms **AND** there is not an `onProperty`  
+  - If both subject and object <u>ARE NOT</u> PATO terms **AND** there is not an `onProperty`    
 
 <br><br>  
 
@@ -174,7 +175,10 @@ To determine `owl:ObjectProperties` in decoded `owl:intersectionOf` or `owl:unio
 <br>
 
 - _Output Data_: 
-  - A decoded [RDFLib Graph](https://rdflib.readthedocs.io/)  
-  - An RDF graph containing all of the owl-encoded (Step 1) and triples containing OWL semantics (Step 2) are serialized in `nt` format.
+  - A [Networkx MultiDigraph](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html)   
+  - An RDF graph containing all of the owl-encoded (Step 1) and triples containing OWL semantics (Step 2) serialized in `nt` format  
+  - A Hash Map Storing Transformation:  
+    - Deleted Classes: `{negation: {class_uri: {triples}}, complementOf: {class_uri: {triples}}, oneOf: {class_uri: {triples}}}`
+    - Converted Constructors: `{original class: decoded triple list}`  
 
 <br>
