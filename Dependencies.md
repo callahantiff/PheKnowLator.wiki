@@ -23,6 +23,7 @@ python3 generates_dependency_documents.py
 ***
 
 ### Resource Information  
+***
 
 The figure below provides an overview of how the `resources/resource_info.txt`, `resources/ontology_source_list.txt`, and `resources/edge_source_list.txt` data sources are connected as well as how they work together.
 
@@ -124,10 +125,10 @@ gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protei
 
 <br><br>  
 
+***
 ### Construction Approach
 ***  
 **Wiki:** [`KG-Construction`](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction)  
-
 **GitHub Repository Location:** [`resources/construction_approach`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md)  
 
 **Purpose:** New data can be added to the knowledge graph using 2 different construction approaches: (1) instance-based or (2) subclass-based. Each of these approaches is described further below. For more details, please see the [`resources/construction_approach/README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) Jupyter Notebook for additional information.  
@@ -140,7 +141,8 @@ gene-gene | https://stringdb-static.org/download/protein.links.v11.0/9606.protei
 
 <br>
   
-**Construction Approach:** `Instance-Based`    
+**Construction Approach:** `Instance-Based`  
+***  
 In this approach, each new edge is added as an `instance` of an existing class (via `rdf:Type`) in the knowledge graph.  
   
 EXAMPLE: Adding the edge: Morphine ➞ `isSubstanceThatTreats` ➞ Migraine
@@ -163,7 +165,8 @@ _Outputs:_ As mentioned above, a universally unique identifier (UUID) is created
 
 <br>
 
-**Construction Approach:** `Subclass-Based`   
+**Construction Approach:** `Subclass-Based`  
+*** 
 In this approach, each new edge is added as a subclass of an existing ontology class (via `rdfs:subClassOf`) in the knowledge graph.
 
 EXAMPLE: Adding the edge: TGFB1 ➞ `participatesIn` ➞ Influenza Virus Induced Apoptosis
@@ -183,8 +186,10 @@ _Outputs:_ There are no approach-specific output files generated.
 
 ```python
 {
-  'R-HSA-168277'  : ['http://purl.obolibrary.org/obo/PW_0001054', 'http://purl.obolibrary.org/obo/GO_0046730'],
-  'R-HSA-9026286' : ['http://purl.obolibrary.org/obo/PW_000000001', 'http://purl.obolibrary.org/obo/GO_0019372'],
+  'R-HSA-168277'  : ['http://purl.obolibrary.org/obo/PW_0001054',
+                     'http://purl.obolibrary.org/obo/GO_0046730'],
+  'R-HSA-9026286' : ['http://purl.obolibrary.org/obo/PW_000000001',
+                     'http://purl.obolibrary.org/obo/GO_0019372'],
   '100129357'     : ['SO_0000043'],
   '100129358'     : ['SO_0000336'],
 }                  
