@@ -7,8 +7,7 @@ To successfully run the code included in this repository requires the preparatio
 4. [Construction Approach](#construction-approach)
 5. [Mapping and Filtering Data](#mapping-and-filtering-data) 
 6. [Relations Data](#relations-data)  
-7. [Node Metadata](#node-metadata)  
-8. [OWL Properties](#owl-properties)   
+7. [Node Metadata](#node-metadata)    
 
 <br><br>
 
@@ -184,8 +183,8 @@ _Outputs:_ There are no approach-specific output files generated.
 
 ```python
 {
-  'R-HSA-168277'  : ['http://purl.obolibrary.org/obo/PW_0001054',         'http://purl.obolibrary.org/obo/GO_0046730'],
-  'R-HSA-9026286' : ['http://purl.obolibrary.org/obo/PW_000000001',         'http://purl.obolibrary.org/obo/GO_0019372'],
+  'R-HSA-168277'  : ['http://purl.obolibrary.org/obo/PW_0001054', 'http://purl.obolibrary.org/obo/GO_0046730'],
+  'R-HSA-9026286' : ['http://purl.obolibrary.org/obo/PW_000000001', 'http://purl.obolibrary.org/obo/GO_0019372'],
   '100129357'     : ['SO_0000043'],
   '100129358'     : ['SO_0000336'],
 }                  
@@ -287,17 +286,6 @@ The metadata will be used to create the following edges in the knowledge graph:
 - **Label** ➞ node `rdfs:label`  
 - **Description** ➞ node `obo:IAO_0000115` description 
 - **Synonyms** ➞ node `oboInOwl:hasExactSynonym` synonym 
-
-<br><br>  
-
-***
-
-### OWL Properties 
-*** 
-**GitHub Repository Location:** [`resources/owl_decoding`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/owl_decoding/README.md)  
-
-**Purpose:** The PheKnowLator program includes functionality to remove OWL semantics from a knowledge graph using an updated implementation of [`OWL-NETS`](http://tiffanycallahan.com/owl-nets/) ([new implementation](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)). If the user chooses to run `OWL-NETS`, then they will need to provide a list of all `owl:ObjectProperty` types they would like to be included. An example list can be found [here](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1).
-
 
 <br>
   
