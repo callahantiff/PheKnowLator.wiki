@@ -11,6 +11,10 @@
 
 **Required Input Data:** [`OWL_NETS_Property_Types.txt`](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1)
 
+#### Table of Contents  
+* [Overview](#overview)  
+* [Running OWL-NETS](#running-owl-nets-outside-of-pheknowlator)  
+
 <br>
 
 ***  
@@ -180,5 +184,28 @@ To determine `owl:ObjectProperties` in decoded `owl:intersectionOf` or `owl:unio
   - A Hash Map Storing Transformation:  
     - Deleted Classes: `{negation: {class_uri: {triples}}, complementOf: {class_uri: {triples}}, oneOf: {class_uri: {triples}}}`
     - Converted Constructors: `{original class: decoded triple list}`  
+
+<br>
+
+***
+
+## Running OWL-NETS Outside of PheKnowLator
+
+To run `OWL-NETS` on a graph or ontology without running `pkt_kg` you need to provide: (1) fork or clone the `PheKnowLator` GitHub repository; (2) provide an RDFLib `Graph()` object or filepath to the object you want to transform; (3) provide a path to where the output should be written; and (4) provide a filename (i.e. `owl_nets_output`). From the `PheKnowLator` directory run the following code:
+
+```python
+from rdflib import Graph
+from pkt_kg.owlnets import OwlNets
+
+# load ontology
+hp_graph = Graph().parse('path/to/file/hp.owl')
+
+# instantiate class
+owl_nets = OwlNets(graph=hp_graph, write_location='resources/', filename='/hpo_test')
+
+# run the method
+owl_nets.run_owl_nets()
+```
+
 
 <br>
