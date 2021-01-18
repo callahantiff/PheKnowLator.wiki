@@ -1,17 +1,15 @@
 ***
-## OWL-NETS 2.0  
+# OWL-NETS 2.0  
 
 **Original Repository:** **[`OWL-NETS`](http://tiffanycallahan.com/owl-nets/)**  
 
-**Purpose:** OWL-NETS (NEtwork Transformation for Statistical learning) is a computational method that reversibly abstracts Web Ontology Language (OWL)-encoded biomedical knowledge into a more biologically meaningful network representation. OWL-NETS generates semantically rich knowledge graphs that contain heterogeneous nodes and edges and can be used for tasks which do not require OWL semantics.
+**Purpose:** OWL-NETS (NEtwork Transformation for Statistical learning) is a computational method that reversibly abstracts Web Ontology Language (OWL)-encoded biomedical knowledge into a more biologically meaningful network representation. OWL-NETS generates semantically rich knowledge graphs that contain heterogeneous nodes and edges and can be used for tasks that do not require OWL semantics.
 
-**`OWL-NETS 2.0`:** This wiki discusses an alternative and arguably more generalizable adaptation of the original project. This new version was developed as a fundamental component of the [PheKnowLator](https://github.com/callahantiff/PheKnowLator/wiki) project in order to decode OWL-encoded classes.
+**`OWL-NETS 2.0`:** This wiki discusses an alternative and arguably more generalizable adaptation of the original project. This new version was developed as a fundamental component of the [PheKnowLator](https://github.com/callahantiff/PheKnowLator/wiki) project to decode OWL-encoded classes.
 
 <br>
 
-**Required Input Data:** [`OWL_NETS_Property_Types.txt`](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1)
-
-#### Table of Contents  
+### Table of Contents  
 * [Overview](#overview)  
 * [Running OWL-NETS](#running-owl-nets-outside-of-pheknowlator)  
 
@@ -82,7 +80,7 @@ A typical knowledge graph is built using OWL and will usually contain classes th
 
 ```
 
-While each of the above components are needed to build a semantically rich knowledge graph, the majority of this information is not biologically or clinically meaningful. Thus, the goal of the current algorithm is to decode all OWL-encoded classes (like those shown above) into something more clinically or biologically meaningful. Each of these classes is decoded into the following:
+While each of the above components is needed to build a semantically rich knowledge graph, the majority of this information is not biologically or clinically meaningful. Thus, the goal of the current algorithm is to decode all OWL-encoded classes (like those shown above) into something more clinically or biologically meaningful. Each of these classes is decoded into the following:
 
 <br>
 
@@ -128,23 +126,43 @@ GO_0000785, rdfs:subClassOf, GO_0110165
 
 ***
 
-### Algorithm  
-The algorithm has two goals: (1) decode all OWL-encoded classes and (2) remove all triples that contain `subjects`, `predicates`, and/or `objects` that are needed to ensure OWL semantics, but are not biologically meaningful. Please note that the steps shown below are run on separate copies of the knowledge graph. The final knowledge graph will include triples with additional `owl:Property` types to those listed in Step 2. 
+## Algorithm  
+The algorithm has three goals, each of which is further explained below:  
+1. Decode all OWL-encoded classes;  
+2. Remove all triples that contain `subjects`, `predicates`, and/or `objects` that are needed to ensure OWL semantics, but are not biologically meaningful;  
+3. Purify the decoded knowledge graph to match an input [knowledge graph construction approach](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) (i.e. `subclass` or `instance`). 
 
 <br>
 
-**Step 1: Decode OWL-Encoded Classes:**   
-A high-level overview of the algorithm is provided in the snippet of pseudocode below. 
-
+### Step 1: Decode OWL-Encoded Classes
+***       
+A high-level overview of the algorithm is provided in the snippet of the pseudocode below. 
 
 <img src="https://user-images.githubusercontent.com/8030363/79798009-89f04c00-8315-11ea-8fd5-9b0d1167d063.png" width="450" height="600" />
 
-<br><br>
+<br>
 
-**Step 2: Remove Triples Containing OWL Semantics:**  
-- Map `OWL:Class` instances back to the original `OWL:Class`    
-- Remove all triples containing a subject or object of type `BNode` or `Literal` 
-- Keep triples containing any `owl:Property` listed in `resources/owl_decoding/`[`OWL_NETS_Property_Types.txt`](https://www.dropbox.com/s/yttdrr40awixulr/OWL_NETS_Property_Types.txt?dl=1)  
+### Step 2: Remove Triples Containing OWL Semantics   
+***   
+- Map `owl:Class` instances back to the original `owl:Class`    
+- Remove all triples that do not contain a subject or object of type `BNode` or `Literal` 
+- Keep triples containing any `owl:ObjectProperty` occurring with subject and objects that are `owl:Class` or `owl:NamedIndividual`  
+
+<br>
+
+### Step 3: Construction Approach Purification (*optional*)   
+***   
+Currently, the program is configured to output the results from `OWL-NETS` in two ways: (1) run the program as-is or (2) run the program as-is with an additional step to "purify" the output by ensuring that the resulting `OWL-NETS` graph is completely consistent with the specified [knowledge graph construction approach](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) (i.e. subclass or instance-based). The "purified" output will include `_SUBCLASS_purified_` or `_INSTANCE_purified_` in the file names.
+
+The procedure utilized to "purify" the graph is as follows:  
+- Subclass Construction Approach:  
+  - Find all triples containing `rdf:type` (`subj` `rdf:type` `obj`)  
+    - Replace `rdf:type` with `rdfs:subClassOf`    
+    - Make `subj` `rdfs:subClassOf` all ancestors of `obj`  
+- Instance Construction Approach:  
+  - Find all triples containing `rdfs:subClassOf` (`subj` `rdfs:subClassOf` `obj`)  
+    - Replace `rdfs:subClassOf` with `rdf:type`    
+    - Make `subj` `rdf:type` all ancestors of `obj`  
 
 <br><br>
 
@@ -181,9 +199,18 @@ To determine `owl:ObjectProperties` in decoded `owl:intersectionOf` or `owl:unio
 - _Output Data_: 
   - A [Networkx MultiDigraph](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html)   
   - An RDF graph containing all of the owl-encoded (Step 1) and triples containing OWL semantics (Step 2) serialized in `nt` format  
-  - A Hash Map Storing Transformation:  
-    - Deleted Classes: `{negation: {class_uri: {triples}}, complementOf: {class_uri: {triples}}, oneOf: {class_uri: {triples}}}`
-    - Converted Constructors: `{original class: decoded triple list}`  
+  - A Hash Map Storing Transformation information:  
+  ```python
+  {'owl_nets': {
+                 'decoded_classes': {},
+                 'complementOf': {},
+                 'cardinality': {},
+                 'negation': {},
+                 'misc': {}},
+   'disjointWith': {},
+   'filtered_triples': set(),
+   '<<knowledge construction approach>>_approach_purified': set()}
+  ```
 
 <br>
 
@@ -191,7 +218,7 @@ To determine `owl:ObjectProperties` in decoded `owl:intersectionOf` or `owl:unio
 
 ## Running OWL-NETS Outside of PheKnowLator
 
-To run `OWL-NETS` on a graph or ontology without running `pkt_kg` you need to provide: (1) fork or clone the `PheKnowLator` GitHub repository; (2) provide an RDFLib `Graph()` object or filepath to the object you want to transform; (3) provide a path to where the output should be written; and (4) provide a filename (i.e. `owl_nets_output`). From the `PheKnowLator` directory run the following code:
+To run `OWL-NETS` on a graph or ontology without running `pkt_kg` you need to provide: (1) fork or clone the `PheKnowLator` GitHub repository; (2) provide an RDFLib `Graph()` object or file path to the object you want to transform; (3) provide a path to where the output should be written; and (4) provide a filename (i.e. `owl_nets_output`). From the `PheKnowLator` directory run the following code:
 
 ```python
 from rdflib import Graph
