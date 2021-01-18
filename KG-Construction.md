@@ -41,7 +41,7 @@ Build Type | Description | Use Cases
 **STEP 1: Prepare Input Dependency Documents**  
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)    
 
-The current system uses three documents as instructions for building the knowledge graph. For detailed information  on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
+The current system uses three documents as instructions for building the knowledge graph. For detailed information on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
 
 <br>
 
@@ -51,7 +51,7 @@ _Ontology Data_
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)  
 **Jupyter Notebook:** [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb)     
    
-All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all secondary ontologies imported by the primary ontology are also downloaded and merged together.
+All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all secondary ontologies imported by the primary ontology are also downloaded and merged.
 
 _Linked Open Data_       
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#edge-data)   
@@ -72,37 +72,34 @@ Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#construction-approach)  
 **Data:** [`subclass_construction_map.pkl`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md)  
 
-New edges can be added to the knowledge graph using two different approaches: (1) `Instance-based` - Asserting a new relation between an individual data point and an instance of an ontology class; (2) `Subclass-based` - Asserting a new relation between the subclass of the ontology class and an individual of type `owl:Class`. 
+New edges can be added to the knowledge graph using two different approaches: (1) `Instance-based` - Asserting a new relation between an individual data point and an instance of an ontology class; (2) `Subclass-based` - Asserting a new relation between the subclass of the ontology class and an individual of type `owl:Class`. Please see the README ([`resources/construction_approach/README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md)) for specific details regarding this method.
 
 
 _Instance-based_  
-Data that is not part of an existing ontology is connected to an existing ontology class by creating an instance of an existing ontology class via `rdf:Type` and then connecting the data to that instance of the ontology class. A table is provided below showing the different triples that are added as function of edge type (i.e. `class`-`class` vs. `class`-`instance` vs. `instance`-`instance`) and relation strategy (i.e. relations only or relations + inverse relations). 
+Data that is not part of an existing ontology is connected to an existing ontology class by creating an instance of an existing ontology class via `rdf:Type` and then connecting the data to that instance of the ontology class. 
 
-Edge Type | Relations | Needed Triples  
-:--: | :--: | :--  
-Class-Class | Relations Only | **`GO_1234567`, `REL`, `DOID_1234567`**<br><br>`UUID1`, `rdf:type`, `GO_1234567`<br>`UUID1`, `rdf:type`, `owl:NamedIndividual`<br>`UUID2`, `rdf:type`, `DOID_1234567`<br>`UUID2`, `rdf:type`, `owl:NamedIndividual`<br>`UUID1`, `REL`, `UUID2`
-Class-Class | Relations + Inverse Relations | **`GO_1234567`, `REL`, `DOID_1234567`<br>`DOID_1234567`, `INV_REL`, `GO_1234567`**<br><br>`UUID1`, `rdf:type`, `GO_1234567`<br>`UUID1`, `rdf:type`, `owl:NamedIndividual`<br>`UUID2`, `rdf:type`, `DOID_1234567`<br>`UUID2`, `rdf:type`, `owl:NamedIndividual`<br>`UUID1`, `REL`, `UUID2`<br>`UUID2`, `INV_REL`, `UUID1`
-Class-Instance | Relations Only | **`GO_1234567`, `REL`, `HGNC_1234567`**<br><br>`UUID`, `rdf:type`, `GO_1234567`<br>`UUID`, `rdf:type`, `owl:NamedIndividual`<br>`HGNC_1234567`, `rdf:type`, `subclass_dict[HGNC_1234567]`<br>`HGNC_1234567`, `rdf:type`, `owl:NamedIndividual`<br>`UUID`, `REL`, `HGNC_1234567`
-Class-Instance | Relations + Inverse Relations | **`GO_1234567`, `REL`, `HGNC_1234567`<br>`HGNC_1234567`, `INV_REL`, `GO_1234567`**<br><br>`UUID`, `rdf:type`, `GO_1234567`<br>`UUID`, `rdf:type`, `owl:NamedIndividual`<br>`HGNC_1234567`, `rdf:type`, `subclass_dict[HGNC_1234567]`<br>`HGNC_1234567`, `rdf:type`, `owl:NamedIndividual`<br>`UUID`, `REL`, `HGNC_1234567`<br>`HGNC_1234567`, `INV_REL`, `UUID`
-Instance-Instance | Relations Only | **`HGNC_1234567`, `REL`, `HGNC_7654321`**<br><br>`HGNC_1234567`, `rdf:type`,`subclass_dict[HGNC_1234567]`<br>`HGNC_1234567`, `rdf:type`, `owl:NamedIndividual`<br>`HGNC_7654321`, `rdf:type`,`subclass_dict[HGNC_7654321]`<br>`HGNC_7654321`, `rdf:type`, `owl:NamedIndividual`<br>`HGNC_1234567`, `REL`, `HGNC_7654321`
-Instance-Instance | Relations + Inverse Relations | **`HGNC_1234567`, `REL`, `HGNC_7654321`<br>`HGNC_7654321`, `INV_REL`, `HGNC_1234567`**<br><br>`HGNC_1234567`, `rdf:type`, `subclass_dict[HGNC_1234567]`<br>`HGNC_1234567`, `rdf:type`, `owl:NamedIndividual`<br>`HGNC_7654321`, `rdf:type`, `subclass_dict[HGNC_7654321]`<br>`HGNC_7654321`, `rdf:type`, `owl:NamedIndividual`<br>`HGNC_1234567`, `REL`, `HGNC_7654321`<br>`HGNC_7654321`, `INV_REL`, `HGNC_1234567`
+EXAMPLE: Adding the edge: Morphine ➞ `isSubstanceThatTreats` ➞ Migraine
 
-*Note.* When a `UUDID` is used in the instance-based builds it is created as a md5 hash of the original `owl:Class` and added to the `pkt` namespace (i.e. `https://github.com/callahantiff/PheKnowLator/pkt/`).
+Would require adding:
+- `isSubstanceThatTreats`(Morphine, `x1`)
+- `Type`(`x1`, Migraine)
+
+In this example, Morphine is a non-ontology data node and Migraine is an HPO ontology term. 
 
 
 <br>
 
 _Subclass-based_  
-Data that is not part of an existing ontology is connected to an existing ontology class via `rdfs:subClassOf`. This method allows the newly added data to have `rdf:type` `owl:Class`. A table is provided below showing the different triples that are added as function of edge type (i.e. `class`-`class` vs. `class`-`instance` vs. `instance`-`instance`) and relation strategy (i.e. relations only or relations + inverse relations).  
+Data that is not part of an existing ontology is connected to an existing ontology class via `rdfs:subClassOf`. This method allows the newly added data to have `rdf:type` `owl:Class`. 
 
-Edge Type | Relations | Needed Triples  
-:--: | :--: | :--  
-Class-Class | Relations Only | **`GO_1234567`, `REL`, `DOID_1234567`**<br><br>`GO_1234567`, `rdfs:subClassOf`, `UUID`<br>`UUID`, `rdf:type`, `owl:Restriction`<br>`UUID`, `owl:someValuesFrom`, `DOID_1234567`<br>`UUID`, `owl:onProperty`, `REL`  
-Class-Class | Relations + Inverse Relations | **`GO_1234567`, `REL`, `DOID_1234567`<br>`DOID_1234567`, `INV_REL`, `GO_1234567`**<br><br>`GO_1234567`,`rdfs:subClassOf`,`UUID1`<br>`UUID1`, `rdf:type`, `owl:Restriction`<br>`UUID1`, `owl:someValuesFrom`,`DOID_1234567`<br>`UUID1`, `owl:onProperty`, `REL`<br>`DOID_1234567`, `rdfs:subClassOf`, `UUID2`<br>`UUID2`, `rdf:type`, `owl:Restriction`<br>`UUID2`, `owl:someValuesFrom`, `GO_1234567`<br>`UUID2`, `owl:onProperty`, `INV_REL`
-Class-Instance | Relations Only | **`GO_1234567`, `REL`, `HGNC_1234567`**<br><br>`HGNC_1234567`, `rdfs:subClassOf`, `subclass_dict[HGNC_1234567]`<br>`HGNC_1234567`, `rdf:type`, `owl:Class`<br>`GO_12334567`, `rdfs:subClassOf`, `UUID`<br>`UUID`, `rdf:type`, `owl:Restriction`<br>`UUID`, `owl:someValuesFrom`, `HGNC_1234567`<br>`UUID`, `owl:onProperty`, `REL`
-Class-Instance | Relations + Inverse Relations | **`GO_1234567`, `REL`, `HGNC_1234567`<br>`HGNC_1234567`, `INV_REL`, `GO_1234567`**<br><br>`HGNC_1234567`, `rdfs:subClassOf`, `subclass_dict[HGNC_1234567]`<br>`HGNC_1234567`, `rdf:type`, `owl:Class`<br>`GO_12334567`, `rdfs:subClassOf`, `UUID1`<br>`UUID1`, `rdf:type`, `owl:Restriction`<br>`UUID1`, `owl:someValuesFrom`, `HGNC_1234567`<br>`UUID1`, `owl:onProperty`, `REL`<br>`HGNC_1234567`, `rdfs:subClassOf`, `UUID2`<br>`UUID2`, `rdf:type`, `owl:Restriction`<br>`UUID2`, `owl:someValuesFrom`, `GO_12334567`<br>`UUID2`, `owl:onProperty`, `INV_REL`
-Instance-Instance | Relations Only | **`HGNC_1234567`, `REL`, `HGNC_7654321`**<br><br>`HGNC_1234567`, `rdfs:subClassOf`, `subclass_dict[HGNC_1234567]`<br>`HGNC_1234567`, `rdf:type`, `owl:Class`<br>`HGNC_7654321`, `rdfs:subClassOf`, `subclass_dict[HGNC_7654321]`<br>`HGNC_7654321`, `rdf:type`, `owl:Class`<br>`HGNC_1234567`, `rdfs:subClassOf`, `UUID`<br>`UUID`, `rdf:type`, `owl:Restriction`<br>`UUID`, `owl:someValuesFrom`, `HGNC_7654321`<br>`UUID`, `owl:onProperty`, `REL`
-Instance-Instance | Relations + Inverse Relations | **`HGNC_1234567`, `REL`, `HGNC_7654321`<br>`HGNC_7654321`, `INV_REL`, `HGNC_1234567`**<br><br>`HGNC_1234567`, `rdfs:subClassOf`, `subclass_dict[HGNC_1234567]`<br>`HGNC_1234567`, `rdf:type`, `owl:Class`<br>`HGNC_7654321`, `rdfs:subClassOf`, `subclass_dict[HGNC_7654321]`<br>`HGNC_7654321`, `rdf:type`, `owl:Class`<br>`HGNC_1234567`, `rdfs:subClassOf`, `UUID1`<br>`UUID1`, `rdf:type`, `owl:Restriction`<br>`UUID1`, `owl:someValuesFrom`, `HGNC_7654321`<br>`UUID1`, `owl:onProperty`, `REL`<br>`HGNC_7654321`, `rdfs:subClassOf`, `UUID2`<br>`UUID2`, `rdf:type`, `owl:Restriction`<br>`UUID2`, `owl:someValuesFrom`, `HGNC_1234567`<br>`UUID2`, `owl:onProperty`, `INV_REL`
+EXAMPLE: Adding the edge: TGFB1 ➞ `participatesIn` ➞ Influenza Virus Induced Apoptosis
+
+Would require adding:
+- `participatesIn`(TGFB1, Influenza Virus Induced Apoptosis)
+- `subClassOf`(Influenza Virus Induced Apoptosis, Influenza A pathway)   
+- `Type`(Influenza Virus Induced Apoptosis, `owl:Class`)  
+
+Where TGFB1 is a PR ontology term and Influenza Virus Induced Apoptosis is a non-ontology data node. In this example, Influenza A pathway is an existing ontology class.  
 
 <br>
 
@@ -123,7 +120,7 @@ _Node Metadata_
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#mapping-and-filtering-data)    
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)    
 
-Prior to building a knowledge graph, one may need to prepare files needed to create mappings between identifiers and/or to filter input edge data sources. The Jupyter Notebook referenced above provides several detailed examples for how these data were created for the knowledge graphs available for the **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)** build. 
+Before building a knowledge graph, one may need to prepare files needed to create mappings between identifiers and/or to filter input edge data sources. The Jupyter Notebook referenced above provides several detailed examples of how these data were created for the knowledge graphs available for the **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)** build. 
 
 The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms).
 
@@ -150,7 +147,7 @@ _Knowledge Graphs_
 Three different types of files are included in the table below:  
 - <u>Knowledge Graphs</u>: The knowledge graph can be downloaded in two different formats:    
   - [`RDFLib Graph`](https://rdflib.readthedocs.io/) serialized and saved as `.owl` file
-  - [`Networkx MultiDiGraph`](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html) saved as an `.gpickle` file
+  - [`Networkx MultiDiGraph`](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html) saved as a `.gpickle` file
 
 _Edge Lists_  
 Three different types of files are included for each knowledge graph:
