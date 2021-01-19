@@ -128,9 +128,9 @@ GO_0000785, rdfs:subClassOf, GO_0110165
 
 ## Algorithm  
 The algorithm has three goals, each of which is further explained below:  
-1. Decode all OWL-encoded classes;  
-2. Remove all triples that contain `subjects`, `predicates`, and/or `objects` that are needed to ensure OWL semantics, but are not biologically meaningful;  
-3. Purify the decoded knowledge graph to match an input [knowledge graph construction approach](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) (i.e. `subclass` or `instance`). 
+1. Decode all OWL-encoded classes  
+2. Remove all triples that contain `subjects`, `predicates`, and/or `objects` that are needed to ensure OWL semantics, but are not biologically meaningful  
+3. Purify the decoded knowledge graph to match an input [knowledge graph construction approach](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) (i.e. `subclass` or `instance`) 
 
 <br>
 
