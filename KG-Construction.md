@@ -41,7 +41,7 @@ Build Type | Description | Use Cases
 **STEP 1: Prepare Input Dependency Documents**  
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)    
 
-The current system uses three documents as instructions for building the knowledge graph. For detailed information on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page.  
+The current system uses three documents as instructions for building the knowledge graph. For detailed information on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page. The primary dependency document is [`resource_info.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/resource_info.txt).  
 
 <br>
 
@@ -51,13 +51,13 @@ _Ontology Data_
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)  
 **Jupyter Notebook:** [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb)     
    
-All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltools)** command line tool is used to download all ontologies. This tool is useful because it ensures that all secondary ontologies imported by the primary ontology are also downloaded and merged.
+All ontology data sources listed in [`ontology_source_list.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltools)** command-line tool is used to download all ontologies. This tool is useful because it ensures that all secondary ontologies imported by the primary ontology are also downloaded and merged.
 
 _Linked Open Data_       
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#edge-data)   
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)     
  
-All non-ontology data sources listed in the [`edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/edge_source_list.txt) file will be automatically downloaded and pre-processed. 
+All non-ontology data sources listed in the [`edge_source_list.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/edge_source_list.txt) file will be automatically downloaded and pre-processed. 
 
 <br>
 
@@ -70,7 +70,7 @@ Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/
 ***  
 **STEP 4: Build Edge Lists from Non-Ontology Data**     
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#construction-approach)  
-**Data:** [`subclass_construction_map.pkl`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md)  
+**Data:** [`subclass_construction_map.pkl`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/subclass_construction_map.pkl)  
 
 New edges can be added to the knowledge graph using two different approaches: (1) `Instance-based` - Asserting a new relation between an individual data point and an instance of an ontology class; (2) `Subclass-based` - Asserting a new relation between the subclass of the ontology class and an individual of type `owl:Class`. Please see the README ([`resources/construction_approach/README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md)) for specific details regarding this method.
 
@@ -84,8 +84,18 @@ Would require adding:
 - `isSubstanceThatTreats`(Morphine, `x1`)
 - `Type`(`x1`, Migraine)
 
-In this example, Morphine is a non-ontology data node and Migraine is an HPO ontology term. 
+In this example, Morphine is a non-ontology data node and Migraine is a Human Phenotype Ontology term. This would result in the following triples, assuming that both Morphine and Migraine are existing ontology concepts:  
 
+```
+UUID1 = MD5(`Morphine` + `isSubstanceThatTreats` + `Migraine`)
+UUID2 = MD5(`Morphine` + `isSubstanceThatTreats` + `Migraine` + 'owl:Restriction')
+
+UUID1, rdfs:subClassOf, Morphine
+UUID1,rdfs:subClassOf, UUID2
+UUID2, rdf:type, owl:Restriction
+UUID2, owl:someValuesFrom, Migraine
+UUID2, owl:onProperty, isSubstanceThatTreats
+``` 
 
 <br>
 
@@ -99,12 +109,27 @@ Would require adding:
 - `subClassOf`(Influenza Virus Induced Apoptosis, Influenza A pathway)   
 - `Type`(Influenza Virus Induced Apoptosis, `owl:Class`)  
 
-Where TGFB1 is a PR ontology term and Influenza Virus Induced Apoptosis is a non-ontology data node. In this example, Influenza A pathway is an existing ontology class.  
+Where TGFB1 is a Protein Ontology term and Influenza Virus Induced Apoptosis is a non-ontology data node from Reactome. In this example, Influenza A pathway is an existing Pathway Ontology class. This would result in the following triples, assuming that TGFB1 is an existing ontology concept:  
+
+```
+UUID1 = MD5(`TGFB1` + `participatesIn` + `Influenza Virus Induced Apoptosis` + "subject")
+UUID2 = MD5(`TGFB1` + `participatesIn` + `Influenza Virus Induced Apoptosis` + "object")
+
+UUID1, rdf:type, TGFB1
+UUID1, rdf:type, owl:NamedIndividual
+
+Influenza Virus Induced Apoptosis, rdfs:subClassOf, Influenza A pathway
+Influenza Virus Induced Apoptosis, rdf:type, owl:Class
+UUID2, rdf:type, Influenza Virus Induced Apoptosis
+UUID2, rdf:type, owl:NamedIndividual
+
+UUID1, participatesIn, UUID2
+```  
 
 <br>
 
 ***  
-**STEP 5: Handling Knowledge Graph Relations and Node Metadata**   
+**STEP 5: Handling Knowledge Graph Relations and Entity Metadata**   
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)   
 
 _Relations_   
@@ -116,20 +141,28 @@ PheKnowLator can be built using a single set of provided relations with or witho
 
 <br>
 
-_Node Metadata_   
+_Entity Metadata_   
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#mapping-and-filtering-data)    
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)    
 
 Before building a knowledge graph, one may need to prepare files needed to create mappings between identifiers and/or to filter input edge data sources. The Jupyter Notebook referenced above provides several detailed examples of how these data were created for the knowledge graphs available for the **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)** build. 
 
-The knowledge graph can be built with or without the inclusion of instance node metadata (i.e. labels, descriptions or definitions, and synonyms).
+The knowledge graph can be built with or without the inclusion of instance entity metadata (i.e. labels, descriptions or definitions, and synonyms).
 
-| **Metadata Type** | **Definition** | **Metadata**  | 
-| :---: | :--- | :--- | 
-| ID | Node identifiers for instance data sources | `5620` |
-| Label | The primary label or name for the node | `LANCL2` |       
-| Description | A definition or other useful details about the node | `Lanc Like 2` is a `protein-coding` gene that is located on chromosome `7` (map_location: `7p11.2`) |        
-| Synonym | Alternative terms used for a node | `GPR69B`, `TASP`, `lanC-like protein 2`, `G protein-coupled receptor 69B`, `LanC (bacterial lantibiotic synthetase component C)-like 2`, `LanC lantibiotic synthetase component C-like 2`, `testis-specific adriamycin sensitivity protein` |  
+```python
+{
+    'nodes': {
+        'http://www.ncbi.nlm.nih.gov/gene/1': {
+            'Label': 'A1BG',
+            'Description': "A1BG has locus group protein-coding' and is located on chromosome 19 (19q13.43).",
+            'Synonym': 'HYST2477alpha-1B-glycoprotein|HEL-S-163pA|ABG|A1B|GAB'} ... },
+    'relations': {
+        'http://purl.obolibrary.org/obo/RO_0002533': {
+            'Label': 'sequence atomic unit',
+            'Description': 'Any individual unit of a collection of like units arranged in a linear order',
+            'Synonym': 'None'} ... }
+} 
+```
 
 <br>
 
@@ -143,24 +176,30 @@ The knowledge graph can be built with or without the inclusion of edges that con
 
 ***  
 **STEP 7: Generate Edge Lists and Metadata**   
-_Knowledge Graphs_  
-Three different types of files are included in the table below:  
-- <u>Knowledge Graphs</u>: The knowledge graph can be downloaded in two different formats:    
+We provide several different types of output, each of which is described briefly below.
+
+_KNOWLEDGE GRAH DATA_  
+- <u>Knowledge Graphs</u>: The knowledge graph can be downloaded in several different formats:    
   - [`RDFLib Graph`](https://rdflib.readthedocs.io/) serialized and saved as `.owl` file
-  - [`Networkx MultiDiGraph`](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html) saved as a `.gpickle` file
+  - [`Networkx MultiDiGraph`](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html) saved as an `.gpickle` file.  Note that this representation includes keys for nodes and edges (node: `key` = URI; edge: `predicate_key` = MD5 hash of triple `"s_uri" + "p_uri" + "o_uri"`). Each edge also has a default weight of `0.0`.   
+- <u> OWL-NETS Results</u>: A pickled (`.pickle`) nested dictionary where each outer key is an `anonymous node` and the two inner keys contain: (1) a dictionary of `owl-encoded` triples and (2) a set of `owl-decoded` triples.   
 
-_Edge Lists_  
-Three different types of files are included for each knowledge graph:
--  <u>Integer Labels</u>: a tab-delimited .txt file containing three columns, one for each part of a triple (i.e. subject, predicate, object). The subject, predicate, and object identifiers have been mapped to integers.
--  <u>Identifier Labels</u>: a tab-delimited .txt file containing three columns, one for each part of a triple (i.e. subject, predicate, object). Both the subject and object identifiers have not been mapped to integers.
--  <u>Identifier-Integer Map</u>: a .json file containing a dictionary where the keys are node identifiers and the values are integers.  
+_EDGE LIST DATA_  
+Three different types of files are included in the table below:  
+- <u>Integer Labels</u>: a tab-delimited `.txt` file containing three columns, one for each part of a triple (i.e. subject, predicate, object). The subject, predicate, and object identifiers have been mapped to integers.  
+- <u>Identifier Labels</u>: a tab-delimited `.txt` file containing three columns, one for each part of a triple (i.e. subject, predicate, object). Both the subject and object identifiers have not been mapped to integers.  
+- <u>Identifier-Integer Map</u>: a `.json` file containing a dictionary where the keys are node identifiers and the values are integers.
 
-_Metadata_  
-A tab-delimited .txt file that contains the following columns:
-- node_id (e.g. "GO_0048252")
-- label (e.g. "lauric acid metabolic process")
-- description/definition (e.g. "The chemical reactions and pathways involving lauric acid, a fatty acid with the formula CH3(CH2)10COOH. Derived from vegetable sources.")
-- synonym (e.g. "lauric acid metabolism|n-dodecanoic acid metabolic process|n-dodecanoic acid metabolism")
+_ENTITY METADATA_  
+Each file is a tab-delimited `.txt` file that contains the following columns:  
+- `entity_type` (e.g. "NODES", "RELATIONS", or "NA" if not a `owl:Class`. `owl:NamedIndividual`, `owl:ObjectProperty`, or `owl:AnnotationProperty`)  
+- `integer_id` (e.g. 1 - the integer used to represent this URI in the Edge List output)  
+- `entity_uri` (e.g. "GO_0048252")  
+- `label` (e.g. "lauric acid metabolic process")  
+- `description/definition` (e.g. "The chemical reactions and pathways involving lauric acid, a fatty acid with the formula CH3(CH2)10COOH. Derived from vegetable sources.")  
+- `synonym` (e.g. "lauric acid metabolism|n-dodecanoic acid metabolic process|n-dodecanoic acid metabolism")
+
+*NOTE.* For knowledge graphs that do not employ OWL decoding, there will be entries with values of `NA` for `entity_type`. This is expected for these types of builds; a value of `NA` is used for all nodes and relations that are not an `owl:Class`, `owl:NamedIndividual`, or `owl:ObjectProperty`.
 
 ***
 
