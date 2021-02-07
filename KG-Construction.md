@@ -87,8 +87,8 @@ Would require adding:
 In this example, `Morphine` is an ontology data node from [ChEBI](https://www.ebi.ac.uk/chebi) and `Migraine` is a [Human Phenotype Ontology](https://hpo.jax.org/) term. This would result in the following triples, assuming that both `Morphine` and `Migraine` are existing ontology concepts:  
 
 ```
-UUID1 = MD5(Morphine` + isSubstanceThatTreats + Migraine + "subject")
-UUID2 = MD5(Morphine` + isSubstanceThatTreats + Migraine + "object")
+UUID1 = MD5(Morphine + isSubstanceThatTreats + Migraine + "subject")
+UUID2 = MD5(Morphine + isSubstanceThatTreats + Migraine + "object")
 
 UUID1, rdf:type, Morphine
 UUID1, rdf:type, owl:NamedIndividual
