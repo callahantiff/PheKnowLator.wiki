@@ -12,28 +12,22 @@ Used extensively in life sciences research, the Semantic Web was created to reso
 <br>
 
 ***
-### Project Lead
-<img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/86946694-fd7d4a80-c107-11ea-81d0-ba7b8dd5f7cd.png"> |
-:--: |
-[Tiffany Callahan](https://github.com/callahantiff) 🖥️  |
 
-
-### 👩🏽‍💻👩‍🔬👨🏽‍⚕️ Collaborators   
+### 👩🏽‍💻👩‍🔬👨🏽‍⚕️ Project Team   
 
 **Translational Research Informatics Team** 
 
-<img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548083-49d01c80-2966-11ea-9659-a8e8e75ff43d.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548070-0ecde900-2966-11ea-8d5d-3ab1ea3539a3.png"> | <img width="185" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548075-26a56d00-2966-11ea-8984-5008b9d69261.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548091-76843400-2966-11ea-9c44-5b0787f91c26.png">  
-:--: | :--: | :--: | :--:  
-[Bill Baumgartner](https://github.com/bill-baumgartner) 🖥️ | [Ignacio Tripodi](https://github.com/ignaciot) 🖥️ |   [Adrianne L. Stefanski](https://github.com/stefanskial) 🔬 | [Jordan Wyrwa](https://github.com/jwyrwa) ⚕️    
+<img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/86946694-fd7d4a80-c107-11ea-81d0-ba7b8dd5f7cd.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548083-49d01c80-2966-11ea-9659-a8e8e75ff43d.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548070-0ecde900-2966-11ea-8d5d-3ab1ea3539a3.png"> | <img width="185" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548075-26a56d00-2966-11ea-8984-5008b9d69261.png"> | <img width="190" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548091-76843400-2966-11ea-9c44-5b0787f91c26.png">  
+:--: |:--: | :--: | :--: | :--:  
+[Tiffany Callahan](https://github.com/callahantiff) 🖥️ <br>**Project Lead**<br> | [Bill Baumgartner](https://github.com/bill-baumgartner) 🖥️ | [Ignacio Tripodi](https://github.com/ignaciot) 🖥️ | [Adrianne L. Stefanski](https://github.com/stefanskial) 🔬 | [Jordan Wyrwa](https://github.com/jwyrwa) ⚕️    
 
-<!--
+<br>
+
 **Research Mentors**   
-
-<img width="150" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548092-856ae680-2966-11ea-9176-42256afbad51.png"> | <img width="160" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548103-a59aa580-2966-11ea-815b-c87dd6f28924.png"> | <img width="160" alt="Screen Shot 2019-12-28 at 11 16 56" src="https://user-images.githubusercontent.com/8030363/71548105-b0553a80-2966-11ea-95c5-b062588af06a.png"> 
-:--: | :--: | :--:  
-[Larry Hunter](https://github.com/LEHunter) | [Michael Kahn](https://github.com/mgkahn) | [Tell Bennett](https://github.com/tdbennett)  
-
--->   
+- [Larry Hunter](https://medschool.cuanschutz.edu/pharmacology/faculty/primary-faculty/lawrence-hunter-phd)  
+- [Robert Hoehndorf](https://www.kaust.edu.sa/en/study/faculty/robert-hoehndorf)  
+- [Chris Mungall](http://berkeleybop.org/people/chris-mungall/)  
+- [Nico Matentzoglu](https://uk.linkedin.com/in/nmatentzoglu)  
 
 <br>
 
