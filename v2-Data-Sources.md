@@ -9,8 +9,8 @@
 **Data Access:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
 
 **Dependencies:**  
-- [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) documents the creation of all generated data
-- [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb) documents all ontology cleaning and preprocessing 
+- [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb) documents the creation of all generated data
+- [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Ontology_Cleaning.ipynb) documents all ontology cleaning and preprocessing 
 
 **Rationale:** The goal of this build was to create a knowledge graph that represented human disease mechanisms and included the central dogma. The data sources utilized in this release include many of the sources used in the initial release, as well as some new data made available by the [Comparative Toxicogenomics Database](https://ctdbase.org/) and experimental data from the [Human Protein Atlas](https://www.proteinatlas.org/). 
 
@@ -22,7 +22,6 @@
 ***  
 
 ## ONTOLOGIES   
-**Download Date:** `December 2020`-`February 2021`
 
 *** 
 
@@ -32,7 +31,6 @@
 
 ## Cell Ontology 
   
-**Release:** `2020-Sept-16` - **[`ontology download`](http://purl.obolibrary.org/obo/cl.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/obophenotype/cell-ontology)**   
 **Citation:**  
 > Bard J, Rhee SY, Ashburner M. [An ontology for cell types](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-2-r21). Genome Biology. 2005;6(2):R21 
@@ -53,7 +51,6 @@
 
 ## Cell Line Ontology 
   
-**Release:** `2019-Feb-10` - **[`ontology download`](http://purl.obolibrary.org/obo/clo.owl)**   
 **Homepage:** **[`http://www.clo-ontology.org/`](http://www.clo-ontology.org/)**   
 **Citation:**  
 > Sarntivijai S, Lin Y, Xiang Z, Meehan TF, Diehl AD, Vempati UD, Schürer SC, Pang C, Malone J, Parkinson H, Liu Y. [CLO: the cell line ontology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387853/). Journal of Biomedical Semantics. 2014;5(1):37 
@@ -72,7 +69,6 @@
 
 ## ChEBI Ontology - Lite  
   
-**Release:** `2020-Nov-27` - **[`ontology download`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl)**   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
@@ -87,7 +83,6 @@
    
 ## Gene Ontology    
 
-**Release:** `2020-Nov-18` - **[`ontology download`](http://purl.obolibrary.org/obo/go.owl)**   
 **Homepage:** **[`http://geneontology.org/`](http://geneontology.org/)**  
 **Citations:**   
 > Ashburner M, Ball CA, Blake JA, Botstein D, Butler H, Cherry JM, Davis AP, Dolinski K, Dwight SS, Eppig JT, Harris MA. [Gene ontology: tool for the unification of biology](https://www.nature.com/articles/ng0500_25). Nature Genetics. 2000;25(1):25
@@ -110,7 +105,6 @@
 
 ## Human Phenotype Ontology  
          
-**Release:** `2020-Oct-12` - **[`ontology download`](http://purl.obolibrary.org/obo/hp.owl)**   
 **Homepage:** **[`https://hpo.jax.org/`](https://hpo.jax.org/)**  
 **Citation:**  
 > Köhler S, Carmody L, Vasilevsky N, Jacobsen JO, Danis D, Gourdine JP, Gargano M, Harris NL, Matentzoglu N, McMurry JA, Osumi-Sutherland D. [Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources](https://academic.oup.com/nar/article-abstract/47/D1/D1018/5198478). Nucleic Acids Research. 2018;47(D1):D1018-27
@@ -131,7 +125,6 @@
 
 ## Mondo Disease Ontology
        
-**Release:** `2020-Nov-06` - **[`ontology download`](http://purl.obolibrary.org/obo/mondo.owl)**   
 **Homepage:** **[`https://mondo.monarchinitiative.org/`](https://mondo.monarchinitiative.org/)**  
 **Citation:**  
 > Mungall CJ, McMurry JA, Köhler S, Balhoff JP, Borromeo C, Brush M, Carbon S, Conlin T, Dunn N, Engelstad M, Foster E. [The Monarch Initiative: an integrative data and analytic platform connecting phenotypes to genotypes across species](https://academic.oup.com/nar/article-abstract/45/D1/D712/2605791). Nucleic Acids Research. 2017;45(D1):D712-22  
@@ -153,7 +146,6 @@
 
 ## Pathway Ontology 
 
-**Release:** `2019-Oct-18` - **[`ontology download`](http://purl.obolibrary.org/obo/pw.owl)**   
 **Homepage:** **[`rgd.mcw.edu`](https://rgd.mcw.edu/wg/home/pathway2/)**  
 **Citation:**  
 > Petri V, Jayaraman P, Tutaj M, Hayman GT, Smith JR, De Pons J, Laulederkind SJ, Lowry TF, Nigam R, Wang SJ, Shimoyama M. [The pathway ontology–updates and applications](https://www.ncbi.nlm.nih.gov/pubmed/24499703). Journal of Biomedical Semantics. 2014;5(1):7.
@@ -175,7 +167,6 @@
 
 ## Protein Ontology 
 
-**Release:** `2020-Aug-18` - **[`ontology download`](http://purl.obolibrary.org/obo/pr.owl)**   
 **Homepage:** **[`https://proconsortium.org/`](https://proconsortium.org/)**  
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
@@ -185,7 +176,7 @@
 - **[`DOID`](http://disease-ontology.org/)**  
 - **[`GO`](http://geneontology.org/)**  
 
-**Notes:** A partial, human-only version of this ontology was used. Details on how this version of the ontology was generated can be found under the Protein Ontology section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb) Jupyter Notebook. 
+**Notes:** A partial, human-only version of this ontology was used. Details on how this version of the ontology was generated can be found under the Protein Ontology section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb) Jupyter Notebook. 
 
 
 **Files:**  
@@ -211,7 +202,6 @@
 
 ## Relations Ontology 
 
-**Release:** `2020-Jul-21` - **[`ontology download`](http://purl.obolibrary.org/obo/ro.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/oborel/obo-relations/)**  
 **Citation:**  
 > Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-5-r46). Genome Biology. 2005;6(5):R46.   
@@ -230,7 +220,6 @@
 
 ## Sequence Ontology 
   
-**Release:** `2020-Nov-10` - **[`ontology download`](http://purl.obolibrary.org/obo/so.owl)**   
 **Homepage:** **[`GitHub`](https://github.com/The-Sequence-Ontology/SO-Ontologies)**   
 **Citation:**  
 > Eilbeck K, Lewis SE, Mungall CJ, Yandell M, Stein L, Durbin R, Ashburner M. [The Sequence Ontology: a tool for the unification of genome annotations](https://link.springer.com/article/10.1186/gb-2005-6-5-r44). Genome Biology. 2005;6(5):R44
@@ -250,7 +239,6 @@
 
 ## Uber-Anatomy Ontology 
             
-**Release:** `2020-Sep-16` - **[`ontology download`](http://purl.obolibrary.org/obo/uberon/ext.owl)**   
 **Homepage:** **[`GitHub`](https://uberon.github.io/)**  
 **Citation:**  
 > Mungall CJ, Torniai C, Gkoutos GV, Lewis SE, Haendel MA. [Uberon, an integrative multi-species anatomy ontology](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5). Genome Biology. 2012;13(1):R5   
@@ -269,7 +257,6 @@
 
 ## Vaccine Ontology  
            
-**Release:** `2020-Sep-22` - **[`ontology download`](http://purl.obolibrary.org/obo/vo.owl)**   
 **Homepage:** **[`http://www.violinet.org/vaccineontology/`](http://www.violinet.org/vaccineontology/)**   
 **Citations:**  
 > He Y, Racz R, Sayers S, Lin Y, Todd T, Hur J, Li X, Patel M, Zhao B, Chung M, Ostrow J. [Updates on the web-based VIOLIN vaccine database and analysis system](https://academic.oup.com/nar/article-abstract/42/D1/D1124/1053128). Nucleic Acids Research. 2013;42(D1):D1124-32  
@@ -290,7 +277,6 @@
 ***  
 
 ## DATA SOURCES 
-**Download Date:** 12/01/2020
 
 *** 
 <br>   
@@ -299,7 +285,6 @@
 
 ## BioPortal  
             
-**Release:** `2019-08-28` Manually created using the LOOM algorithm via the BioPortal REST API      
 **Homepage:** **[`BioPortal`](https://bioportal.bioontology.org/)**     
 **Citation:**  
 > BioPortal. [Lexical OWL Ontology Matcher (LOOM)](https://www.bioontology.org/wiki/LOOM)  
@@ -327,7 +312,6 @@
 
 ## ClinVar  
            
-**Release:** `2020-Aug-18`   
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/clinvar/`](https://www.ncbi.nlm.nih.gov/clinvar/)**     
 **Citation:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
@@ -350,7 +334,6 @@
 
 ## Comparative Toxicogenomics Database 
             
-**Release:** `2020-Oct`   
 **Homepage:** **[`http://ctdbase.org/`](http://ctdbase.org/)**     
 **Citations:**    
 > Curated [chemical–gene interactions|chemical-go interactions|chemical–disease interactions|gene–pathway interactions] data were retrieved from the Comparative Toxicogenomics Database (CTD), MDI Biological Laboratory, Salisbury Cove, Maine, and NC State University, Raleigh, North Carolina. World Wide Web (URL: http://ctdbase.org/)  
@@ -382,7 +365,6 @@
 
 ## DisGeNET  
             
-**Release:** `v7.0`   
 **Homepage:** **[`https://www.disgenet.org/`](https://www.disgenet.org/)**     
 **Citation:**    
 > Gene-disease association data retrieved from DisGeNET v6.0 ([http://www.disgenet.org/](http://www.disgenet.org/)), Integrative Biomedical Informatics Group GRIB/IMIM/UPF. [December, 2019].
@@ -409,12 +391,11 @@
 
 ## Ensembl 
              
-**Release:** `102`   
 **Homepage:** **[`https://uswest.ensembl.org/index.html`](https://uswest.ensembl.org/index.html)**     
 **Citation:**    
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
 
-**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology) in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)):  
+**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology) in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)):  
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -447,7 +428,6 @@
 
 ## GeneMANIA 
              
-**Release:** `2017-Mar-14`   
 **Homepage:** **[`https://genemania.org/`](https://genemania.org/)**     
 **Citation:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
@@ -464,7 +444,6 @@
 
 ## The Genotype-Tissue Expression (GTEx) Project
 
-**Release:** `V8`  
 **Homepage:** **[`https://gtexportal.org/home/`](https://gtexportal.org/home/)**          
 **Citation:**  
 > Lonsdale J, Thomas J, Salvatore M, Phillips R, Lo E, Shad S, Hasz R, Walters G, Garcia F, Young N, Foster B. [The genotype-tissue expression (GTEx) project](http://www.nature.com/ng/journal/v45/n6/full/ng.2653.html). Nature Genetics. 2013;45(6):580
@@ -493,14 +472,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## HUGO Gene Nomenclature Committee  
             
-**Release:** `2020-Nov-29`       
 **Homepage:** **[`https://www.genenames.org/`](https://www.genenames.org/)**      
 **Citations:** 
 >HGNC Database, HUGO Gene Nomenclature Committee (HGNC), European Molecular Biology Laboratory, European Bioinformatics Institute (EMBL-EBI), Wellcome Genome Campus, Hinxton, Cambridge CB10 1SD, United Kingdom [www.genenames.org](https://www.genenames.org/)
 > 
 >Yates B, Braschi B, Gray K, Seal R, Tweedie S, Bruford E. [Genenames.org: the HGNC and VGNC Resources in 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210531/). Nucleic Acids Research. 2017;45(D1):D619-625 
    
-**Usage:** Parsing HUGO data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
+**Usage:** Parsing HUGO data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -525,7 +503,6 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## Human Protein Atlas  
            
-**Release:** `HPA v20`; `Ensembl v102.38`  
 **Homepage:** **[`https://www.proteinatlas.org/`](https://www.proteinatlas.org/)**          
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
@@ -549,12 +526,11 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## NCBI Gene  
             
-**Release:** `2020-Nov-30`       
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
+**Usage:** Parsing NCBI Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -581,7 +557,6 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## Reactome Pathway Database  
               
-**Release:** `2020`        
 **Homepage:** **[`https://reactome.org/`](https://reactome.org/)**     
 **Citation:**   
 > Fabregat A, Jupe S, Matthews L, Sidiropoulos K, Gillespie M, Garapati P, Haw R, Jassal B, Korninger F, May B, Milacic M. [The reactome pathway knowledgebase](https://academic.oup.com/nar/article-abstract/46/D1/D649/4626770). Nucleic Acids Research. 2017;46(D1):D649-55  
@@ -607,7 +582,6 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## STRING Database  
            
-**Release:** `v11.0`  
 **Homepage:** **[`string-db.org`](https://string-db.org/)**      
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
@@ -628,12 +602,11 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 ## UniProt Knowledgebase 
             
-**Release:** `2020-May`  
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
 **Citation:**   
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
-**Usage:** To obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb):    
+**Usage:** To obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
