@@ -2,7 +2,7 @@
 # OWL-NETS 2.0  
 
 **Original Repository:** **[`OWL-NETS`](http://tiffanycallahan.com/owl-nets/)**  
-**Example Application:** **[`OWLNETS_Example_Application.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/OWLNETS_Example_Application.ipynb)**
+**Example Application:** **[`OWLNETS_Example_Application.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/OWLNETS_Example_Application.ipynb)**
 
 **Purpose:** OWL-NETS (NEtwork Transformation for Statistical learning) is a computational method that reversibly abstracts Web Ontology Language (OWL)-encoded biomedical knowledge into a more biologically meaningful network representation. OWL-NETS generates semantically rich knowledge graphs that contain heterogeneous nodes and edges and can be used for tasks that do not require OWL semantics.
 
