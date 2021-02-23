@@ -49,13 +49,13 @@ The current system uses three documents as instructions for building the knowled
 **STEP 2: Download and process Input Data**  
 _Ontology Data_   
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)  
-**Jupyter Notebook:** [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Ontology_Cleaning.ipynb)     
+**Jupyter Notebook:** [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Ontology_Cleaning.ipynb)     
    
 All ontology data sources listed in [`ontology_source_list.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltools)** command-line tool is used to download all ontologies. This tool is useful because it ensures that all secondary ontologies imported by the primary ontology are also downloaded and merged.
 
 _Linked Open Data_       
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#edge-data)   
-**Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)     
+**Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)     
  
 All non-ontology data sources listed in the [`edge_source_list.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/edge_source_list.txt) file will be automatically downloaded and pre-processed. 
 
@@ -133,7 +133,7 @@ A table is provided below showing the different triples that are added as functi
 
 ***  
 **STEP 5: Handling Knowledge Graph Relations and Entity Metadata**   
-**Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)   
+**Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)   
 
 _Relations_   
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#relations-data) 
@@ -146,7 +146,7 @@ PheKnowLator can be built using a single set of provided relations with or witho
 
 _Entity Metadata_   
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#mapping-and-filtering-data)    
-**Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/Data_Preparation.ipynb)    
+**Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)    
 
 Before building a knowledge graph, one may need to prepare files needed to create mappings between identifiers and/or to filter input edge data sources. The Jupyter Notebook referenced above provides several detailed examples of how these data were created for the knowledge graphs available for the **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)** build. 
 
@@ -184,6 +184,7 @@ We provide several different types of output, each of which is described briefly
 _KNOWLEDGE GRAH DATA_  
 - <u>Knowledge Graphs</u>: The knowledge graph can be downloaded in several different formats:    
   - [`RDFLib Graph`](https://rdflib.readthedocs.io/) serialized and saved as `.owl` file
+  - [`RDFLib Annotation Graph`](https://rdflib.readthedocs.io/) serialized and saved as `.nt` file that only contains annotation assertions
   - [`Networkx MultiDiGraph`](https://networkx.github.io/documentation/networkx-1.10/reference/classes.multidigraph.html) saved as an `.gpickle` file.  Note that this representation includes keys for nodes and edges (node: `key` = URI; edge: `predicate_key` = MD5 hash of triple `"s_uri" + "p_uri" + "o_uri"`). Each edge also has a default weight of `0.0`.   
 - <u> OWL-NETS Results</u>: A pickled (`.pickle`) nested dictionary where each outer key is an `anonymous node` and the two inner keys contain: (1) a dictionary of `owl-encoded` triples and (2) a set of `owl-decoded` triples.   
 
@@ -195,7 +196,7 @@ Three different types of files are included in the table below:
 
 _ENTITY METADATA_  
 Each file is a tab-delimited `.txt` file that contains the following columns:  
-- `entity_type` (e.g. "NODES", "RELATIONS", or "NA" if not a `owl:Class`. `owl:NamedIndividual`, `owl:ObjectProperty`, or `owl:AnnotationProperty`)  
+- `entity_type` (e.g. "NODES", "RELATIONS", or "NA" if not a `owl:Class`, `owl:NamedIndividual`, `owl:ObjectProperty`, or `owl:AnnotationProperty`)  
 - `integer_id` (e.g. 1 - the integer used to represent this URI in the Edge List output)  
 - `entity_uri` (e.g. "GO_0048252")  
 - `label` (e.g. "lauric acid metabolic process")  
