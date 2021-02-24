@@ -131,7 +131,8 @@ GO_0000785, rdfs:subClassOf, GO_0110165
 The algorithm has three goals, each of which is further explained below:  
 1. Decode all OWL-encoded classes  
 2. Remove all triples that contain `subjects`, `predicates`, and/or `objects` that are needed to ensure OWL semantics, but are not biologically meaningful  
-3. Purify the decoded knowledge graph to match an input [knowledge graph construction approach](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) (i.e. `subclass` or `instance`) 
+3. Ensure decoded knowledge graph contains a single connected component  
+4. Purify the decoded knowledge graph to match an input [knowledge graph construction approach](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) (i.e. `subclass` or `instance`) 
 
 <br>
 
@@ -148,6 +149,15 @@ A high-level overview of the algorithm is provided in the snippet of the pseudoc
 - Map `owl:Class` instances back to the original `owl:Class`    
 - Remove all triples that do not contain a subject or object of type `BNode` or `Literal` 
 - Keep triples containing any `owl:ObjectProperty` occurring with subject and objects that are `owl:Class` or `owl:NamedIndividual`  
+
+<br>
+
+### Step 3: Ensure Decoded Knowledge Graph is Connected      
+***  
+
+Depending on the source ontology that you apply `OWL-NETS` to, it's possible that the decoded knowledge graph may contain more than a single connected component. This step ensures that the decoded knowledge graph is connected.  
+- Ensures that the highest ancestor node for each node in the knowledge graph is `rdfs:subClassOf` of a specific ontology class. 
+  - `BFO` entity ([BFO_0000001](http://purl.obolibrary.org/obo/BFO_0000001)) is the default choice, but an valid ontology concept can be used    
 
 <br>
 
@@ -217,7 +227,9 @@ To determine `owl:ObjectProperties` in decoded `owl:intersectionOf` or `owl:unio
 
 ***
 
-## Running OWL-NETS Outside of PheKnowLator
+## Running OWL-NETS Outside of PheKnowLator  
+
+**Jupyter Notebook:** **[`OWLNETS_Example_Application.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/OWLNETS_Example_Application.ipynb)**
 
 To run `OWL-NETS` on a graph or ontology without running `pkt_kg` you need to provide: (1) fork or clone the `PheKnowLator` GitHub repository; (2) provide an RDFLib `Graph()` object or file path to the object you want to transform; (3) provide a path to where the output should be written; and (4) provide a filename (i.e. `owl_nets_output`). From the `PheKnowLator` directory run the following code:
 
