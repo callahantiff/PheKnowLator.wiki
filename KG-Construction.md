@@ -181,7 +181,7 @@ The knowledge graph can be built with or without the inclusion of edges that con
 **STEP 7: Generate Edge Lists and Metadata**   
 We provide several different types of output, each of which is described briefly below.
 
-_KNOWLEDGE GRAH DATA_  
+_KNOWLEDGE GRAPH DATA_  
 - <u>Knowledge Graphs</u>: The knowledge graph can be downloaded in several different formats:    
   - [`RDFLib Graph`](https://rdflib.readthedocs.io/) serialized and saved as `.owl` file
   - [`RDFLib Annotation Graph`](https://rdflib.readthedocs.io/) serialized and saved as `.nt` file that only contains annotation assertions
