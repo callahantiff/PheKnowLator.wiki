@@ -178,9 +178,88 @@ The knowledge graph can be built with or without the inclusion of edges that con
 <br>
 
 ***  
-**STEP 7: Generate Edge Lists and Metadata**   
+**STEP 7: Generate Knowledge Graph Output**   
 We provide several different types of output, each of which is described briefly below.
 
+<table>
+<th align="center">File</th>  
+<th align="center">File Description</th>
+</tr>  
+<tr>
+  <td> PheKnowLator_MergedOntologies.owl</td>
+  <td> This RDF/XML formatted file only contains the baseline set of cleaned merged ontologies.</td>	  
+</tr>
+<tr>
+  <td> XXXX_OWL.owl</td>
+  <td> This RDF/XML formatted file contains the baseline set of cleaned merged ontologies and all non-edges. It also contains all annotation assertions (i.e. metadata like labels, definitions, and synonyms). This file contains all OWL semantics needed to run a deductive logic reasoner.</td>	  
+</tr>
+<tr>
+  <td align="center" colspan="2"><b>OWL-NETS Base</b><br>The OWL-NETS files have undergone a transformation decodes all OWL semantics in order to create a graph that only contains biologically relevant nodes and edges and is much more useful for inductive types of machine learning. For more information on this transformation see: <i>https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0</i></td>
+</tr>
+<tr>
+  <td>XXXX_noOWL_OWLNETS.nt</td>
+  <td>This N-Triples formatted file contains the OWL-NETS transformed build (the build that's transformed is the build stored in the  XXXX_inverseRelations_OWL.owl file.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_OWLNETS_NetworkxMultiDiGraph.gpickle</td>
+  <td> This file is a NetworkX MultiDiGraph representation of the same content that is stored in the XXXX_inverseRelations_noOWL_OWLNETS.nt file. Note that this representation includes keys for nodes and edges (node: key = URI; edge: predicate_key = MD5 hash of triple "s_uri" + "p_uri" + "o_uri"). Each edge also has a default weight of 0.0.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_OWLNETS_decoding_dict.pkl</td>
+  <td> This dictionary stores details about the OWL-NETS transformation. Specifically, it contains metadata that can be used to reverse the transformation.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_Triples_Identifiers.txt</td>
+  <td> This tab-delimited text file contains the same information as the .nt and .gpickle files, but is organized into a common format used for many graph representational learning algorithms. The file contains three columns, one for each part of a triple (i.e. subject, predicate, object), where each identifier is the full resolvable URI.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_Triples_Integers.txt</td>
+  <td> This tab-delimited text file contains the same information as the .nt and .gpickle files, but is organized into a common format used for many graph representational learning algorithms. The file contains three columns, one for each part of a triple (i.e. subject, predicate, object), where each identifier is the full resolvable URI. The primary difference between this file and the _idenitfiers file is that the identifier URIs have been mapped to integers.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_Triples_Integer_Identifier_Map.json</td>
+  <td> This JSON file contains a dictionary where the keys are node identifiers and the values are integers. It stores the conversion from the _indentifiers file to the _integers file.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_NodeLabels.txt</td>
+  <td> This tab-delimited .txt file contains metadata on all nodes and relations in the N-Triples, gpickle, and _identifiers files. It contains the following columns: (1) entity_type (e.g. "NODES", "RELATIONS", or "NA" if not a owl:Class, owl:NamedIndividual, owl:ObjectProperty, or owl:AnnotationProperty); (2) integer_id (e.g. 1 - the integer used to represent this URI in the Edge List output -- matches the integer assignment from the _integers file); (3) entity_uri (e.g. "GO_0048252"); (4) label (e.g. "lauric acid metabolic process"); (5) description/definition (e.g. "The chemical reactions and pathways involving lauric acid, a fatty acid with the formula CH3(CH2)10COOH. Derived from vegetable sources."); and (6) synonym (e.g. "lauric acid metabolism|n-dodecanoic acid metabolic process|n-dodecanoic acid metabolism").<br><br>NOTE. For all non-OWL-NETS builds, there will be entries in this file that contain values of NA for the entity_type column. This is expected for these types of builds; a value of NA is used for all nodes and relations that are not an owl:Class, owl:NamedIndividual, owl:ObjectProperty or owl:AnnotationProperty.</td>
+</tr>
+<tr>
+  <td align="center" colspan="2"><b>Purified OWL-NETS</b><br>The purified version of an OWL-NETS build is designed to convert the base OWL-NETS build into a version that is completing consistent with a specific construction approach. For example, if the build is instance-based, then all rdfs:subClassOf relations are converted to rdf:type and for all triples where an rdfs:subClassOf relation occurred we add rdf:type relations between the object of this triple and all of it's ancestors. For a subclass-based build, we implement the same procedure but replace all occurrences of rdf:type with rdfs:subClassOf. Please note that these build types are considered experimental as we are still in the process of fully testing them.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_<<Construction Approach>>_purified_OWLNETS.nt</td>
+  <td> This N-Triples formatted file contains the purified OWL-NETS transformed build (the build that's transformed is the build stored in the XXXX_OWL.owl file.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_<<Construction Approach>>_purified_OWLNETS_NetworkxMultiDiGraph.gpickle</td>
+  <td> This file is a NetworkX MultiDiGraph representation of the same content that is stored in the XXXX_inverseRelations_noOWL_OWLNETS.nt file. Note that this representation includes keys for nodes and edges (node: key = URI; edge: predicate_key = MD5 hash of triple "s_uri" + "p_uri" + "o_uri"). Each edge also has a default weight of 0.0.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_<<Construction Approach>>_purified_OWLNETS_decoding_dict.pkl</td>
+  <td> This dictionary stores details about the purified OWL-NETS transformation. Specifically, it contains metadata that can be used to reverse the transformation.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_<<Construction Approach>>_purified_Triples_Identifiers.txt</td>
+  <td> This tab-delimited text file contains the same information as the .nt and .gpickle files, but is organized into a common format used for many graph representational learning algorithms. The file contains three columns, one for each part of a triple (i.e. subject, predicate, object), where each identifier is the full resolvable URI.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_<<Construction Approach>>_purified_Triples_Integers.txt</td>
+  <td> This tab-delimited text file contains the same information as the .nt and .gpickle files, but is organized into a common format used for many graph representational learning algorithms. The file contains three columns, one for each part of a triple (i.e. subject, predicate, object), where each identifier is the full resolvable URI. The primary difference between this file and the _idenitfiers file is that the identifier URIs have been mapped to integers.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_<<Construction Approach>>_purified_Triples_Integer_Identifier_Map.json</td>
+  <td> This JSON file contains a dictionary where the keys are node identifiers and the values are integers. It stores the conversion from the _indentifiers file to the _integers file.</td>
+</tr>
+<tr>
+  <td> XXXX_noOWL_<<Construction Approach>>_purified_NodeLabels.txt</td>
+  <td> This tab-delimited .txt file contains metadata on all nodes and relations in the N-Triples, gpickle, and _identifiers files. It contains the following columns: (1) entity_type (e.g. "NODES", "RELATIONS", or "NA" if not a owl:Class, owl:NamedIndividual, owl:ObjectProperty, or owl:AnnotationProperty); (2) integer_id (e.g. 1 - the integer used to represent this URI in the Edge List output -- matches the integer assignment from the _integers file); (3) entity_uri (e.g. "GO_0048252"); (4) label (e.g. "lauric acid metabolic process"); (5) description/definition (e.g. "The chemical reactions and pathways involving lauric acid, a fatty acid with the formula CH3(CH2)10COOH. Derived from vegetable sources."); and (6) synonym (e.g. "lauric acid metabolism|n-dodecanoic acid metabolic process|n-dodecanoic acid metabolism").<br><br>NOTE. For all non-OWL-NETS builds, there will be entries in this file that contain values of NA for the entity_type column. This is expected for these types of builds; a value of NA is used for all nodes and relations that are not an owl:Class, owl:NamedIndividual, owl:ObjectProperty or owl:AnnotationProperty.</td>
+</tr>	
+</table>   
+
+<br>
+
+<!--
 _KNOWLEDGE GRAPH DATA_  
 - <u>Knowledge Graphs</u>: The knowledge graph can be downloaded in several different formats:    
   - [`RDFLib Graph`](https://rdflib.readthedocs.io/) serialized and saved as `.owl` file
@@ -204,6 +283,8 @@ Each file is a tab-delimited `.txt` file that contains the following columns:
 - `synonym` (e.g. "lauric acid metabolism|n-dodecanoic acid metabolic process|n-dodecanoic acid metabolism")
 
 *NOTE.* For knowledge graphs that do not employ OWL decoding, there will be entries with values of `NA` for `entity_type`. This is expected for these types of builds; a value of `NA` is used for all nodes and relations that are not an `owl:Class`, `owl:NamedIndividual`, or `owl:ObjectProperty`.
+
+!-->
 
 ***
 
