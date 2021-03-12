@@ -23,7 +23,10 @@
 ***
   
 ### Problem  
-A typical knowledge graph is built using OWL and will usually contain classes that look like these:
+An ontology or knowledge graph built using OWL using contains two types of entities that we'd like to decode when transforming into an `OWL-NETS` representation: (1) `owl:Class` and (2) `owl:Axiom`. Examples of each of these are shown below:  
+
+
+#### OWL:Class  
 
 ```owl
 
@@ -78,10 +81,9 @@ A typical knowledge graph is built using OWL and will usually contain classes th
             </owl:Restriction>		
         </rdfs:subClassOf>
     </owl:Class>
-
 ```
 
-While each of the above components is needed to build a semantically rich knowledge graph, the majority of this information is not biologically or clinically meaningful. Thus, the goal of the current algorithm is to decode all OWL-encoded classes (like those shown above) into something more clinically or biologically meaningful. Each of these classes is decoded into the following:
+While each of the above components is needed to build a semantically rich knowledge graph, the majority of this information is not biologically or clinically meaningful. Thus, the goal of the current algorithm is to decode all OWL-encoded classes and axioms (like those shown above) into something more clinically or biologically meaningful. Each of these objects is decoded into the following:
 
 <br>
 
@@ -125,6 +127,105 @@ GO_0000785, rdfs:subClassOf, GO_0110165
 
 <br>
 
+#### OWL:Axioms
+
+```owl
+
+# BNode for owl:annotatedSource
+<owl:Axiom>
+        <owl:annotatedSource>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/UBERON_0010757"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                        <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_9606"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+                <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/UBERON_0002238"/>
+            </owl:Class>
+        </owl:annotatedSource>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:resource="http://purl.obolibrary.org/obo/UBERON_0002238"/>
+        <oboInOwl:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FMA</oboInOwl:source>
+    </owl:Axiom>
+
+# BNode for owl:annotatedTarget
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/UBERON_0002373"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002202"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0010023"/>
+            </owl:Restriction>
+        </owl:annotatedTarget>
+    </owl:Axiom>
+
+# BNode for owl:annotatedSource and owl:annotatedTarget
+<owl:Axiom>
+    <owl:annotatedSource>
+        <owl:Class>
+            <owl:intersectionOf rdf:parseType="Collection">
+                <rdf:Description rdf:about="http://purl.obolibrary.org/obo/UBERON_0005562"/>
+                <owl:Restriction>
+                    <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                    <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_40674"/>
+                </owl:Restriction>
+            </owl:intersectionOf>
+            <rdfs:subClassOf>
+                <owl:Restriction>
+                    <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002254"/>
+                    <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0010028"/>
+                </owl:Restriction>
+            </rdfs:subClassOf>
+        </owl:Class>
+    </owl:annotatedSource>
+    <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+    <owl:annotatedTarget>
+        <owl:Restriction>
+            <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002254"/>
+            <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0010028"/>
+        </owl:Restriction>
+    </owl:annotatedTarget>
+    <oboInOwl:notes rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mammals</oboInOwl:notes>
+    <oboInOwl:source rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ISBN:0073040584-table13.1</oboInOwl:source>
+</owl:Axiom>
+```
+
+**[`http://purl.obolibrary.org/obo/UBERON_0010757`](http://purl.obolibrary.org/obo/UBERON_0010757)**   
+The OWL class `UBERON_0010757` (i.e. _rib 8_) has the following logical statements:   
+- `UBERON_0010757` and `BFO_0000050` some `NCBITaxon_9606` (_rib 8 part of Homo sapiens_)       
+- `UBERON_0010757` SubClassOf `UBERON_0002238` (_rib 8 subClassOf false rib_)   
+
+OWL-NETS would decode this axiom into: 
+```OWL
+UBERON_0010757, BFO_0000050, NCBITaxon_9606
+```  
+
+<br>
+
+**[`http://purl.obolibrary.org/obo/UBERON_0002373`](http://purl.obolibrary.org/obo/UBERON_0002373)**   
+The OWL class `UBERON_0002373` (i.e. _Palantine tonsil_) has the following logical statement:   
+- `UBERON_000556` `RO_0002202` some `UBERON_0010023` (_palantine tonsil develops from dorsal paryngeal pouch 2_)        
+
+OWL-NETS would decode this axiom into: 
+```OWL
+UBERON_0002373, RO_0002202, UBERON_0010023
+``` 
+
+<br>
+
+**[`http://purl.obolibrary.org/obo/UBERON_0005562`](http://purl.obolibrary.org/obo/UBERON_0005562)**   
+The OWL class `UBERON_0005562` (i.e. _Thymus primordium_) has the following logical statements:   
+- `UBERON_0005562` and `BFO_0000050` some `NCBITaxon_40674` (_thymus primordium part of mammalia_)       
+- `UBERON_0005562` SubClassOf `RO_0002254` some `UBERON_0010028` (_thymus primordium has developmental contribution from ventral part of pharyngeal pouch 4_)   
+
+OWL-NETS would decode this axiom into: 
+```OWL
+UBERON_0005562, RO_0002254, UBERON_0010028
+UBERON_0005562, BFO_0000050, NCBITaxon_40674  
+```
+
 ***
 
 ## Algorithm  
@@ -140,7 +241,7 @@ The algorithm has three goals, each of which is further explained below:
 ***       
 A high-level overview of the algorithm is provided in the snippet of the pseudocode below. 
 
-<img src="https://user-images.githubusercontent.com/8030363/79798009-89f04c00-8315-11ea-8fd5-9b0d1167d063.png" width="450" height="600" />
+<img src="https://user-images.githubusercontent.com/8030363/110973128-120a8600-831a-11eb-9064-9bf02608da73.png" width="700" />
 
 <br>
 
