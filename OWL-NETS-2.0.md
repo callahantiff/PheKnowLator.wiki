@@ -289,8 +289,8 @@ A high-level overview of the algorithm is provided in the snippet of the pseudoc
 ***  
 
 Depending on the source ontology that you apply `OWL-NETS` to, it's possible that the decoded knowledge graph may contain more than a single connected component. This step ensures that the decoded knowledge graph is connected.  
-- Ensures that the highest ancestor node for each node in the knowledge graph is `rdfs:subClassOf` of a specific ontology class. 
-  - `BFO` entity ([BFO_0000001](http://purl.obolibrary.org/obo/BFO_0000001)) is the default choice, but an valid ontology concept can be used    
+- Derives a set of root nodes by searching for each node's highest ancestor concept (via `rdfs:subClassOf`). If the node has no ancestors, all of the node's immediate neighbors are searched and the most frequently visited, highest common ancestor among the neighbors is selected
+- Each root node is then added to the graph as `rdfs:subClassOf` a user-provided URI. [BFO_0000001](http://purl.obolibrary.org/obo/BFO_0000001) is the default choice    
 
 <br>
 
