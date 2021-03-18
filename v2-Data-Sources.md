@@ -293,7 +293,7 @@
     
 **Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script. 
 
-**ALTERNATIVE METHOD:** Since the above approach can take over two days to process, we have developed an alternative solution which downloads the [`mesh2021.nt`](ftp://nlmpubs.nlm.nih.gov/online/mesh/rdf/2021/mesh2021.nt) data file directly from MeSH and the [`Flat_file_tab_delimited/names.tsv.gz`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/Flat_file_tab_delimited/names.tsv.gz) file directly from ChEBI. Using these files, we have recapitulated the [`LOOM`](https://www.bioontology.org/wiki/BioPortal_Mappings) algorithm implemented by BioPortal when creating mappings between these resources. The procedure is relatively straightforward and utilizes the following information from each resource:
+⭐ **ALTERNATIVE METHOD**⭐  Since the above approach can take over two days to process, we have developed an alternative solution which downloads the [`mesh2021.nt`](ftp://nlmpubs.nlm.nih.gov/online/mesh/rdf/2021/mesh2021.nt) data file directly from MeSH and the [`Flat_file_tab_delimited/names.tsv.gz`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/Flat_file_tab_delimited/names.tsv.gz) file directly from ChEBI. Using these files, we have recapitulated the [`LOOM`](https://www.bioontology.org/wiki/BioPortal_Mappings) algorithm implemented by BioPortal when creating mappings between these resources. The procedure is relatively straightforward and utilizes the following information from each resource:
 - For all MeSH `SCR Chemicals`, obtain the following information:  
   - <u>Identifiers</u>: MeSH identifiers     
   - <u>Labels</u>: string labels using the `RDFS:label` object property  
@@ -320,7 +320,7 @@
 - `Assembly` = "GRCH38"  
 - `ClinSigSimple` = `1`  
   - >1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"  
-- `ReviewStatus` in ["criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline", and "criteria provided, single submitter"]        
+- `ReviewStatus` in ["criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline"]        
 
 **Files:**   
 - Downloaded Data: [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
@@ -343,9 +343,9 @@
 **Usage:** Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included: 
 - `chemical-disease`: `DirectEvidence` != "" 
 - `chemical-gene`: `Organism` == "Homo sapiens" and `GeneForms` == "gene"
-- `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` < "0.0001"  
-- `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component" and `Interaction` < "0.0001"    
-- `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" and `Interaction` < "0.0001"    
+- `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` <= "1.04e-47" (10th percentile)    
+- `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component" and `Interaction` <= "1.04e-47" (10th percentile)  
+- `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" and `Interaction` <= "1.04e-47" (10th percentile)  
 - `chemical-phenotype`: `DirectEvidence` != ""
 - `chemical-protein`: `Organism` == "Homo sapiens" and `GeneForms` == "protein"
 - `chemical-rna`: `Organism` == "Homo sapiens" and `GeneForms` == "mRNA"
@@ -371,7 +371,7 @@
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `EI` >= "0.70". Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:      
+**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `EI` >= "1.0" (90th percentile). Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:      
 - OMIM, ORPHA, UMLS, ICD ➞ DOID 
 - OMIM, ORPHA, UMLS, ICD ➞ HPO  
 
@@ -432,7 +432,7 @@
 **Citation:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
 
-**Usage:** Utilized to create `gene-gene` edges. The original data is filtered such that only records meeting the following criteria were included: `weight` >= "0.00012" (top 25%).
+**Usage:** Utilized to create `gene-gene` edges. The original data is filtered such that only records meeting the following criteria were included: `weight` >= "0.00019" (top 10%).
   
 **Downloaded Data:** [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
 
@@ -586,7 +586,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
 
-**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700".    
+**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "900" (95th percentile).    
 
 **Files:**  
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
