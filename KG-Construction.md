@@ -38,7 +38,7 @@ Build Type | Description | Use Cases
 <br><br>
 
 ***  
-**STEP 1: Prepare Input Dependency Documents**  
+#### STEP 1: Prepare Input Dependency Documents  
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)    
 
 The current system uses three documents as instructions for building the knowledge graph. For detailed information on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page. The primary dependency document is [`resource_info.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/resource_info.txt).  
@@ -46,7 +46,7 @@ The current system uses three documents as instructions for building the knowled
 <br>
 
 ***  
-**STEP 2: Download and process Input Data**  
+#### STEP 2: Download and process Input Data  
 _Ontology Data_   
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)  
 **Jupyter Notebook:** [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Ontology_Cleaning.ipynb)     
@@ -62,13 +62,13 @@ All non-ontology data sources listed in the [`edge_source_list.txt`](https://sto
 <br>
 
 ***  
-**STEP 3: Merge Ontologies**   
+#### STEP 3: Merge Ontologies   
 Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/wiki). Sometimes errors only exist in the presence of other ontologies. The most common error after merging ontology files is punning.
 
 <br>
 
 ***  
-**STEP 4: Build Edge Lists from Non-Ontology Data**     
+#### STEP 4: Build Edge Lists from Non-Ontology Data  
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#construction-approach)  
 **Data:** [`subclass_construction_map.pkl`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/subclass_construction_map.pkl)  
 
@@ -132,7 +132,7 @@ A table is provided below showing the different triples that are added as functi
 <br>
 
 ***  
-**STEP 5: Handling Knowledge Graph Relations and Entity Metadata**   
+#### STEP 5: Handling Knowledge Graph Relations and Entity Metadata   
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)   
 
 _Relations_   
@@ -170,7 +170,7 @@ The knowledge graph can be built with or without the inclusion of instance entit
 <br>
 
 ***  
-**STEP 6: Remove OWL Semantics**   
+#### STEP 6: Remove OWL Semantics   
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#owl-properties)
 
 The knowledge graph can be built with or without the inclusion of edges that contain OWL Semantics. For information on how OWL-encoded classes and triples are filtered, please see the **[`OWL-NETS 2.0`](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)** wiki.
@@ -178,7 +178,7 @@ The knowledge graph can be built with or without the inclusion of edges that con
 <br>
 
 ***  
-**STEP 7: Generate Knowledge Graph Output**   
+#### STEP 7: Generate Knowledge Graph Output   
 We provide several different types of output, each of which is described briefly below.
 
 <table>
