@@ -190,8 +190,16 @@ We provide several different types of output, each of which is described briefly
   <td> This RDF/XML formatted file only contains the baseline set of cleaned merged ontologies.</td>	  
 </tr>
 <tr>
-  <td> XXXX_OWL.owl</td>
-  <td> This RDF/XML formatted file contains the baseline set of cleaned merged ontologies and all non-edges. It also contains all annotation assertions (i.e. metadata like labels, definitions, and synonyms). This file contains all OWL semantics needed to run a deductive logic reasoner.</td>	  
+  <td> XXXX_OWL_LogicOnly.nt</td>
+  <td> This N-Triples formatted file contains the logical axioms for the baseline set of cleaned merged ontologies and all non-ontology edges. It does not contains any annotation assertions (i.e. metadata like labels, definitions, and synonyms). This file contains the minimum logical subset needed to run a deductive logic reasoner.</td>	  
+</tr>
+<tr>
+  <td> XXXX_OWL_AnnotationsOnly.nt</td>
+  <td> This N-Triples formatted file contains annotation assertions (i.e. metadata like labels, definitions, and synonyms) for the baseline set of cleaned merged ontologies and all non-ontology edges.</td>	  
+</tr>
+<tr>
+  <td> XXXX_OWL.nt</td>
+  <td> This N-Triples formatted file contains the baseline set of cleaned merged ontologies and all non-ontology edges. It also contains all annotation assertions (i.e. metadata like labels, definitions, and synonyms). This file contains all OWL semantics needed to run a deductive logic reasoner.</td>	  
 </tr>
 <tr>
   <td align="center" colspan="2"><b>OWL-NETS Base</b><br>The OWL-NETS files have undergone a transformation decodes all OWL semantics in order to create a graph that only contains biologically relevant nodes and edges and is much more useful for inductive types of machine learning. For more information on this transformation see: <i>https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0</i></td>
