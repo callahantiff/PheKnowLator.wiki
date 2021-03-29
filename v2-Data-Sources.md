@@ -342,13 +342,13 @@
 
 **Usage:** Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included: 
 - `chemical-disease`: `DirectEvidence` != "" 
-- `chemical-gene`: `Organism` == "Homo sapiens" and `GeneForms` == "gene"
+- `chemical-gene`: `Organism` == "Homo sapiens", `GeneForms` == "gene", and `affects` not in `InteractionActions`
 - `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` <= "1.04e-47" (10th percentile)    
 - `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component" and `Interaction` <= "1.04e-47" (10th percentile)  
 - `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" and `Interaction` <= "1.04e-47" (10th percentile)  
 - `chemical-phenotype`: `DirectEvidence` != ""
-- `chemical-protein`: `Organism` == "Homo sapiens" and `GeneForms` == "protein"
-- `chemical-rna`: `Organism` == "Homo sapiens" and `GeneForms` == "mRNA"
+- `chemical-protein`: `Organism` == "Homo sapiens", `GeneForms` == "protein", and `affects` not in `InteractionActions`
+- `chemical-rna`: `Organism` == "Homo sapiens", `GeneForms` == "mRNA", and `affects` and `activity` not in `InteractionActions`
 - `gene-pathway` edges: `PathwayName` == `R-HSA-`
 
 **Downloaded Data:**  
@@ -586,7 +586,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
 
-**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "900" (95th percentile).    
+**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700" (>90th percentile).    
 
 **Files:**  
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
