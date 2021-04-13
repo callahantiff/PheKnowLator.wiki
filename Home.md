@@ -6,6 +6,11 @@ Knowledge graphs are an important data structure in biomedical informatics provi
 
 **Solution:** To address this limitation, we developed PheKnowlator (`pkt-kg`), a Python library designed to facilitate the construction of large-scale biomedical knowledge graphs under different knowledge models. In addition to providing users flexibility in selecting the underlying knowledge model, `pkt-kg` also allows users to specify how relationships between entities are added (i.e. using a single relation or a relation and its logical inverse) and provides options for generating alternative knowledge graph "views" or "representations" via lossless transformation into property graphs (e.g. see [OWL-NETS](https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0)).
 
+<a target="_blank" href="https://user-images.githubusercontent.com/8030363/114442532-e2090980-9b89-11eb-9f8c-ceecb8457cfa.png"> <img src="https://user-images.githubusercontent.com/8030363/114442532-e2090980-9b89-11eb-9f8c-ceecb8457cfa.png"></a> 
+
+(*Click Figure to Enlarge*)
+
+
 <br>
 
 ***
