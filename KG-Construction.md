@@ -179,7 +179,20 @@ The knowledge graph can be built with or without the inclusion of edges that con
 
 ***  
 #### STEP 7: Generate Knowledge Graph Output   
-We provide several different types of output, each of which is described briefly below.
+We provide several different types of output, each of which is described briefly below. Please note that in order to create the logic (`XXXX_OWL_LogicOnly.nt`) and annotation (`XXXX_OWL_AnnotationsOnly.nt`) subsets of each graph and be able to combine them (`XXXX_OWL.nt`) we have added a namespace to all `BNode` or anonymous nodes. More specifically, there are two kinds of `pkt` namespaces you will find within these files:  
+  1. `https://github.com/callahantiff/PheKnowLator/pkt/`. This namespace is used for all non-ontology data defined `owl:Class` and `owl:NamedIndividual` objects that are added in order to integrate non-ontological entities (see [here](https://github.com/callahantiff/PheKnowLator/tree/master/resources/construction_approach) for more information).     
+  2. `https://github.com/callahantiff/PheKnowLator/pkt/bnode/`. This namespace is used for all existing `BNode` or anonymous nodes and is applied to these types of entities prior to subsetting an input graph.  
+
+To remove the second type of namespacing from `BNode` that are part of the original ontologies used in each build, you can run the code shown below:
+
+``` python
+
+from pkt.utils import removes_namespace_from_bnodes
+
+# remove bnode namespaces
+updated_graph = removes_namespace_from_bnodes(org_graph) 
+
+```
 
 <table>
 <th align="center">File</th>  
