@@ -115,7 +115,7 @@
 - **[`GO`](http://geneontology.org/)**  
 - **[`UBERON`](https://uberon.github.io/)**
 
-**Other Human Phenotype Ontology Data Used:** [`phenotype_annotation.tab`](http://compbio.charite.de/jenkins/job/hpo.annotations/lastStableBuild/artifact/misc/phenotype_annotation.tab)  
+**Other Human Phenotype Ontology Data Used:** [`phenotype.hpoa`](http://purl.obolibrary.org/obo/hp/hpoa/phenotype.hpoa)  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
@@ -432,7 +432,7 @@
 **Citation:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
 
-**Usage:** Utilized to create `gene-gene` edges. The original data is filtered such that only records meeting the following criteria were included: `weight` >= "0.00019" (top 10%).
+**Usage:** Utilized to create `gene-gene` edges.
   
 **Downloaded Data:** [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
 
