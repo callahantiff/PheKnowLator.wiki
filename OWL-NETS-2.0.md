@@ -6,6 +6,12 @@
 
 **Purpose:** OWL-NETS (NEtwork Transformation for Statistical learning) is a computational method that reversibly abstracts Web Ontology Language (OWL)-encoded biomedical knowledge into a more biologically meaningful network representation. OWL-NETS generates semantically rich knowledge graphs that contain heterogeneous nodes and edges and can be used for tasks that do not require OWL semantics.
 
+*Publication for V1.0:*  
+
+> Callahan TJ, Baumgartner WA, Bada M, Stefanski AL, Tripodi I, White EK, Hunter LE. OWL-NETS: Transforming OWL Representations for Improved Network Inference. Pac Symp Biocomput. 2018;23:133-144. [PMID:29218876](https://pubmed.ncbi.nlm.nih.gov/29218876/); [PMCID:PMC5737627](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5737627/)  
+
+<br>
+
 **`OWL-NETS 2.0`:** This wiki discusses an alternative and arguably more generalizable adaptation of the original project. This new version was developed as a fundamental component of the [PheKnowLator](https://github.com/callahantiff/PheKnowLator/wiki) project to decode OWL-encoded classes.
 
 <br>
