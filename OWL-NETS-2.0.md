@@ -302,7 +302,7 @@ Depending on the source ontology that you apply `OWL-NETS` to, it's possible tha
 
 <br>
 
-### Step 3: Construction Approach Purification (*optional*)   
+### Step 4: Construction Approach Purification (*optional*)   
 ***   
 Currently, the program is configured to output the results from `OWL-NETS` in two ways: (1) run the program as-is or (2) run the program as-is with an additional step to "purify" the output by ensuring that the resulting `OWL-NETS` graph is completely consistent with the specified [knowledge graph construction approach](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md) (i.e. subclass or instance-based). The "purified" output will include `_SUBCLASS_purified_` or `_INSTANCE_purified_` in the file names.
 
