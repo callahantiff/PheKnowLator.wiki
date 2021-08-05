@@ -194,6 +194,7 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
 
 ```
 
+
 <table>
 <tr>
   <th align="center">File</th>
