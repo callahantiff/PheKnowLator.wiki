@@ -316,7 +316,7 @@ subject   predicate   object
 <tr><td colspan="3"></td></tr>
 <tr>
   <td rowspan="2"><code>XXXX_OWL_Triples_Integers.txt</code></td>
-  <td rowspan="2"><i>Description</i></td>
+  <td rowspan="1"><i>Description</i></td>
   <td>This tab-delimited text file contains the same information as the <code>.nt</code> and <code>.gpickle</code> files, but is organized into a common format used by many graph representation learning algorithms. The file contains three columns, one for each part of a triple (i.e., subject, predicate, object), where each identifier is the full resolvable URI. The primary difference between this file and the <code>XXXX_OWL_Triples_Identifiers.txt</code> file is that the identifier URIs have been mapped to integers.</td>
 </tr>
 <tr>
