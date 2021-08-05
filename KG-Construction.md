@@ -208,7 +208,7 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
   <td rowspan="1"><i>Example Output</i></td>
   <td>
  <pre><code>
-&lt;?xml version="1.0"?$gt;
+&lt;?xml version="1.0"?&gt;
 &lt;rdf:RDF xmlns="http://purl.obolibrary.org/obo/chebi.owl#"
      xml:base="http://purl.obolibrary.org/obo/chebi.owl"
      xmlns:chebi="http://purl.obolibrary.org/obo/chebi/"
