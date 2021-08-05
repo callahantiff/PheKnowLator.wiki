@@ -194,6 +194,8 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
 
 ```
 
+##### Table. Knowledge Graph Build Output  
+
 <table>
 <tr>
   <th align="center">File</th>
