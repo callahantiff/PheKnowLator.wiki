@@ -194,7 +194,6 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
 
 ```
 
-
 <table>
 <tr>
   <th align="center">File</th>
@@ -231,7 +230,10 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
 <tr>
   <td rowspan="2"><code>XXXX_OWL_LogicOnly.nt</code></td>
   <td rowspan="1"><i>Description</i></td>
-  <td>This N-Triples formatted file contains the logical axioms for the baseline set of cleaned merged ontologies and all non-ontology edges. It does<br>not contains any annotation assertions (i.e., metadata like labels, definitions, and synonyms). This file contains the minimum logical subset<br>needed to run a deductive logic reasoner.</td>
+  <td>This N-Triples formatted file contains the logical axioms for the baseline set of cleaned merged<br>
+	  ontologies and all non-ontology edges. It does not contains any annotation assertions (i.e., metadata<br>
+	  like labels, definitions, and synonyms). This file contains the minimum logical subset needed to run<br>
+	  a deductive logic reasoner.</td>
 </tr>
 <tr>
   <td rowspan="1"><i>Example Output</i></td>
@@ -250,7 +252,9 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
 <tr>
   <td rowspan="2"><code>XXXX_OWL_AnnotationsOnly.nt</code></td>
   <td rowspan="1"><i>Description</i></td>
-  <td>This N-Triples formatted file contains annotation assertions (i.e., metadata like labels, definitions, and synonyms) for the baseline set of<br>cleaned merged ontologies and all non-ontology edges.</td>
+  <td>This N-Triples formatted file contains annotation assertions (i.e., metadata like labels,<br>
+	  definitions, and synonyms) for the baseline set of cleaned merged ontologies and all<br>
+	  non-ontology edges.</td>
 </tr>
 <tr>
   <td rowspan="1"><i>Example Output</i></td>
@@ -269,7 +273,10 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
 <tr>
   <td rowspan="2"><code>XXXX_OWL.nt</code></td>
   <td rowspan="1"><i>Description</i></td>
-  <td>This N-Triples formatted file contains the baseline set of cleaned merged ontologies and all non-ontology edges. It contains the minimum<br>logical subset (<code>XXXX_OWL_LogicOnly.nt</code>) and all annotation assertions (<code>XXXX_OWL_AnnotationsOnly.nt</code>). This file contains all OWL semantics<br>needed to run a deductive logic reasoner.</td>
+  <td>This N-Triples formatted file contains the baseline set of cleaned merged ontologies and<br>
+	  all non-ontology edges. It contains the minimum logical subset (<code>XXXX_OWL_LogicOnly.nt</code>)<br>
+	  and all annotation assertions (<code>XXXX_OWL_AnnotationsOnly.nt</code>). This file contains all OWL<br>
+	  semantics needed to run a deductive logic reasoner.</td>
 </tr>
 <tr>
   <td rowspan="1"><i>Example Output</i></td>
@@ -285,6 +292,453 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
   </td>
 </tr>
 <tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWL_NetworkxMultiDiGraph.gpickle</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This file is a NetworkX MultiDiGraph representation of the same content that is stored in<br>
+	  the <code>XXXX_OWL.nt</code> file. Note that this representation includes keys for nodes and edges<br>
+	  (<code>node: key = URI; edge: predicate_key = MD5hash("s_uri" + "p_uri" + "o_uri")</code>).<br>
+	  Each edge also has a default weight of 0.0.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.</td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWL_Triples_Identifiers.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This tab-delimited text file contains the same information as the <code>.nt</code> and <code>.gpickle</code> files,<br>
+	  but is organized into a common format used by many graph representation learning algorithms.<br>
+	  The file contains three columns, one for each part of a triple (i.e., subject, predicate, object),<br>
+	  where each identifier is the full resolvable URI.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+subject   predicate   object
+&lt;https://github.com/callahantiff/PheKnowLator/pkt/N1f1d61aed39aa7c2fd9ad2b40a23dce0&gt;	&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#type&gt;	&lt;http://www.w3.org/2002/07/owl#NamedIndividual&gt;
+&lt;https://github.com/callahantiff/PheKnowLator/pkt/N4e21b014fe4347facaec2a309eafcf3b&gt;	&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#type&gt;	&lt;http://purl.obolibrary.org/obo/UBERON_0008952&gt;
+&lt;https://github.com/callahantiff/PheKnowLator/pkt/N4e756731643dcfdc7fbb6cc6aa898b59&gt;	&lt;http://purl.obolibrary.org/obo/RO_0002200&gt;	&lt;https://github.com/callahantiff/PheKnowLator/pkt/N855ce51e1cbada67ff58bac057e628cc&gt;
+&lt;https://github.com/callahantiff/PheKnowLator/pkt/N016dbc163f9535349d961768267afe35&gt;	&lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#type&gt;	&lt;http://www.w3.org/2002/07/owl#NamedIndividual&gt;
+&lt;http://purl.obolibrary.org/obo/CHEBI_154851&gt;	&lt;http://www.w3.org/2000/01/rdf-schema#subClassOf&gt;	&lt;http://purl.obolibrary.org/obo/CHEBI_50699&gt;
+...
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWL_Triples_Integers.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This tab-delimited text file contains the same information as the <code>.nt</code> and <code>.gpickle</code> files<br>
+	  but is organized into a common format used by many graph representation learning algorithms.<br>
+	  The file contains three columns, one for each part of a triple (i.e., subject, predicate, object),<br>
+	  where each identifier is the full resolvable URI. The primary difference between this file and the<br>
+	  <code>XXXX_OWL_Triples_Identifiers.txt</code> file is that the identifier URIs have been mapped to integers.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+subject   predicate   object
+1	2	3
+4	2	5
+6	7	8
+9	2	3
+10	11	12
+...
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWL_Triples_Integer_Identifier_Map.json</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This JSON file contains a dictionary where the keys are node identifiers and the values are integers.<br>
+	  It stores the conversion from the <code>XXXX_OWL_Triples_Identifiers.txt</code> file to the<br>
+	  <code>XXXX_OWL_Triples_Integers.txt</code> file.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+{"&lt;https://github.com/callahantiff/PheKnowLator/pkt/N55ef15b2f8a12726db7caa5567c2632f&gt;": 398640,
+"&lt;https://github.com/callahantiff/PheKnowLator/pkt/Nd3e86eb584157041fa49617139ce5d4c&gt;": 398641,
+"&lt;https://github.com/callahantiff/PheKnowLator/pkt/N36f2ad24b20497da3d219f819ee7e37c&gt;": 398642,
+"&lt;https://github.com/callahantiff/PheKnowLator/pkt/N13fc5884c3f7e166f5bc2469f79f4b01&gt;": 398643,
+"&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000409200&gt;": 398644
+...}
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWL_NodeLabels.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td> This tab-delimited <code>.txt</code> file contains metadata on all nodes and relations in the N-Triples, gpickle, and<br>
+	  <code>XXXX_OWL_Triples_Identifiers.txt</code> files. It contains the following columns: <br>
+<ol>
+<li>entity_type (e.g., "NODES", "RELATIONS", or "NA" if not a <code>owl:Class</code>, <code>owl:NamedIndividual</code>,<br>
+	<code>owl:ObjectProperty</code>, or <code>owl:AnnotationProperty</code>)</li>
+<li>integer_id (e.g., 1 - the integer used to represent this URI in the Edge List output -- matches the<br>
+	integer assignment from the <code>XXXX_OWL_Triples_Integers.txt</code> file)</li>
+<li>entity_uri (e.g., "GO_0048252")</li>
+<li>label (e.g. "lauric acid metabolic process")</li>
+<li>description/definition (e.g., "The chemical reactions and pathways involving lauric acid, a fatty<br>
+	acid with the formula CH3(CH2)10COOH. Derived from vegetable sources.")</li>
+<li>synonym (e.g., "lauric acid metabolism|n-dodecanoic acid metabolic process|n-dodecanoic<br>
+	acid metabolism")</li>
+</ol>
+<br>
+<i>NOTE.</i> There will be entries in this file that contain values of "NA" for the <code>entity_type</code> column. This<br>
+is expected for these types of builds; a value of "NA" is used for all nodes and relations that are not<br>
+an <code>owl:Class</code>, <code>owl:NamedIndividual</code>, <code>owl:ObjectProperty</code> or <code>owl:AnnotationProperty</code>.</td>
+</tr></td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+entity_type   integer_id   entity_uri   label   description/definition   synonym
+NODES   375312   &lt;http://www.ncbi.nlm.nih.gov/gene/58155&gt;   PTBP2 (human)   A protein coding gene PTBP2 in human.   None
+NODES   6297907   &lt;https://www.ncbi.nlm.nih.gov/snp/rs10902762&gt;   NM_000203.5(IDUA):c.60G&gt;A (p.Ala20=)   This variant is a germline/unknown single nucleotide variant located on chromosome 4 (NC_000004.12, start:987144/stop:987144 positions, cytogenetic location:4p16.3) and has clinical significance 'Benign'. This entry is for the GRCh38 and was last reviewed on Nov 26, 2020 with review status 'criteria provided, multiple submitters, no conflicts'None
+NA   7892255   &lt;https://github.com/callahantiff/PheKnowLator/pkt/N707b36b2731f5ca97561eeb17e1fb039&gt;   NA   NA   NA
+RELATIONS   2057563   &lt;http://purl.obolibrary.org/obo/RO_0002002&gt;   has boundary   a relation between a material entity and a 2D immaterial entity (the boundary), in which the boundary delimits the material entity   None
+RELATIONS   958453   &lt;http://purl.obolibrary.org/obo/RO_0002444&gt;   parasite of   None   direct parasite of
+...
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td colspan="3"><b>OWL-NETS Builds</b><br>
+	  The OWL-NETS files have undergone a transformation decodes all OWL semantics in order to create a<br>
+	  graph that only contains biologically relevant nodes and edges and is much more useful for inductive<br>
+	  types of machine learning. For more information on this transformation see:<br><a href="https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0">https://github.com/callahantiff/PheKnowLator/wiki/OWL-NETS-2.0</a></i></td>
+</tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS.nt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This N-Triples formatted file contains the OWL-NETS transformed build.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+&lt;http://purl.obolibrary.org/obo/MONDO_0014305&gt; &lt;http://purl.obolibrary.org/obo/RO_0002200&gt; &lt;http://purl.obolibrary.org/obo/HP_0001336&gt; .
+&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000649544&gt; &lt;http://www.w3.org/2000/01/rdf-schema#subClassOf&gt; &lt;http://purl.obolibrary.org/obo/SO_0000673&gt; .
+&lt;http://purl.obolibrary.org/obo/CHEBI_154851&gt; &lt;http://www.w3.org/2000/01/rdf-schema#subClassOf&gt; &lt;http://purl.obolibrary.org/obo/CHEBI_50699&gt; .
+&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000422544&gt; &lt;http://www.w3.org/2000/01/rdf-schema#subClassOf&gt; &lt;http://purl.obolibrary.org/obo/SO_0001217&gt; .
+&lt;http://purl.obolibrary.org/obo/CHEBI_50131&gt; &lt;http://purl.obolibrary.org/obo/RO_0002436&gt; &lt;http://purl.obolibrary.org/obo/GO_0010604&gt; .
+...
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_NetworkxMultiDiGraph.gpickle</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This file is a NetworkX MultiDiGraph representation of the same content that is stored in<br>
+	  the <code>XXXX_noOWL_OWLNETS.nt</code> file. Note that this representation includes keys for nodes and<br>
+	  edges (<code>node: key = URI; edge: predicate_key = MD5hash("s_uri" + "p_uri" + "o_uri")</code>).<br>
+	  Each edge also has a default weight of 0.0.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.</td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_decoding_dict.pkl</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This dictionary stores details about the OWL-NETS transformation. Specifically, it<br>
+	  contains metadata that can be used to reverse the transformation.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+{disjointWith:
+	(rdflib.term.BNode('N0fb945ed26b14180907e29b5ffa1403e'), rdflib.term.URIRef('http://www.w3.org/2002/07/owl#disjointWith'), rdflib.term.BNode('N4a694a93a05843c3a0492587318538ca')),
+	(rdflib.term.URIRef('http://purl.obolibrary.org/obo/MONDO_0033946'), rdflib.term.URIRef('http://www.w3.org/2002/07/owl#disjointWith'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/MONDO_0033947')),
+	(rdflib.term.URIRef('http://purl.obolibrary.org/obo/UBERON_0001628'), rdflib.term.URIRef('http://www.w3.org/2002/07/owl#disjointWith'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/UBERON_0006764'))
+filtered_triples:
+	(rdflib.term.URIRef('https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000641330'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/RO_0001025'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/UBERON_0000178')),
+	(rdflib.term.URIRef('http://www.ncbi.nlm.nih.gov/gene/23362'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/RO_0002511'), rdflib.term.URIRef('https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000518315')),
+	(rdflib.term.URIRef('http://purl.obolibrary.org/obo/PR_Q6ZVK8'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/RO_0002436'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/CHEBI_63715'))
+... }
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_Triples_Identifiers.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This tab-delimited text file contains the same information as the <code>.nt</code> and <code>.gpickle</code> files,<br>
+	  but is organized into a common format used by many graph representation learning algorithms.<br>
+	  The file contains three columns, one for each part of a triple (i.e., subject, predicate, object),<br>
+	  where each identifier is the full resolvable URI.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+subject   predicate   object
+&lt;http://purl.obolibrary.org/obo/MONDO_0014305&gt;   &lt;http://purl.obolibrary.org/obo/RO_0002200&gt;   &lt;http://purl.obolibrary.org/obo/HP_0001336&gt;
+&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000649544&gt;   &lt;http://www.w3.org/2000/01/rdf-schema#subClassOf&gt;   &lt;http://purl.obolibrary.org/obo/SO_0000673&gt;
+&lt;http://purl.obolibrary.org/obo/CHEBI_154851&gt;   &lt;http://www.w3.org/2000/01/rdf-schema#subClassOf&gt;   &lt;http://purl.obolibrary.org/obo/CHEBI_50699&gt;
+&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000422544&gt;   &lt;http://www.w3.org/2000/01/rdf-schema#subClassOf&gt;   &lt;http://purl.obolibrary.org/obo/SO_0001217&gt;
+&lt;http://purl.obolibrary.org/obo/CHEBI_50131&gt;   &lt;http://purl.obolibrary.org/obo/RO_0002436&gt;   &lt;http://purl.obolibrary.org/obo/GO_0010604&gt;
+...
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_Triples_Integers.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This tab-delimited text file contains the same information as the <code>.nt</code> and <code>.gpickle</code> files,<br>
+	  but is organized into a common format used by many graph representation learning algorithms.<br>
+	  The file contains three columns, one for each part of a triple (i.e., subject, predicate, object),<br>
+	  where each identifier is the full resolvable URI. The primary difference between this file and the<br> <code>XXXX_noOWL_Triples_Identifiers.txt</code> file is that the identifier URIs have been mapped to integers.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+subject   predicate   object
+1   2   3
+4   5   6
+7   5   8
+9   5   10
+11   12   13
+...
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_Triples_Integer_Identifier_Map.json</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This JSON file contains a dictionary where the keys are node identifiers and the values are integers.<br>
+	  It stores the conversion from the <code>XXXX_noOWL_Triples_Identifiers.txt</code> file to the<br>
+	  <code>XXXX_noOWL_Triples_Integers.txt</code> file.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+{"&lt;http://purl.obolibrary.org/obo/CHEBI_59626&gt;": 763807,
+"&lt;http://purl.obolibrary.org/obo/CHEBI_138446&gt;": 763808,
+"&lt;http://purl.obolibrary.org/obo/GO_0039685&gt;": 763809,
+"&lt;http://purl.obolibrary.org/obo/CHEBI_37269&gt;": 763810,
+"&lt;http://purl.obolibrary.org/obo/HP_0025531&gt;": 763811
+...}
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_NodeLabels.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This tab-delimited <code>.txt</code> file contains metadata on all nodes and relations in the N-Triples, gpickle,<br>
+	  and <code>XXXX_OWLNETS_Triples_Identifiers.txt</code> files. It contains the following columns:<br>
+<ol>
+<li>entity_type (e.g., "NODES", "RELATIONS", or "NA" if not a <code>owl:Class</code>, <code>owl:NamedIndividual</code>,<br>
+	<code>owl:ObjectProperty</code>, or <code>owl:AnnotationProperty</code>)</li>
+<li>integer_id (e.g., 1 - the integer used to represent this URI in the Edge List output -- matches the<br>
+	integer assignment from the <code>XXXX_noOWL_Triples_Integers.txt</code> file)</li>
+<li>entity_uri (e.g., "GO_0048252")</li>
+<li>label (e.g., "lauric acid metabolic process")</li>
+<li>description/definition (e.g., "The chemical reactions and pathways involving lauric acid, a fatty<br>
+	acid with the formula CH3(CH2)10COOH. Derived from vegetable sources.")</li>
+<li>synonym (e.g., "lauric acid metabolism|n-dodecanoic acid metabolic process|n-dodecanoic<br>
+	acid metabolism")</li>
+</ol></td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+entity_type   integer_id   entity_uri   label   description/definition   synonym
+NODES   260743   &lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000651614&gt;   IL6ST-216   Transcript IL6ST-216 is classified as type 'nonsense_mediated_decay'.   None
+NODES   289592   &lt;https://www.ncbi.nlm.nih.gov/snp/rs116659770&gt;   NM_001440.4(EXTL3):c.1324G&gt;C (p.Val442Leu)   This variant is a germline single nucleotide variant located on chromosome 8 (NC_000008.11, start:28717383/stop:28717383 positions, cytogenetic location:8p21.1) and has clinical significance 'Benign/Likely benign'. This entry is for the GRCh38 and was last reviewed on Nov 20, 2020 with review status 'criteria provided, multiple submitters, no conflicts'.   None
+NODES   45199   &lt;https://www.ncbi.nlm.nih.gov/snp/rs375573986&gt;   NM_000098.3(CPT2):c.399A&gt;G (p.Pro133=)   This variant is a germline single nucleotide variant located on chromosome 1 (NC_000001.11, start:53210073/stop:53210073 positions, cytogenetic location:1p32.3) and has clinical significance 'Likely benign'. This entry is for the GRCh38 and was last reviewed on Aug 30, 2020 with review status 'criteria provided, multiple submitters, no conflicts'.   None
+RELATIONS   107080   &lt;http://purl.obolibrary.org/obo/RO_0002492&gt;   existence ends during   Relation between continuant c and occurrent s, such that every instance of c ceases to exist during some s, if it does not die prematurely.   ceases_to_exist_during
+RELATIONS   189912   &lt;http://purl.obolibrary.org/obo/VO_0000529&gt;   has vaccine adjuvant   a type of 'has vaccine component' relation that is specifically for vaccine adjuvant component   None
+...
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td colspan="3"><b>Purified OWL-NETS Builds</b><br>
+	  The purified version of an OWL-NETS build is designed to convert the base OWL-NETS build into a version<br>
+	  that is completing consistent with a specific construction approach. For example, if the build is<br>
+	  <code>instance</code>-based, then all <code>rdfs:subClassOf</code> relations are converted to <code>rdf:type</code> and for all triples where<br>
+	  an <code>rdfs:subClassOf</code> relation occurred we add <code>rdf:type</code> relations between the object of this triple and all<br>
+	  of its ancestors. For a <code>subclass</code>-based build, we implement the same procedure but replace all occurrences<br>
+	  of <code>rdf:type</code> with <code>rdfs:subClassOf</code>. Please note that these build types are considered experimental as we are<br>
+	  still in the process of fully testing them.</td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_XXXX_purified_OWLNETS.nt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This N-Triples formatted file contains the purified OWL-NETS transformed build.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+&lt;http://purl.obolibrary.org/obo/MONDO_0014305&gt; &lt;http://purl.obolibrary.org/obo/RO_0002200&gt; &lt;http://purl.obolibrary.org/obo/HP_0001336&gt; .
+&lt;http://purl.obolibrary.org/obo/CHEBI_50131&gt; &lt;http://purl.obolibrary.org/obo/RO_0002436&gt; &lt;http://purl.obolibrary.org/obo/GO_0010604&gt; .
+&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000551077&gt; &lt;http://purl.obolibrary.org/obo/RO_0001025&gt; &lt;http://purl.obolibrary.org/obo/CLO_0000652&gt; .
+&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000672281&gt; &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#type&gt; &lt;http://purl.obolibrary.org/obo/SO_0001503&gt; .
+&lt;http://purl.obolibrary.org/obo/MONDO_0011070&gt; &lt;http://purl.obolibrary.org/obo/RO_0002200&gt; &lt;http://purl.obolibrary.org/obo/HP_0002714&gt; .
+...
+</code></pre>
+  </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_XXXX_purified_NetworkxMultiDiGraph.gpickle</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This file is a NetworkX MultiDiGraph representation of the same content that is stored in the<br>
+	  <code>XXXX_OWLNETS_XXXX_purified_OWLNETS.nt</code> file. Note that this representation includes keys for nodes<br>
+	  and edges (<code>node: key = URI; edge: predicate_key = MD5hash("s_uri" + "p_uri" + "o_uri")</code>). Each edge<br>
+	  also has a default weight of 0.0.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.</td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_XXXX_purified_decoding_dict.pkl</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This dictionary stores details about the purified OWL-NETS transformation. Specifically, it<br>
+	  contains metadata that can be used to reverse the transformation.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+  <td>
+ <pre><code>
+{disjointWith:
+	(rdflib.term.BNode('N0fb945ed26b14180907e29b5ffa1403e'), rdflib.term.URIRef('http://www.w3.org/2002/07/owl#disjointWith'), rdflib.term.BNode('N4a694a93a05843c3a0492587318538ca')),
+	(rdflib.term.URIRef('http://purl.obolibrary.org/obo/MONDO_0033946'), rdflib.term.URIRef('http://www.w3.org/2002/07/owl#disjointWith'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/MONDO_0033947')),
+	(rdflib.term.URIRef('http://purl.obolibrary.org/obo/UBERON_0001628'), rdflib.term.URIRef('http://www.w3.org/2002/07/owl#disjointWith'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/UBERON_0006764'))
+filtered_triples:
+	(rdflib.term.URIRef('https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000641330'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/RO_0001025'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/UBERON_0000178')),
+	(rdflib.term.URIRef('http://www.ncbi.nlm.nih.gov/gene/23362'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/RO_0002511'), rdflib.term.URIRef('https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000518315')),
+	(rdflib.term.URIRef('http://purl.obolibrary.org/obo/PR_Q6ZVK8'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/RO_0002436'), rdflib.term.URIRef('http://purl.obolibrary.org/obo/CHEBI_63715'))
+... }
+ </code></pre>
+ </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_XXXX_purified_Triples_Identifiers.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This tab-delimited text file contains the same information as the <code>.nt</code> and <code>.gpickle</code> files,<br>
+	  but is organized into a common format used by many graph representation learning algorithms.<br>
+	  The file contains three columns, one for each part of a triple (i.e., subject, predicate, object),<br>
+	  where each identifier is the full resolvable URI.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+ <td>
+ <pre><code>
+subject   predicate   object
+&lt;http://purl.obolibrary.org/obo/MONDO_0014305&gt;   &lt;http://purl.obolibrary.org/obo/RO_0002200&gt;   &lt;http://purl.obolibrary.org/obo/HP_0001336&gt;
+&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000649544&gt;   &lt;http://www.w3.org/2000/01/rdf#type&gt;   &lt;http://purl.obolibrary.org/obo/SO_0000673&gt;
+&lt;http://purl.obolibrary.org/obo/CHEBI_154851&gt;   &lt;http://www.w3.org/2000/01/rdf#type&gt;   &lt;http://purl.obolibrary.org/obo/CHEBI_50699&gt;
+&lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000422544&gt;   &lt;http://www.w3.org/2000/01/rdf#type&gt;   &lt;http://purl.obolibrary.org/obo/SO_0001217&gt;
+&lt;http://purl.obolibrary.org/obo/CHEBI_50131&gt;   &lt;http://purl.obolibrary.org/obo/RO_0002436&gt;   &lt;http://purl.obolibrary.org/obo/GO_0010604&gt;
+...
+ </code></pre>
+ </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_XXXX_purified_Triples_Integers.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This tab-delimited text file contains the same information as the <code>.nt</code> and <code>.gpickle</code> files,<br>
+	  but is organized into a common format used by many graph representation learning algorithms.<br>
+	  The file contains three columns, one for each part of a triple (i.e., subject, predicate, object),<br>
+	  where each identifier is the full resolvable URI. The primary difference between this file and the<br>
+	  <code>XXXX_OWLNETS_XXXX_purified_Triples_Identifiers.txt</code> file is that the identifier URIs have been<br>
+	  mapped to integers.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+ <td>
+ <pre><code>
+subject   predicate   object
+1   2   3
+4   5   6
+7   5   8
+9   5   10
+11   12   13
+...
+ </code></pre>
+ </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_XXXX_purified_Triples_Integer_Identifier_Map.json</code></td>
+  <td rowspan="1"><i>Description</i></td>
+  <td>This JSON file contains a dictionary where the keys are node identifiers and the values are integers.<br>
+	  It stores the conversion from the <code>XXXX_OWLNETS_XXXX_purified_Triples_Identifiers.txt</code> file to the<br>
+	  <code>XXXX_OWLNETS_XXXX_purified_Triples_Integers.txt</code> file.</td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+ <td>
+ <pre><code>
+{"&lt;http://purl.obolibrary.org/obo/CHEBI_59626&gt;": 763807,
+"&lt;http://purl.obolibrary.org/obo/CHEBI_138446&gt;": 763808,
+"&lt;http://purl.obolibrary.org/obo/GO_0039685&gt;": 763809,
+"&lt;http://purl.obolibrary.org/obo/CHEBI_37269&gt;": 763810,
+"&lt;http://purl.obolibrary.org/obo/HP_0025531&gt;": 763811
+...}
+ </code></pre>
+ </td>
+</tr>
+<tr><td colspan="3"></td></tr>
+<tr>
+  <td rowspan="2"><code>XXXX_OWLNETS_XXXX_purified_NodeLabels.txt</code></td>
+  <td rowspan="1"><i>Description</i></td>
+    <td>This tab-delimited <code>.txt</code> file contains metadata on all nodes and relations in the N-Triples, gpickle,<br>
+		and <code>XXXX_OWLNETS_XXXX_purified_Triples_Identifiers.txt</code> files. It contains the following columns:<br>
+  <ol>
+  <li>entity_type (e.g., "NODES", "RELATIONS", or "NA" if not a <code>owl:Class</code>, <code>owl:NamedIndividual</code>,<br>
+	   <code>owl:ObjectProperty</code>, or <code>owl:AnnotationProperty</code>)</li>
+  <li>integer_id (e.g., 1 - the integer used to represent this URI in the Edge List output -- matches the<br>
+	  integer assignment from the <code>XXXX_OWLNETS_XXXX_purified_Triples_Integers.txt</code> file)</li>
+  <li>entity_uri (e.g., "GO_0048252")</li>
+  <li>label (e.g., "lauric acid metabolic process")</li>
+  <li>description/definition (e.g., "The chemical reactions and pathways involving lauric acid, a fatty<br>
+	  acid with the formula CH3(CH2)10COOH. Derived from vegetable sources.")</li>
+  <li>synonym (e.g., "lauric acid metabolism|n-dodecanoic acid metabolic process|n-dodecanoic<br>
+	  acid metabolism")</li>
+  </ol></td>
+</tr>
+<tr>
+  <td rowspan="1"><i>Example Output</i></td>
+ <td>
+ <pre><code>
+entity_type   integer_id   entity_uri   label   description/definition   synonym
+NODES   260743   &lt;https://uswest.ensembl.org/Homo_sapiens/Transcript/Summary?t=ENST00000651614&gt;   IL6ST-216   Transcript IL6ST-216 is classified as type 'nonsense_mediated_decay'.   None
+NODES   289592   &lt;https://www.ncbi.nlm.nih.gov/snp/rs116659770&gt;   NM_001440.4(EXTL3):c.1324G&gt;C (p.Val442Leu)   This variant is a germline single nucleotide variant located on chromosome 8 (NC_000008.11, start:28717383/stop:28717383 positions, cytogenetic location:8p21.1) and has clinical significance 'Benign/Likely benign'. This entry is for the GRCh38 and was last reviewed on Nov 20, 2020 with review status 'criteria provided, multiple submitters, no conflicts'.   None
+NODES   45199   &lt;https://www.ncbi.nlm.nih.gov/snp/rs375573986&gt;   NM_000098.3(CPT2):c.399A&gt;G (p.Pro133=)   This variant is a germline single nucleotide variant located on chromosome 1 (NC_000001.11, start:53210073/stop:53210073 positions, cytogenetic location:1p32.3) and has clinical significance 'Likely benign'. This entry is for the GRCh38 and was last reviewed on Aug 30, 2020 with review status 'criteria provided, multiple submitters, no conflicts'.   None
+RELATIONS   107080   &lt;http://purl.obolibrary.org/obo/RO_0002492&gt;   existence ends during   Relation between continuant c and occurrent s, such that every instance of c ceases to exist during some s, if it does not die prematurely.   ceases_to_exist_during
+RELATIONS   189912   &lt;http://purl.obolibrary.org/obo/VO_0000529&gt;   has vaccine adjuvant   a type of 'has vaccine component' relation that is specifically for vaccine adjuvant component   None
+...
+ </code></pre>
+ </td>
+</tr>
 </table> 
 
 
