@@ -33,7 +33,7 @@ An ontology or knowledge graph built using OWL using contains two types of entit
 
 #### OWL:Class  
 
-**Scenario 1: `owl unionOf` constructor**. 
+#### Scenario 1: `owl unionOf` constructor
 
 ```owl
 <!-- http://purl.obolibrary.org/obo/CL_0000995 -->
@@ -64,7 +64,7 @@ CL_0000995, rdfs:subClassOf, CL_0001060
 
 <br>
 
-**Scenario 2: `owl intersectionOf` constructor**  
+#### Scenario 2: `owl intersectionOf` constructor  
 
 ```owl
 <!-- http://purl.obolibrary.org/obo/HP_0000340 -->
@@ -108,7 +108,7 @@ HP_0000340, rdfs:subClassOf, HP_0000290
 
 <br>
 
-**Scenario 3: `owl restriction`**
+#### Scenario 3: `owl restriction`
 
 ```owl
 <!-- http://purl.obolibrary.org/obo/GO_0000785 -->
@@ -137,7 +137,7 @@ GO_0000785, rdfs:subClassOf, GO_0110165
 
 #### OWL:Axioms
 
-**Scenario 1: `owl:annotatedSource` and `owl:annotatedTarget` are not anonymous**. 
+#### Scenario 1: `owl:annotatedSource` and `owl:annotatedTarget` are not anonymous   
 ```owl
 <owl:Axiom>
     <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0002004"/>
@@ -158,7 +158,7 @@ CL_0002004, rdfs:subClassOf, CL_0000547
 
 <br>
 
-**Scenario 2: `owl:annotatedSource` is anonymous and `owl:annotatedTarget` is not**. 
+#### Scenario 2: `owl:annotatedSource` is anonymous and `owl:annotatedTarget` is not   
 
 ```OWL
 <owl:Axiom>
@@ -192,7 +192,7 @@ UBERON_0010757, BFO_0000050, NCBITaxon_9606
 
 <br>
 
-**Scenario 3: `owl:annotatedTarget` is anonymous and `owl:annotatedSource` is not**  
+#### Scenario 3: `owl:annotatedTarget` is anonymous and `owl:annotatedSource` is not   
 
 ```OWL
 <owl:Axiom>
@@ -218,7 +218,7 @@ UBERON_0002373, RO_0002202, UBERON_0010023
 
 <br>
 
-**Scenario 4: `owl:annotatedSource` and `owl:annotatedTarget` are both anonymous**  
+#### Scenario 4: `owl:annotatedSource` and `owl:annotatedTarget` are both anonymous    
 
 ```OWL
 <owl:Axiom>
