@@ -489,7 +489,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - STRING IDs ➞ PRO IDs 
 
 **Files:**  
-- Downloaded Data: [`Homo_sapiens.gene_info.gz`](https://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)     
+- Downloaded Data: [`hgnc_complete_set.txt`](http://ftp.ebi.ac.uk/pub/databases/genenames/hgnc/tsv/hgnc_complete_set.txt)     
 
 - Generated Data:  
   - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)    
