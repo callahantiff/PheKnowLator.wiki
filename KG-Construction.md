@@ -194,6 +194,32 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
 
 ```
 
+Please also note that for all builds prior to `v3.0.2`, there are `2,008` nodes in the `NodeLabels.txt` files that contain foreign characters. While there is now code in place to prevent this error from happening in the future, there is also a solution to account for the prior builds. The ([`bad_node_patch.json`](https://storage.googleapis.com/pheknowlator/archived_builds/bad_node_patch.json)) file contains a dictionary where the outer keys are the `entity_uri` and the puter values are another dictionary where the inner keys are `label` and `description/definition` and the inner values for these inner keys are the updated strings without foreign characters. An example of this dictionary is shown below:
+
+```python
+key = '<http://purl.obolibrary.org/obo/UBERON_0000468>'
+
+print(bad_node_patch[key])
+>>> {'label': 'multicellular organism', 'description/definition': 'Anatomical structure that is an individual member of a species and consists of more than one cell.'}
+```
+
+The code to identify the nodes with erroneous foreign characters is shown below:
+
+```python
+import re
+import pandas as pd
+
+# link to downloaded `NodeLabels.txt` file
+input_file = `'NodeLabels.txt'`
+
+# load data as Pandas DataFrame
+nodedf = pd.read_csv(input_file, sep='\t', header=0)
+
+# identify bad nodes and filter DataFrame so it only contains these rows
+nodedf['bad'] = nodedf['label'].apply(lambda x: re.search("[\u4e00-\u9FFF]", x) if not pd.isna(x) else None)
+nodedf_bad_nodes = nodedf[~pd.isna(nodedf['bad'])].drop_duplicates()
+```
+
 ##### Table. Knowledge Graph Build Output  
 
 <table>
