@@ -317,7 +317,7 @@
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
 **Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:
-- `Assembly` = "GRCH38"  
+- `Assembly` = "GRCh38"  
 - `ClinSigSimple` = `1`  
   - >1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"  
 - `ReviewStatus` in ["criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline"]        
