@@ -52,13 +52,13 @@ An ontology or knowledge graph built using OWL using contains two types of entit
 
 **[`http://purl.obolibrary.org/obo/CL_0000995`](http://purl.obolibrary.org/obo/CL_0000995)**   
 The OWL class `CL_0000995` (i.e. _CD34-positive, CD38-positive common myeloid progenitor OR CD34-positive, CD38-positive common lymphoid progenitor_) was built by taking the union:   
-- `CL_0001021` (i.e. _CD10-positive common lymphocyte precursor_)    
-- `CL_0001026` (i.e. _CD71-positive common myeloid precursor_)   
+- `CL_0001021` (i.e. _CD34-positive, CD38-positive common lymphoid progenitor_)    
+- `CL_0001026` (i.e. _CD34-positive, CD38-positive common myeloid progenitor_)   
 
 OWL-NETS would decode this class into: 
 ```OWL
-CL_0000995, rdfs:subClassOf, CL_0001021
-CL_0000995, rdfs:subClassOf, CL_0001026
+CL_0001021, rdfs:subClassOf, CL_0000995
+CL_0001026, rdfs:subClassOf, CL_0000995
 CL_0000995, rdfs:subClassOf, CL_0001060
 ```
 
