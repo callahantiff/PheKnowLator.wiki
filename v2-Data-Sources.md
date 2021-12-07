@@ -340,22 +340,258 @@
 >
 > Davis AP, Grondin CJ, Johnson RJ, Sciaky D, McMorran R, Wiegers J, Wiegers TC, Mattingly CJ. [The comparative toxicogenomics database: update 2019](https://academic.oup.com/nar/article-abstract/47/D1/D948/5106145). Nucleic Acids Research. 2018;47(D1):D948-54   
 
-**Usage:** Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included: 
-- `chemical-disease`: `DirectEvidence` != "" 
-- `chemical-gene`: `Organism` == "Homo sapiens", `GeneForms` == "gene", and `affects` not in `InteractionActions`
-- `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` <= "1.04e-47" (10th percentile)    
-- `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component" and `Interaction` <= "1.04e-47" (10th percentile)  
-- `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" and `Interaction` <= "1.04e-47" (10th percentile)  
-- `chemical-phenotype`: `DirectEvidence` != ""
-- `chemical-protein`: `Organism` == "Homo sapiens", `GeneForms` == "protein", and `affects` not in `InteractionActions`
-- `chemical-rna`: `Organism` == "Homo sapiens", `GeneForms` == "mRNA", and `affects` and `activity` not in `InteractionActions`
-- `gene-pathway` edges: `PathwayName` == `R-HSA-`
+**Usage:** Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:  
+- Chemical-Disease/Phenotype Relations    
+  - `chemical-disease`: `PubMedIDs` != "" 
+  - `chemical-phenotype`: `PubMedIDs` != ""
+- Chemical-Gene Relations  
+  - `chemical-gene`: `Organism` == "Homo sapiens", `GeneForms` == "gene", and `PubMedIDs` != "" 
+  - `chemical-protein`: `Organism` == "Homo sapiens", `GeneForms` == "protein", and `PubMedIDs` != "" 
+  - `chemical-rna`: `Organism` == "Homo sapiens", `GeneForms` == "mRNA", and `affects` and `PubMedIDs` != "" 
+- Chemical-GO Relations  
+  - `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` <= "1.04e-47" (10th percentile)    
+  - `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component" and `Interaction` <= "1.04e-47" (10th percentile)  
+  - `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" and `Interaction` <= "1.04e-47" (10th percentile)  
+- chemical-Pathway Relations  
+  - `chemical-pathway` edges: `column 5` == "Homo sapiens"
 
 **Downloaded Data:**  
 - Chemical-Gene Relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
 - Chemical-Disease/Phenotype Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
+- Chemical-GO Relations: [`CTD_chem_go_enriched.tsv.gz`](http://ctdbase.org/reports/CTD_chem_go_enriched.tsv.gz)   
+- Chemical-Pathway Relations: [`ChEBI2Reactome_All_Levels.txt`](https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt)    
 - Gene-Pathway Relations: [`CTD_genes_pathways.tsv.gz`](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz)  
-- Chemical-GO Relations: [`CTD_chem_go_enriched.tsv.gz`](http://ctdbase.org/reports/CTD_chem_go_enriched.tsv.gz)
+
+**Metadata:**  
+*Chemical-Gene/Protein/RNA Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="4" align="center"><i>chemical</i></td>
+</tr>
+<tr>
+  <td align="center">ChemicalName</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">ChemicalID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">CasRN</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td rowspan="4" align="center"><i>gene<br>rna<br>protein</i></td>
+</tr>
+<tr>
+  <td align="center">GeneSymbol</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">GeneSymbol</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">OrganismID</td>
+  <td align="center">CTD_OrganismID</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="5" align="center"><i>chemical-gene<br>chemical-rna<br>chemical-protein</i></td>
+</tr>
+<tr>
+  <td align="center">Interaction</td>
+  <td align="center">CTD_Interaction</td>
+</tr>
+<tr>
+  <td align="center">InferenceActions</td>
+  <td align="center">CTD_InferenceActions</td>
+</tr>
+<tr>
+  <td align="center">PubMedIDs</td>
+  <td align="center">CTD_PubMedIDs</td>
+</tr>
+<tr>
+  <td align="center">OrganismID</td>
+  <td align="center">CTD_OrganismID</td>
+</tr>
+<table> 
+
+<br> 
+   
+*Chemical-Disease/Phenotype Relations*    
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="4" align="center"><i>chemical</i></td>
+</tr>
+<tr>
+  <td align="center">ChemicalName</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">ChemicalID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">CasRN</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td rowspan="4" align="center"><i>disease<br>Phenotype</i></td>
+</tr>
+<tr>
+  <td align="center">DiseaseName</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">DiseaseID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">OmimIDs</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="5" align="center"><i>chemical-disease<br>chemical-phenotype</i></td>
+</tr>
+<tr>
+  <td align="center">DirectEvidence</td>
+  <td align="center">CTD_DirectEvidence</td>
+</tr>
+<tr>
+  <td align="center">InferenceScore</td>
+  <td align="center">CTD_InferenceScore</td>
+</tr>
+<tr>
+  <td align="center">PubMedIDs</td>
+  <td align="center">CTD_PubMedIDs</td>
+</tr>
+<tr>
+  <td align="center">InferenceGeneSymbol</td>
+  <td align="center">CTD_InferenceGeneSymbol</td>
+</tr>
+<table>
+
+<br> 
+   
+*Chemical-GO Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>gobp<br>gocc<br>gomf</i></td>
+</tr>
+<tr>
+  <td align="center">GOTermName</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">Ontology</td>
+  <td align="center">CTD_Ontology</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="8" align="center"><i>chemical-gobp<br>chemical-gocc<br>chemical-gomf</i></td>
+</tr>
+<tr>
+  <td align="center">HighestGOLevel</td>
+  <td align="center">CTD_HighestGOLeveln</td>
+</tr>
+<tr>
+  <td align="center">Pvalue</td>
+  <td align="center">CTD_Pvalue</td>
+</tr>
+<tr>
+  <td align="center">CorrectedPValue</td>
+  <td align="center">CTD_CorrectedPValue</td>
+</tr>
+<tr>
+  <td align="center">TargetMatchQty</td>
+  <td align="center">CTD_TargetMatchQty</td>
+</tr>
+<tr>
+  <td align="center">TargetTotalQty</td>
+  <td align="center">CTD_TargetTotalQty</td>
+</tr>
+<tr>
+  <td align="center">BackgroundMatchQty</td>
+  <td align="center">CTD_BackgroundMatchQty</td>
+</tr>
+<tr>
+  <td align="center">BackgroundTotalQty</td>
+  <td align="center">CTD_BackgroundTotalQty</td>
+</tr>
+<table>
+
+<br>
+
+*Chemical-Pathway Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>pathway</i></td>
+</tr>
+<tr>
+  <td align="center">ReactomeID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">Species</td>
+  <td align="center">CTD_Species</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>chemical-pathway</i></td>
+</tr>
+<tr>
+  <td align="center">EvidenceID</td>
+  <td align="center">CTD_EvidenceID</td>
+</tr>
+<tr>
+  <td align="center">Species</td>
+  <td align="center">CTD_Species</td>
+</tr>
+<table>
+
+<br> 
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
