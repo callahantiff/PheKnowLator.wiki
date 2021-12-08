@@ -983,7 +983,6 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 **Metadata:**  
 *Chemical-Pathway Relations*
-*Chemical-Pathway Relations*  
 <table>
 <tr>
   <th align="center">Type</th>
@@ -1021,6 +1020,64 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 <table>
 
 <br> 
+
+*Pathway-GO Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>pathway</i></td>
+</tr>
+<tr>
+  <td align="center">DBReference</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">TaxonID</td>
+  <td align="center">Reactome:TaxonID</td>
+</tr>
+<tr>
+  <td rowspan="5" align="center"><i>gobp<br>gocc<br>gomf</i></td>
+</tr>
+<tr>
+  <td align="center">GOID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">Aspect</td>
+  <td align="center">Reactome:Aspect</td>
+</tr>
+<tr>
+  <td align="center">TaxonID</td>
+  <td align="center">Reactome:TaxonID</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="4" align="center"><i>gobp-pathway<br>pathway-gocc<br>pathway-gomf</i></td>
+</tr>
+<tr>
+  <td align="center">EvidenceCode</td>
+  <td align="center">Reactome_EvidenceCode</td>
+</tr>
+<tr>
+  <td align="center">TaxonID</td>
+  <td align="center">Reactome_TaxonID</td>
+</tr>
+<tr>
+  <td align="center">AssignedBy</td>
+  <td align="center">Reactome_AssignedBy</td>
+</tr>
+<table>
+
+<br>
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
