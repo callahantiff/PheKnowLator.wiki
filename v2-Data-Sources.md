@@ -115,7 +115,69 @@
 - **[`GO`](http://geneontology.org/)**  
 - **[`UBERON`](https://uberon.github.io/)**
 
-**Other Human Phenotype Ontology Data Used:** [`phenotype.hpoa`](http://purl.obolibrary.org/obo/hp/hpoa/phenotype.hpoa)  
+**Other Human Phenotype Ontology Data Used:** [`phenotype.hpoa`](http://purl.obolibrary.org/obo/hp/hpoa/phenotype.hpoa)   
+
+  **Usage:** Utilized to create `disease-phenotype` edges. The original data is filtered such that only records meeting the following criteria 
+  were included:  
+    - `Qualifier` != "NOT" 
+
+  **Metadata:**  
+  *Disease-Phenotype Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>disease</i></td>
+</tr>
+<tr>
+  <td align="center">DiseaseName</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">DiseaseID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="8" align="center"><i>disease-phenotype</i></td>
+</tr>
+<tr>
+  <td align="center">Reference</td>
+  <td align="center">HPO_Reference</td>
+</tr>
+<tr>
+  <td align="center">Evidence</td>
+  <td align="center">HPO_Evidence</td>
+</tr>
+<tr>
+  <td align="center">Frequency</td>
+  <td align="center">HPO_Frequency</td>
+</tr>
+<tr>
+  <td align="center">Sex</td>
+  <td align="center">HPO_Sex</td>
+</tr>
+<tr>
+  <td align="center">Modifier</td>
+  <td align="center">HPO_Modifier</td>
+</tr>
+<tr>
+  <td align="center">Aspect</td>
+  <td align="center">HPO_Aspect</td>
+</tr>
+<tr>
+  <td align="center">Biocuration</td>
+  <td align="center">HPO_Biocuration</td>
+</tr>
+<table>
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
@@ -349,17 +411,16 @@
   - `chemical-protein`: `Organism` == "Homo sapiens", `GeneForms` == "protein", and `PubMedIDs` != "" 
   - `chemical-rna`: `Organism` == "Homo sapiens", `GeneForms` == "mRNA", and `affects` and `PubMedIDs` != "" 
 - Chemical-GO Relations  
-  - `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` <= "1.04e-47" (10th percentile)    
-  - `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component" and `Interaction` <= "1.04e-47" (10th percentile)  
-  - `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" and `Interaction` <= "1.04e-47" (10th percentile)  
-- chemical-Pathway Relations  
-  - `chemical-pathway` edges: `column 5` == "Homo sapiens"
+  - `chemical-GO biological process`: `PhenotypeName` == "Biological Process"  
+  - `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component"
+  - `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" 
+- Gene-Pathway Relations  
+  - `gene-pathway`: column[5] == "Homo sapiens"  
 
 **Downloaded Data:**  
 - Chemical-Gene Relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
 - Chemical-Disease/Phenotype Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
 - Chemical-GO Relations: [`CTD_chem_go_enriched.tsv.gz`](http://ctdbase.org/reports/CTD_chem_go_enriched.tsv.gz)   
-- Chemical-Pathway Relations: [`ChEBI2Reactome_All_Levels.txt`](https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt)    
 - Gene-Pathway Relations: [`CTD_genes_pathways.tsv.gz`](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz)  
 
 **Metadata:**  
@@ -524,7 +585,7 @@
 </tr>
 <tr>
   <td align="center">HighestGOLevel</td>
-  <td align="center">CTD_HighestGOLeveln</td>
+  <td align="center">CTD_HighestGOLevel</td>
 </tr>
 <tr>
   <td align="center">Pvalue</td>
@@ -554,7 +615,7 @@
 
 <br>
 
-*Chemical-Pathway Relations*  
+*Gene-Pathway Relations* 
 <table>
 <tr>
   <th align="center">Type</th>
@@ -568,28 +629,14 @@
   <td rowspan="3" align="center"><i>pathway</i></td>
 </tr>
 <tr>
-  <td align="center">ReactomeID</td>
+  <td align="center">PathwayName</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">PathwayID</td>
   <td align="center">dbxref</td>
 </tr>
-<tr>
-  <td align="center">Species</td>
-  <td align="center">CTD_Species</td>
-</tr>
-<tr>
-  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
-</tr>
-<tr>
-  <td rowspan="3" align="center"><i>chemical-pathway</i></td>
-</tr>
-<tr>
-  <td align="center">EvidenceID</td>
-  <td align="center">CTD_EvidenceID</td>
-</tr>
-<tr>
-  <td align="center">Species</td>
-  <td align="center">CTD_Species</td>
-</tr>
-<table>
+<table> 
 
 <br> 
 
@@ -607,7 +654,7 @@
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `EI` >= "1.0" (90th percentile). Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:      
+**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `diseaseType` != "group". Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:      
 - OMIM, ORPHA, UMLS, ICD ➞ DOID 
 - OMIM, ORPHA, UMLS, ICD ➞ HPO  
 
@@ -619,6 +666,108 @@
 - Generated Mapping Data:   
   - Disease Identifier Mapping: [`PHENOTPYE_HPO_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/PHENOTYPE_HPO_MAP.txt)   
   - Phenotype Identifier Mapping: [`DISEASE_DOID_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/DISEASE_MONDO_MAP.txt)      
+
+**Metadata:**  
+*Gene-Disease/Phenotype Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="5" align="center"><i>disease</i></td>
+</tr>
+<tr>
+  <td align="center">diseaseName</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">diseaseId</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">diseaseSemanticType</td>
+  <td align="center">DisGeNET_diseaseSematnicType</td>
+</tr>
+<tr>
+  <td align="center">diseaseClass</td>
+  <td align="center">DisGeNET_diseaseClass</td>
+</tr>
+<tr>
+  <td rowspan="5" align="center"><i>phenotype</i></td>
+</tr>
+<tr>
+  <td align="center">diseaseName</td>
+  <td align="center">synonym</td>
+</tr>
+<tr>
+  <td align="center">diseaseId</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">diseaseSemanticType</td>
+  <td align="center">DisGeNET_diseaseSematnicType</td>
+</tr>
+<tr>
+  <td align="center">diseaseClass</td>
+  <td align="center">DisGeNET_diseaseClass</td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>gene</i></td>
+</tr>
+<tr>
+  <td align="center">geneSymbol</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="10" align="center"><i>gene-disease</i></td>
+</tr>
+<tr>
+  <td align="center">DSI</td>
+  <td align="center">DisGeNET_DSI</td>
+</tr>
+<tr>
+  <td align="center">DPI</td>
+  <td align="center">DisGeNET_DPIe</td>
+</tr>
+<tr>
+  <td align="center">score</td>
+  <td align="center">DisGeNET_score</td>
+</tr>
+<tr>
+  <td align="center">EI</td>
+  <td align="center">DisGeNET_EI</td>
+</tr>
+<tr>
+  <td align="center">YearInitial</td>
+  <td align="center">DisGeNET_YearInitial</td>
+</tr>
+<tr>
+  <td align="center">YearFinal</td>
+  <td align="center">DisGeNET_YearFinal</td>
+</tr>
+<tr>
+  <td align="center">NofPmids</td>
+  <td align="center">DisGeNET_NofPmids</td>
+</tr>
+<tr>
+  <td align="center">NofSnps</td>
+  <td align="center">DisGeNET_NofSnps</td>
+</tr>
+<tr>
+  <td align="center">source</td>
+  <td align="center">DisGeNET_source</td>
+</tr>
+<table>
+
+<br>
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -671,6 +820,28 @@
 **Usage:** Utilized to create `gene-gene` edges.
   
 **Downloaded Data:** [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
+
+**Metadata:**  
+*Gene-Gene Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>gene-gene</i></td>
+</tr>
+<tr>
+  <td align="center">Weight</td>
+  <td align="center">GeneMania_Weight</td>
+</tr>
+<table>
+
+<br>
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
@@ -809,6 +980,47 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
   - Chemical-Pathway Relations: [`ChEBI2Reactome_All_Levels.txt`](https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt)  
   - Pathway-GO Relations: [`gene_association.reactome`](https://reactome.org/download/current/gene_association.reactome)
   - Protein-Pathway Relations: [`UniProt2Reactome_All_Levels.txt`](https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt)    
+
+**Metadata:**  
+*Chemical-Pathway Relations*
+*Chemical-Pathway Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>pathway</i></td>
+</tr>
+<tr>
+  <td align="center">ReactomeID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">Species</td>
+  <td align="center">Reactome_Species</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>chemical-pathway</i></td>
+</tr>
+<tr>
+  <td align="center">EvidenceID</td>
+  <td align="center">Reactome_EvidenceID</td>
+</tr>
+<tr>
+  <td align="center">Species</td>
+  <td align="center">Reactome_Species</td>
+</tr>
+<table>
+
+<br> 
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
