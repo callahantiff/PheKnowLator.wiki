@@ -853,12 +853,19 @@
 
 **Homepage:** **[`https://gtexportal.org/home/`](https://gtexportal.org/home/)**          
 **Citation:**  
-> Lonsdale J, Thomas J, Salvatore M, Phillips R, Lo E, Shad S, Hasz R, Walters G, Garcia F, Young N, Foster B. [The genotype-tissue expression (GTEx) project](http://www.nature.com/ng/journal/v45/n6/full/ng.2653.html). Nature Genetics. 2013;45(6):580
+> Lonsdale J, Thomas J, Salvatore M, Phillips R, Lo E, Shad S, Hasz R, Walters G, Garcia F, Young N, Foster B. [The genotype-tissue expression (GTEx) project](http://www.nature.com/ng/journal/v45/n6/full/ng.2653.html). Nature Genetics. 2013;45(6):580 
 
-**Usage:** Utilized to create edges between `protein-cell`, `protein-anatomy`, `rna-cell` and `rna-anatomy` entities. The original data were filtered such that only those edges where the median TPM was >=`1.0` and genes were of any type other than protein-coding were included. It should also be noted that we chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE)
->The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases).
-
-The file contains `54` unique tissue and/or cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON and EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
+**Usage:** Utilized to create edges between `protein-cell`, `protein-anatomy`, `rna-cell` and `rna-anatomy` entities.  
+- We chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE)
+>The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases).  
+- Zooma was utilized to automatically annotate the `154` unique tissues and cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON and EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
+- The original data is filtered such that only records meeting the following criteria were included:  
+  - Protein-Anatomy/Cell Relations      
+    - `protein-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy` and `column[7]` >=`1.0`
+    - `protein-Cell`: `column[3]` == `Evidence at protein level` and `column[x]` == `cell line` and `column[7]` >=`1.0`
+  - RNA-Anatomy/Cell Relations      
+    - `rna-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy` and `column[7]` >=`1.0`
+    - `rna-Cell`: `column[3]` == `Evidence at protein level` and `column[x]` == `cell line` and `column[7]` >=`1.0`
 
 **Files:**  
 - Downloaded Data: [`GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct`](https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz)
@@ -869,7 +876,57 @@ The file contains `54` unique tissue and/or cell types. GTEx provides [mappings]
 The final mapping set was combined with terms from the [Human Protein Atlas](https://www.proteinatlas.org/), see [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/t#human-protein-atlas) for more information.
    - All HPA tissue and cell type strings: [`HPA_tissues.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_tissues.txt) 
    - Final Term Mapping: [`HPA_GTEx_TISSUE_CELL_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEx_TISSUE_CELL_MAP.txt)   
-   - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt)
+   - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt)  
+
+**Metadata:**  
+*protein-anatomy/cell and rna-anatomy/cell Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>protein</i></td>
+</tr>
+<tr>
+  <td align="center">UniProtIDs</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>rna</i></td>
+</tr>
+<tr>
+  <td align="center">Ensembl_IDs</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>anatomy/cell</i></td>
+</tr>
+<tr>
+  <td align="center">Anatomy</td>
+  <td align="center">GTEx_Anatomy</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>protein-anatomy/cell<br>rna-anatomy/cell</i></td>
+</tr>
+<tr>
+  <td align="center">Expression_Value</td>
+  <td align="center">GTEx_Expression_Value</td>
+</tr>
+<tr>
+  <td align="center">Subcellular_Location</td>
+  <td align="center">GTEx_Subcellular_Location</td>
+</tr>
+<table>
+
+<br>
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -914,7 +971,16 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges. Evidence between gene and RNA expression in specific tissue types was derived by HPA, such that the [consensus normalized expression](https://www.proteinatlas.org/about/assays+annotation#normalization_rna) was `>=1.0`. Zooma was utilized to automatically annotate the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).   
+**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges.  
+- Evidence between gene and RNA expression in specific tissue types was derived by HPA
+- Zooma was utilized to automatically annotate the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).
+- The original data is filtered such that only records meeting the following criteria were included:  
+  - Protein-Anatomy/Cell Relations      
+    - `protein-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy` and `column[7]` >=`1.0`
+    - `protein-Cell`: `column[3]` == `Evidence at protein level` and `column[x]` == `cell line` and `column[7]` >=`1.0`
+  - RNA-Anatomy/Cell Relations      
+    - `rna-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy` and `column[7]` >=`1.0`
+    - `rna-Cell`: `column[3]` == `Evidence at protein level` and `column[x]` == `cell line` and `column[7]` >=`1.0` 
 
 **Files:**  
 - Downloaded Data: [`proteinatlas_search.tsv`](https://www.proteinatlas.org/api/search_download.php?search=&columns=g,eg,up,pe,rnatsm,rnaclsm,rnacasm,rnabrsm,rnabcsm,rnablsm,scl,t_RNA_adipose_tissue,t_RNA_adrenal_gland,t_RNA_amygdala,t_RNA_appendix,t_RNA_basal_ganglia,t_RNA_bone_marrow,t_RNA_breast,t_RNA_cerebellum,t_RNA_cerebral_cortex,t_RNA_cervix,_uterine,t_RNA_colon,t_RNA_corpus_callosum,t_RNA_ductus_deferens,t_RNA_duodenum,t_RNA_endometrium_1,t_RNA_epididymis,t_RNA_esophagus,t_RNA_fallopian_tube,t_RNA_gallbladder,t_RNA_heart_muscle,t_RNA_hippocampal_formation,t_RNA_hypothalamus,t_RNA_kidney,t_RNA_liver,t_RNA_lung,t_RNA_lymph_node,t_RNA_midbrain,t_RNA_olfactory_region,t_RNA_ovary,t_RNA_pancreas,t_RNA_parathyroid_gland,t_RNA_pituitary_gland,t_RNA_placenta,t_RNA_pons_and_medulla,t_RNA_prostate,t_RNA_rectum,t_RNA_retina,t_RNA_salivary_gland,t_RNA_seminal_vesicle,t_RNA_skeletal_muscle,t_RNA_skin_1,t_RNA_small_intestine,t_RNA_smooth_muscle,t_RNA_spinal_cord,t_RNA_spleen,t_RNA_stomach_1,t_RNA_testis,t_RNA_thalamus,t_RNA_thymus,t_RNA_thyroid_gland,t_RNA_tongue,t_RNA_tonsil,t_RNA_urinary_bladder,t_RNA_vagina,t_RNA_B-cells,t_RNA_dendritic_cells,t_RNA_granulocytes,t_RNA_monocytes,t_RNA_NK-cells,t_RNA_T-cells,t_RNA_total_PBMC,cell_RNA_A-431,cell_RNA_A549,cell_RNA_AF22,cell_RNA_AN3-CA,cell_RNA_ASC_diff,cell_RNA_ASC_TERT1,cell_RNA_BEWO,cell_RNA_BJ,cell_RNA_BJ_hTERT+,cell_RNA_BJ_hTERT+_SV40_Large_T+,cell_RNA_BJ_hTERT+_SV40_Large_T+_RasG12V,cell_RNA_CACO-2,cell_RNA_CAPAN-2,cell_RNA_Daudi,cell_RNA_EFO-21,cell_RNA_fHDF/TERT166,cell_RNA_HaCaT,cell_RNA_HAP1,cell_RNA_HBEC3-KT,cell_RNA_HBF_TERT88,cell_RNA_HDLM-2,cell_RNA_HEK_293,cell_RNA_HEL,cell_RNA_HeLa,cell_RNA_Hep_G2,cell_RNA_HHSteC,cell_RNA_HL-60,cell_RNA_HMC-1,cell_RNA_HSkMC,cell_RNA_hTCEpi,cell_RNA_hTEC/SVTERT24-B,cell_RNA_hTERT-HME1,cell_RNA_HUVEC_TERT2,cell_RNA_K-562,cell_RNA_Karpas-707,cell_RNA_LHCN-M2,cell_RNA_MCF7,cell_RNA_MOLT-4,cell_RNA_NB-4,cell_RNA_NTERA-2,cell_RNA_PC-3,cell_RNA_REH,cell_RNA_RH-30,cell_RNA_RPMI-8226,cell_RNA_RPTEC_TERT1,cell_RNA_RT4,cell_RNA_SCLC-21H,cell_RNA_SH-SY5Y,cell_RNA_SiHa,cell_RNA_SK-BR-3,cell_RNA_SK-MEL-30,cell_RNA_T-47d,cell_RNA_THP-1,cell_RNA_TIME,cell_RNA_U-138_MG,cell_RNA_U-2_OS,cell_RNA_U-2197,cell_RNA_U-251_MG,cell_RNA_U-266/70,cell_RNA_U-266/84,cell_RNA_U-698,cell_RNA_U-87_MG,cell_RNA_U-937,cell_RNA_WM-115,blood_RNA_basophil,blood_RNA_classical_monocyte,blood_RNA_eosinophil,blood_RNA_gdT-cell,blood_RNA_intermediate_monocyte,blood_RNA_MAIT_T-cell,blood_RNA_memory_B-cell,blood_RNA_memory_CD4_T-cell,blood_RNA_memory_CD8_T-cell,blood_RNA_myeloid_DC,blood_RNA_naive_B-cell,blood_RNA_naive_CD4_T-cell,blood_RNA_naive_CD8_T-cell,blood_RNA_neutrophil,blood_RNA_NK-cell,blood_RNA_non-classical_monocyte,blood_RNA_plasmacytoid_DC,blood_RNA_T-reg,blood_RNA_total_PBMC,brain_RNA_amygdala,brain_RNA_basal_ganglia,brain_RNA_cerebellum,brain_RNA_cerebral_cortex,brain_RNA_hippocampal_formation,brain_RNA_hypothalamus,brain_RNA_midbrain,brain_RNA_olfactory_region,brain_RNA_pons_and_medulla,brain_RNA_thalamus&format=tsv)
@@ -923,7 +989,58 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 - Generated Data:  
   - Final Term Mapping: [`HPA_GTEx_TISSUE_CELL_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEx_TISSUE_CELL_MAP.txt)   
-  - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt)
+  - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt)  
+
+**Metadata:**  
+*protein-anatomy/cell and rna-anatomy/cell Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>protein</i></td>
+</tr>
+<tr>
+  <td align="center">UniProtIDs</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>rna</i></td>
+</tr>
+<tr>
+  <td align="center">Ensembl_IDs</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>anatomy/cell</i></td>
+</tr>
+<tr>
+  <td align="center">Anatomy</td>
+  <td align="center">HPA_Anatomy</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>protein-anatomy/cell<br>rna-anatomy/cell</i></td>
+</tr>
+<tr>
+  <td align="center">Expression_Value</td>
+  <td align="center">HPA_Expression_Value</td>
+</tr>
+<tr>
+  <td align="center">Subcellular_Location</td>
+  <td align="center">HPA_Subcellular_Location</td>
+</tr>
+<table>
+
+<br>
+
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -1130,7 +1247,43 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
   - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)  
   - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_PROTEIN_COFACTOR.txt) 
   - Protein-Catalyst Relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_PROTEIN_CATALYST.txt)       
-  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt)            
+  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt)  
+
+**Metadata:**  
+*Protein-Catalyst/Cofactor Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>protein</i></td>
+</tr>
+<tr>
+  <td align="center">UniProt_ID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">UniProt_Entry_Name</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>protein-catalyst<br>protein-cofactor</i></td>
+</tr>
+<tr>
+  <td align="center">Status</td>
+  <td align="center">Uniprot_Status</td>
+</tr>
+<table>
+
+<br>          
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
