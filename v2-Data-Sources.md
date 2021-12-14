@@ -1272,6 +1272,45 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <br>
 
+*Protein-Pathway Relations* 
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>pathway</i></td>
+</tr>
+<tr>
+  <td align="center">ReactomeID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">Species</td>
+  <td align="center">Reactome_Species</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>protein-pathway</i></td>
+</tr>
+<tr>
+  <td align="center">EvidenceID</td>
+  <td align="center">Reactome_EvidenceID</td>
+</tr>
+<tr>
+  <td align="center">Species</td>
+  <td align="center">Reactome_Species</td>
+</tr>
+<table>
+
+<br>
+
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
 <br>
@@ -1284,13 +1323,49 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
 
-**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700" (>90th percentile).    
+**Usage:** This data was used to create `protein-protein` edges. For analyses, we recommend filtering these edges such that only records with a `combined_score` >= "700" (>90th percentile) are included.        
 
 **Files:**  
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
 
 - Generated Data:          
-  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/STRING_PRO_ONTOLOGY_MAP.txt)     
+  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/STRING_PRO_ONTOLOGY_MAP.txt)    
+
+**Metadata:**  
+*Protein-Protein Relations*
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="3" align="center"><i>protein</i></td>
+</tr>
+<tr>
+  <td align="center">protein1</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">protein2</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="2" align="center"><i>protein-protein</i></td>
+</tr>
+<tr>
+  <td align="center">combined_score</td>
+  <td align="center">STRING_combined_score</td>
+</tr>
+<table>
+
+<br>   
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
  
