@@ -187,7 +187,8 @@
 - **[`GO`](http://geneontology.org/)**  
 - **[`UBERON`](https://uberon.github.io/)**
 
-**Other Human Phenotype Ontology Data Used:** [`phenotype.hpoa`](http://purl.obolibrary.org/obo/hp/hpoa/phenotype.hpoa)   
+**Files**  
+- Other Human Phenotype Ontology Data Used: [`phenotype.hpoa`](http://purl.obolibrary.org/obo/hp/hpoa/phenotype.hpoa)   
 
   **Usage:** Utilized to create `disease-phenotype` edges. The original data is filtered such that only records meeting the following criteria 
   were included:  
@@ -270,8 +271,6 @@
 - **[`HPO`](https://hpo.jax.org/)**
 - **[`UBERON`](https://uberon.github.io/)**     
 
-**Other Mondo Ontology Data Used:** [`DISEASE_MONDO_MAP.txt`](ADD ME HERE)  
-
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
 <br>
@@ -286,12 +285,12 @@
 
 **Usage:** Utilized to connect `pathways` to `GO biological processes`, `GO cellular components`, `GO molecular functions`, `Reactome pathways`. Several steps are taken in order to connect `Pathway Ontology` identifiers to `Reactome` pathways and `GO biological processes`. To connect `Pathway Ontology` identifiers to `Reactome` pathways, we use [ComPath Pathway Database Mappings](https://github.com/ComPath/resources/tree/master/mappings) developed by Daniel Domingo-Fernández ([PMID:30564458](https://www.ncbi.nlm.nih.gov/pubmed/30564458)).  
 
-**Files:**  
-- Downloaded Mapping Data:  
+**Files**  
+- Downloaded Mapping Data  
   - [`curated_mappings.txt`](http://compath.scai.fraunhofer.de/export_mappings)   
   - [`kegg_reactome.csv`](https://github.com/ComPath/resources/blob/master/mappings/kegg_reactome.csv)   
-- Generated Mapping Data: 
-  - `REACTOME_PW_GO_MAPPINGS.txt`
+- Generated Mapping Data 
+  - [`REACTOME_PW_GO_MAPPINGS.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/REACTOME_PW_GO_MAPPINGS.txt)
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -313,20 +312,18 @@
 **Notes:** A partial, human-only version of this ontology was used. Details on how this version of the ontology was generated can be found under the Protein Ontology section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb) Jupyter Notebook. 
 
 
-**Files:**  
-- Generated Human Versions of Protein Ontology (PRO): 
-  - `human_pro.owl`  
-  - `human_pro_closed.owl` (closed with [hermit reasoner](http://www.hermit-reasoner.com/)) 
+**Files**  
+- Generated Human Version Protein Ontology (PRO) 
+  - [`human_pro.owl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/human_pro.owl) (closed with [hermit reasoner](http://www.hermit-reasoner.com/)) 
 
 - Other PRO Data Used: [`promapping.txt`](https://proconsortium.org/download/current/promapping.txt)   
 
-- Generated Mapping Data:  
-  - Merged RNA, Gene, and PRO Identifiers: `Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt`  
-  - Merged Gene, RNA, Protein Map: `Merged_gene_rna_protein_identifiers.pkl`   
-  - Ensembl Transcript-PRO Identifier Mapping: `ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt` 
-  - Entrez Gene-PRO Identifier Mapping: `ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`  
-  - UniProt Accession-PRO Identifier Mapping: `UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`         
-  - STRING-PRO Identifier Mapping: `STRING_PRO_ONTOLOGY_MAP.txt`    
+- Generated Mapping Data  
+  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)    
+  - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt)  
+  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt)   
+  - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt)          
+  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/STRING_PRO_ONTOLOGY_MAP.txt)     
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -342,9 +339,10 @@
 
 **Usage:** Utilizing this ontology to connect all data sources in knowledge graph. Additionally, the ontology is queried prior to building the knowledge graph to identify all relations, their inverse properties, and their labels.  
 
-**Generated RO Data:** 
-- [`INVERSE_RELATIONS.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/INVERSE_RELATIONS.txt) 
-- [`RELATIONS_LABELS.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/RELATIONS_LABELS.txt)  
+**Files**  
+- Generated RO Data  
+  - [`INVERSE_RELATIONS.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/INVERSE_RELATIONS.txt) 
+  - [`RELATIONS_LABELS.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/RELATIONS_LABELS.txt)  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)         
 
@@ -360,8 +358,8 @@
 
 **Usage:** Utilized to connect `transcripts` and other genomic material like `genes` and `variants`.  
 
-**Files:**  
-- Generated Mapping Data:  
+**Files**  
+- Generated Mapping Data  
   - [`genomic_sequence_ontology_mappings.xlsx`](https://storage.googleapis.com/pheknowlator/curated_data/genomic_sequence_ontology_mappings.xlsx) 
   - [`SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/SO_GENE_TRANSCRIPT_VARIANT_TYPE_MAPPING.txt) 
  
@@ -436,7 +434,8 @@
   - <u>Labels</u>: string labels using the `RDFS:label` object property  
   - <u>Synonyms</u>: track down all synonyms using all `synonym` object properties  
 
-**Generated Data:** [`MESH_CHEBI_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/MESH_CHEBI_MAP.txt)  
+**Files**  
+- Generated Data: [`MESH_CHEBI_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/MESH_CHEBI_MAP.txt)  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)          
 
@@ -455,8 +454,8 @@
 - Variant-Disease Relations   
 - Variant-Phenotype Relations          
 
-**Files:**   
-- Downloaded Data: 
+**Files**   
+- Downloaded Data 
   - [`variant_summary.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)  
   - [`submission_summary.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/submission_summary.txt.gz)  
   - [`disease_names`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/disease_names)
@@ -509,11 +508,12 @@
 - Gene-Pathway Relations  
   - `gene-pathway`: `column[5]` == "Homo sapiens"  
 
-**Downloaded Data:**  
-- Chemical-Gene Relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
-- Chemical-Disease/Phenotype Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
-- Chemical-GO Relations: [`CTD_chem_go_enriched.tsv.gz`](http://ctdbase.org/reports/CTD_chem_go_enriched.tsv.gz)   
-- Gene-Pathway Relations: [`CTD_genes_pathways.tsv.gz`](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz)  
+**Files**  
+- Downloaded Data    
+  - Chemical-Gene Relations: [`CTD_chem_gene_ixns.tsv.gz`](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)     
+  - Chemical-Disease/Phenotype Relations: [`CTD_chemicals_diseases.tsv.gz`](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)      
+  - Chemical-GO Relations: [`CTD_chem_go_enriched.tsv.gz`](http://ctdbase.org/reports/CTD_chem_go_enriched.tsv.gz)   
+  - Gene-Pathway Relations: [`CTD_genes_pathways.tsv.gz`](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz)  
 
 **Metadata:**  
 *Chemical-Gene/Protein/RNA Relations*  
@@ -750,12 +750,12 @@
 - OMIM, ORPHA, UMLS, ICD ➞ DOID 
 - OMIM, ORPHA, UMLS, ICD ➞ HPO  
 
-**Files:**  
-- Downloaded Data: 
+**Files**  
+- Downloaded Data 
   - Disease/Phenotype-Gene Relations: [`curated_gene_disease_associations.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/curated_gene_disease_associations.tsv.gz)
   - Disease Identifier Mapping: [`disease_mappings.tsv.gz`](https://www.disgenet.org/static/disgenet_ap1/files/downloads/disease_mappings.tsv.gz)    
 
-- Generated Mapping Data:   
+- Generated Mapping Data   
   - Disease Identifier Mapping: [`PHENOTPYE_HPO_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/PHENOTYPE_HPO_MAP.txt)   
   - Phenotype Identifier Mapping: [`DISEASE_DOID_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/DISEASE_MONDO_MAP.txt)      
 
@@ -882,13 +882,13 @@
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
 - STRING IDs ➞ PRO IDs 
   
-**Files:**  
-- Downloaded Data: 
+**Files**  
+- Downloaded Data 
   - [`Homo_sapiens.GRCh38.102.gtf`](ftp://ftp.ensembl.org/pub/release-102/gtf/homo_sapiens/Homo_sapiens.GRCh38.102.gtf.gz)
   - [`Homo_sapiens.GRCh38.102.uniprot.tsv.gz`](ftp://ftp.ensembl.org/pub/release-102/tsv/homo_sapiens/Homo_sapiens.GRCh38.102.uniprot.tsv.gz)   
   - [`Homo_sapiens.GRCh38.102.entrez.tsv.gz`](ftp://ftp.ensembl.org/pub/release-102/tsv/homo_sapiens/Homo_sapiens.GRCh38.102.entrez.tsv.gz)      
 
-- Generated Mapping Data:  
+- Generated Mapping Data  
   - Cleaned Ensembl Gene Set: [`ensembl_identifier_data_cleaned.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ensembl_identifier_data_cleaned.txt)   
   - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)   
   - Ensembl Transcript-PRO Identifier Mapping: [`ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENSEMBL_TRANSCRIPT_PROTEIN_ONTOLOGY_MAP.txt) 
@@ -910,8 +910,9 @@
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
 
 **Usage:** Utilized to create `gene-gene` edges.
-  
-**Downloaded Data:** [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
+
+**Files**  
+- Downloaded Data: [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
 
 **Metadata:**  
 *Gene-Gene Relations*  
@@ -959,12 +960,12 @@
     - `rna-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy`
     - `rna-Cell`: `column[3]` == `Evidence at protein level` and `column[4]` == `cell line`
 
-**Files:**  
+**Files**  
 - Downloaded Data: [`GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct`](https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz)
 
 - Mapping Results: [`zooma_tissue_cell_mapping_04JAN2020.xlsx`](https://storage.googleapis.com/pheknowlator/curated_data/zooma_tissue_cell_mapping_04JAN2020.xlsx)    
 
-- Generated Data:  
+- Generated Data  
 The final mapping set was combined with terms from the [Human Protein Atlas](https://www.proteinatlas.org/), see [here](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources/t#human-protein-atlas) for more information.
    - All HPA tissue and cell type strings: [`HPA_tissues.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_tissues.txt) 
    - Final Term Mapping: [`HPA_GTEx_TISSUE_CELL_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEx_TISSUE_CELL_MAP.txt)   
@@ -1044,10 +1045,10 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
 - STRING IDs ➞ PRO IDs 
 
-**Files:**  
+**Files**  
 - Downloaded Data: [`hgnc_complete_set.txt`](http://ftp.ebi.ac.uk/pub/databases/genenames/hgnc/tsv/hgnc_complete_set.txt)     
 
-- Generated Data:  
+- Generated Data  
   - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)    
   - Gene Symbol-Ensembl Transcript Identifier Mapping: [`GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/GENE_SYMBOL_ENSEMBL_TRANSCRIPT_MAP.txt)      
 
@@ -1074,12 +1075,12 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
     - `rna-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy`
     - `rna-Cell`: `column[3]` == `Evidence at protein level` and `column[4]` == `cell line`` 
 
-**Files:**  
+**Files**  
 - Downloaded Data: [`proteinatlas_search.tsv`](https://www.proteinatlas.org/api/search_download.php?search=&columns=g,eg,up,pe,rnatsm,rnaclsm,rnacasm,rnabrsm,rnabcsm,rnablsm,scl,t_RNA_adipose_tissue,t_RNA_adrenal_gland,t_RNA_amygdala,t_RNA_appendix,t_RNA_basal_ganglia,t_RNA_bone_marrow,t_RNA_breast,t_RNA_cerebellum,t_RNA_cerebral_cortex,t_RNA_cervix,_uterine,t_RNA_colon,t_RNA_corpus_callosum,t_RNA_ductus_deferens,t_RNA_duodenum,t_RNA_endometrium_1,t_RNA_epididymis,t_RNA_esophagus,t_RNA_fallopian_tube,t_RNA_gallbladder,t_RNA_heart_muscle,t_RNA_hippocampal_formation,t_RNA_hypothalamus,t_RNA_kidney,t_RNA_liver,t_RNA_lung,t_RNA_lymph_node,t_RNA_midbrain,t_RNA_olfactory_region,t_RNA_ovary,t_RNA_pancreas,t_RNA_parathyroid_gland,t_RNA_pituitary_gland,t_RNA_placenta,t_RNA_pons_and_medulla,t_RNA_prostate,t_RNA_rectum,t_RNA_retina,t_RNA_salivary_gland,t_RNA_seminal_vesicle,t_RNA_skeletal_muscle,t_RNA_skin_1,t_RNA_small_intestine,t_RNA_smooth_muscle,t_RNA_spinal_cord,t_RNA_spleen,t_RNA_stomach_1,t_RNA_testis,t_RNA_thalamus,t_RNA_thymus,t_RNA_thyroid_gland,t_RNA_tongue,t_RNA_tonsil,t_RNA_urinary_bladder,t_RNA_vagina,t_RNA_B-cells,t_RNA_dendritic_cells,t_RNA_granulocytes,t_RNA_monocytes,t_RNA_NK-cells,t_RNA_T-cells,t_RNA_total_PBMC,cell_RNA_A-431,cell_RNA_A549,cell_RNA_AF22,cell_RNA_AN3-CA,cell_RNA_ASC_diff,cell_RNA_ASC_TERT1,cell_RNA_BEWO,cell_RNA_BJ,cell_RNA_BJ_hTERT+,cell_RNA_BJ_hTERT+_SV40_Large_T+,cell_RNA_BJ_hTERT+_SV40_Large_T+_RasG12V,cell_RNA_CACO-2,cell_RNA_CAPAN-2,cell_RNA_Daudi,cell_RNA_EFO-21,cell_RNA_fHDF/TERT166,cell_RNA_HaCaT,cell_RNA_HAP1,cell_RNA_HBEC3-KT,cell_RNA_HBF_TERT88,cell_RNA_HDLM-2,cell_RNA_HEK_293,cell_RNA_HEL,cell_RNA_HeLa,cell_RNA_Hep_G2,cell_RNA_HHSteC,cell_RNA_HL-60,cell_RNA_HMC-1,cell_RNA_HSkMC,cell_RNA_hTCEpi,cell_RNA_hTEC/SVTERT24-B,cell_RNA_hTERT-HME1,cell_RNA_HUVEC_TERT2,cell_RNA_K-562,cell_RNA_Karpas-707,cell_RNA_LHCN-M2,cell_RNA_MCF7,cell_RNA_MOLT-4,cell_RNA_NB-4,cell_RNA_NTERA-2,cell_RNA_PC-3,cell_RNA_REH,cell_RNA_RH-30,cell_RNA_RPMI-8226,cell_RNA_RPTEC_TERT1,cell_RNA_RT4,cell_RNA_SCLC-21H,cell_RNA_SH-SY5Y,cell_RNA_SiHa,cell_RNA_SK-BR-3,cell_RNA_SK-MEL-30,cell_RNA_T-47d,cell_RNA_THP-1,cell_RNA_TIME,cell_RNA_U-138_MG,cell_RNA_U-2_OS,cell_RNA_U-2197,cell_RNA_U-251_MG,cell_RNA_U-266/70,cell_RNA_U-266/84,cell_RNA_U-698,cell_RNA_U-87_MG,cell_RNA_U-937,cell_RNA_WM-115,blood_RNA_basophil,blood_RNA_classical_monocyte,blood_RNA_eosinophil,blood_RNA_gdT-cell,blood_RNA_intermediate_monocyte,blood_RNA_MAIT_T-cell,blood_RNA_memory_B-cell,blood_RNA_memory_CD4_T-cell,blood_RNA_memory_CD8_T-cell,blood_RNA_myeloid_DC,blood_RNA_naive_B-cell,blood_RNA_naive_CD4_T-cell,blood_RNA_naive_CD8_T-cell,blood_RNA_neutrophil,blood_RNA_NK-cell,blood_RNA_non-classical_monocyte,blood_RNA_plasmacytoid_DC,blood_RNA_T-reg,blood_RNA_total_PBMC,brain_RNA_amygdala,brain_RNA_basal_ganglia,brain_RNA_cerebellum,brain_RNA_cerebral_cortex,brain_RNA_hippocampal_formation,brain_RNA_hypothalamus,brain_RNA_midbrain,brain_RNA_olfactory_region,brain_RNA_pons_and_medulla,brain_RNA_thalamus&format=tsv)
 
 - Mapping Results: [`zooma_tissue_cell_mapping_04JAN2020.xlsx`](https://storage.googleapis.com/pheknowlator/curated_data/zooma_tissue_cell_mapping_04JAN2020.xlsx)    
 
-- Generated Data:  
+- Generated Data  
   - Final Term Mapping: [`HPA_GTEx_TISSUE_CELL_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEx_TISSUE_CELL_MAP.txt)   
   - Final RNA, Gene, Protein-Tissues and Cell Types Relations: [`HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/HPA_GTEX_RNA_GENE_PROTEIN_EDGES.txt)  
 
@@ -1156,10 +1157,10 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
 - STRING IDs ➞ PRO IDs  
 
-**Files:**  
+**Files**  
 - Downloaded Data: [`Homo_sapiens.gene_info.gz`](https://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)   
 
-- Generated Data:   
+- Generated Data   
   - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)  
   - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt)
   - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt) 
@@ -1184,8 +1185,8 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - `GO Molecular Function-Pathway`: `column[5]` startswith "REACTOME", `column[8]` == "F", `column[12]` == "taxon:9606", and `column[3]` not in `["NOT"]`    
 - `protein-pathway`: `column[5]` == "Homo sapiens"  
 
-**Files:**  
-- Downloaded Data:  
+**Files**  
+- Downloaded Data  
   - Chemical-Pathway Relations: [`ChEBI2Reactome_All_Levels.txt`](https://reactome.org/download/current/ChEBI2Reactome_All_Levels.txt)  
   - Pathway-GO Relations: [`gene_association.reactome`](https://reactome.org/download/current/gene_association.reactome)
   - Protein-Pathway Relations: [`UniProt2Reactome_All_Levels.txt`](https://reactome.org/download/current/UniProt2Reactome_All_Levels.txt)    
@@ -1345,11 +1346,10 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 **Usage:** This data was used to create `protein-protein` edges. For analyses, we recommend filtering these edges such that only records with a `combined_score` >= "700" (>90th percentile) are included.        
 
-**Files:**  
+**Files**  
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
 
-- Generated Data:          
-  - STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/STRING_PRO_ONTOLOGY_MAP.txt)    
+- Generated Data: STRING-PRO Identifier Mapping: [`STRING_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/STRING_PRO_ONTOLOGY_MAP.txt)    
 
 **Metadata:**  
 *Protein-Protein Relations*
@@ -1409,12 +1409,12 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
 - STRING IDs ➞ PRO IDs      
 
-**Files:**  
-- Downloaded Data:  
+**Files**  
+- Downloaded Data  
   - Cofactor and Catalyst relations: [`Cofactor/Catalyst Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Centry%20name%2Creviewed%2Cdatabase(PRO)%2Cchebi(Cofactor)%2Cchebi(Catalytic%20activity))    
   - UniProt Identifier Mapping: [`UniProt Identifier Query Results`](https://www.uniprot.org/uniprot/?query=&fil=organism%3A%22Homo%20sapiens%20(Human)%20%5B9606%5D%22&columns=id%2Cdatabase(GeneID)%2Cdatabase(Ensembl)%2Cdatabase(HGNC)%2Cgenes(PREFERRED)%2Cgenes(ALTERNATIVE))
 
-- Generated Data:  
+- Generated Data  
   - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)  
   - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_PROTEIN_COFACTOR.txt) 
   - Protein-Catalyst Relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_PROTEIN_CATALYST.txt)       
