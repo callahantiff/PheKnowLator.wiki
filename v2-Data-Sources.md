@@ -98,9 +98,9 @@
 **Other Gene Ontology Data Used:** [`goa_human.gaf.gz`](http://geneontology.org/gene-associations/goa_human.gaf.gz)  
 
   **Usage:** Utilized to create `protein-gobp`, `protein-gocc`, and `protein-gomf` edges. The original data is filtered such that only records meeting the following criteria were included:  
-    - `Protein-GO Biological Process`: `column[3]` not in `["NOT"]` and `column[8]` == `"P"` and `column[11]` == `"protein"` and `column[12]` == `"axon:9606"`  
-    - `Protein-GO Cellular Component`: `column[3]` not in `["NOT"]` and `column[8]` == `"C"` and `column[11]` == `"protein"` and `column[12]` == `"axon:9606"`  
-    - `Protein-GO Molecular Function`: `column[3]` not in `["NOT"]` and `column[8]` == `"F"` and `column[11]` == `"protein"` and `column[12]` == `"axon:9606"`
+    - `Protein-GO Biological Process`: `column[3]` not in `["NOT"]` and `column[8]` == `"P"` and `column[11]` == `"protein"` and `column[12]` == `"taxon:9606"`  
+    - `Protein-GO Cellular Component`: `column[3]` not in `["NOT"]` and `column[8]` == `"C"` and `column[11]` == `"protein"` and `column[12]` == `"taxon:9606"`  
+    - `Protein-GO Molecular Function`: `column[3]` not in `["NOT"]` and `column[8]` == `"F"` and `column[11]` == `"protein"` and `column[12]` == `"taxon:9606"`
 
   **Metadata:**  
   *GO-BP, GO-CC, and GO-MF Relations*  
@@ -270,7 +270,7 @@
 - **[`HPO`](https://hpo.jax.org/)**
 - **[`UBERON`](https://uberon.github.io/)**     
 
-**Other Mondo Ontology Data Used:** [`Mondo_DOID_Identifier_Map.pkl`](ADD ME HERE)  
+**Other Mondo Ontology Data Used:** [`DISEASE_MONDO_MAP.txt`](ADD ME HERE)  
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
@@ -450,15 +450,35 @@
 **Citation:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
-**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:
-- `Assembly` = "GRCh38"  
-- `ClinSigSimple` = `1`  
-  - >1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"  
-- `ReviewStatus` in ["criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline"]        
+**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data files (list under the *Downloaded Data* heading below) are combined and filtered to create the most robust file of variants. Detailed explanations of the steps performed can be found in the Clinvar Variant-Diseases and Phenotypes section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/19378cb89847880cfbfa5943a77f23ff77a87a36/notebooks/Data_Preparation.ipynb) notebook. The original data is filtered such that only records meeting the following criteria were included:  
+- Variant-Gene Relations   
+- Variant-Disease Relations   
+- Variant-Phenotype Relations          
 
 **Files:**   
-- Downloaded Data: [`variant_summary.txt.gz`](ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)     
+- Downloaded Data: 
+  - [`variant_summary.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)  
+  - [`submission_summary.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/submission_summary.txt.gz)  
+  - [`disease_names`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/disease_names)
+  - [`var_citations.txt`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/var_citations.txt)  
+  - [`allele_gene.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/allele_gene.txt.gz)  
+  - [`gene_specific_summary.txt`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/gene_specific_summary.txt)  
+  - [`gene_condition_source_id`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/gene_condition_source_id)   
+
 - Generated Edge Data: [`CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt)
+
+**Metadata:**  
+*Variant-Gene Relations*  
+
+<br>
+
+*Variant-Disease Relations*  
+
+<br>
+
+*Variant-Phenotype Relations*  
+
+<br>
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
