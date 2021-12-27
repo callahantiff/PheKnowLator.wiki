@@ -35,29 +35,21 @@ The figure below provides an overview of how the `resources/resource_info.txt`, 
 **Purpose:** This file is used as the master organizer for all project resources.   
 
 **File Format:** The program expects the information stored as a `"|"` delimited file:   
-- `Edge Type`: an edge label (node1-node2) matching Data Sources in the [ontology](#ontology-data) and [non-class edge](#edge-data) input files 
-- `Source labels`: Three `;`-separated items (e.g.`:`;`GO_`;`GO_`). The first item (i.e. ':') is a character that is used to split existing labels (e.g. `:` in `GO:1283834`), such that all characters that occur before that label are replaced by the content provided after the first and second ';' (i.e. 'GO_' and 'GO_'). _If the existing label is correct, type `;;`._   
-- `Data Type`: a label of `class` or `instance` provided for each node and separated by `-` (e.g. `class-class`)    
-- `Edge Relation`: a [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) identifier to be used as an edge between the nodes (e.g. [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)) 
-- `Subject URI`: a [Universal Resource Identifier](https://www.w3.org/Addressing/URL/uri-spec.html) that will be connected to the subject node in the <u>Edge Type</u> (e.g. `http://purl.obolibrary.org/obo/` or `http://purl.uniprot.org/geneid/`)  
-- `Object URI`: a [Universal Resource Identifier](https://www.w3.org/Addressing/URL/uri-spec.html) that will be connected to the object node in the <u>Edge Type</u> (e.g. `http://purl.obolibrary.org/obo/` or `http://purl.uniprot.org/geneid/`)    
-- `Delimiter`: a character used to split input text rows into columns (e.g. `t` for `tab-delimited` data or `,` for `comma-delimited` data)     
-- `Column Indices`: two column indices separated by `;` (e.g. `0;4` for the first and third columns in the input data source)   
-- `Identifier Maps`: a string which is used to indicate the index of the edge node column in the input data source that needs to be mapped to a different identifier and a file containing a column that contains the data to map to (e.g. `2:mapping_file_1.txt;4:mapping_file_2.txt` - means mapping data from the first node in the edge to the `0th` column in `mapping_file_1.txt` and data from the second node in the edge to the `4th` column in `mapping_file_2.txt`)    
-- `Evidence Criteria`: sets of 3 `::`-separated items, where each set is composed of three pieces of `;`-separated information (e.g. `4;!=;IEA::8;<;0.0001`):  
-  1. The index of the column to apply the evidence criteria to   
-      - `4` and `8` from the example above    
-  2. The operator (i.e. `==`, `!=`, `<`, `>`, `<=`, `>=`, `in`, `.startswith()`, `.endswith()`) to use when filtering  
-      - `!=` and `<` from the example above         
-  3. The value to filter on  (i.e. `int`, `float`, `str`, `[]`)      
-      - `IEA` and `0.0001` from the example above     
-- `Filter Criteria`: Sets of 3 `::`-separated items, where each set is composed of three pieces of `;`-separated information (e.g. `5;==;P::7;==;9606`):     
-  1. The index of the column to apply the filter criteria to     
-      - `5` and `7` from the example above  
-  2. The operator to use when filtering (i.e. `==`, `!=`, `<`, `>`, `<=`, `>=`, `in`, `.startswith()`, `.endswith()`) to use when filtering  
-    - `==` and `==` from the example above       
-  3. The value to filter on (i.e. `int`, `float`, `str`, `[]`)   
-      - `P` and `9606` from the example above.    
+- `EdgeType`: A string label for an edge (node1-node2; ex: 'gene-disease'). The label matches what is used in the `edge_source_list.txt` and `ontology_source_list.txt` files. 
+- `IdentifierPrefixInformation`: Three ";"-separated items used to update a prefix-identifier pair (e.g., :;GO_;GO_). The first item contains the character that separates existing prefixes and identifiers (e.g. ":" in GO:1283834). The second item contains the current prefix and the third item contains the new prefix (i.e. 'GO_' and 'GO_'). If there is no existing prefix (i.e., data source provides only an identifier), leave the second item empty and provide the prefix as the third item. If the existing prefix is correct, type ";;".     
+- `NodeDataTypes`:  A label of "class" or "entity" for each node in an edge separated by `-` (e.g. "class-class"). The "class" label represents nodes from ontologies and "entity" represents nodes from other data sources.      
+- `Relation`: A [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) CURIE (e.g., [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)).       
+- `Delimiter`: A character used to split input text rows into columns (e.g., `t` for `tab-delimited` data or `,` for `comma-delimited` data).       
+- `ColumnIndexes`: Two-column indices separated by `;` (e.g., `0;4` for the first and third columns in the input data source).     
+- `IdentifierMaps`: A string of mapping information for each node in an edge. For example, the string `"2:mapping_file_1.txt;4:mapping_file_2.txt"` means that the first node requires data contained in the 2nd column of the `mapping_file_1.txt` and the second node requires data from the 4th column in the `mapping_file_2.txt` file.      
+- `EvidenceCriteria`: Evidence criteria that can be used to filter an input data source (e.g., scores above a certain cut-off). An evidence set is composed of 3 pieces of ";"-separated information. Multiple evidence sets can be passed as demonstrated by the example above, where each set is separated by "::". Consider the following example: `"4;!=;IEA::8;<;0.0001"`:  
+  1. The index of the column to apply the evidence criteria to (e.g., "4" and "8" in the example above). 
+  2. The operator (i.e., `==`, `!=`, `<`, `>`, `<=`, `>=`, `in`, `.startswith()`, `.endswith()`) to use when filtering (e.g., `!=` and `<` in the example above)  
+  3. The value (i.e., `int`, `float`, `str`, `list`) to filter on (e.g., "IEA" and "0.0001" in the example above)         
+- `FilterCriteria`: Filtering criteria that can be used to filter an input data source (e.g., human proteins). An evidence set is composed of 3 pieces of ";"-separated information. ​Multiple filtering sets can be passed as demonstrated by the example above, where each set is separated by "::". Consider the following example: "5;==;P::7;==;9606":  
+  1. The index of the column to apply the evidence criteria to (e.g., "5" and "7" in the example above)  
+  2. The operator (i.e., `==`, `!=`, `<`, `>`, `<=`, `>=`, `in`, `.startswith()`, `.endswith()`) to use when filtering (e.g., `==` and `==` in the example above)  
+  3. The value (i.e., `int`, `float`, `str`, `list`) to filter on (e.g., "P" and "9606" in the example above)   
 
 <br>
 
