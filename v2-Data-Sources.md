@@ -1137,7 +1137,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
             
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/medgen/`](https://www.ncbi.nlm.nih.gov/medgen/)**      
 **Citation:**  
->Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
+>Louden DN. [Medgen: NCBI’s Portal to Information on Medical Conditions with a Genetic Component](https://www.tandfonline.com/doi/full/10.1080/02763869.2020.1726152?casa_token=FCd6xXiICg4AAAAA%3A-JKUAwWkKLa_LQ4Rc8PVA-pq17i-WjmNVl6MZepjxafeqmegSdn30jlCuLj6AW_WW4ZPGo2suw6L). Medical Reference Services Quarterly. 2020 Apr 2;39(2):183-91.  
    
 **Usage:** Parsing NCBI MeGen data to obtain mappings between MedGen identifiers and [Human Protein Ontology identifiers](#human-protein-ontology) and [Mondo Disease Ontology identifiers](#mondo-disease-ontology). This file is combined with data from the [`PHENOTPYE_HPO_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/PHENOTYPE_HPO_MAP.txt) and [`DISEASE_DOID_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/DISEASE_MONDO_MAP.txt) files. For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - MedGen IDs ➞ HP/MONDO IDs  
