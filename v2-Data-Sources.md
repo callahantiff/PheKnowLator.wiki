@@ -449,18 +449,13 @@
 **Citation:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
-**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data files (list under the *Downloaded Data* heading below) are combined and filtered to create the most robust file of variants. Detailed explanations of the steps performed can be found in the Clinvar Variant-Diseases and Phenotypes section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/19378cb89847880cfbfa5943a77f23ff77a87a36/notebooks/Data_Preparation.ipynb) notebook. The original data is filtered such that only records meeting the following criteria were included:  
-- Variant-Gene Relations   
-- Variant-Disease Relations   
-- Variant-Phenotype Relations          
+**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data files (list under the *Downloaded Data* heading below) are combined and filtered to create the most robust file of variants. Detailed explanations of the steps performed can be found in the Clinvar Variant-Diseases and Phenotypes section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/19378cb89847880cfbfa5943a77f23ff77a87a36/notebooks/Data_Preparation.ipynb) notebook. The original data are not filtered prior to constructing edges, but it is advised to apply filters from the available metadata prior to performing any downstream analyses.        
 
 **Files**   
 - Downloaded Data 
   - [`variant_summary.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)  
   - [`var_citations.txt`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/var_citations.txt)  
   - [`allele_gene.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/allele_gene.txt.gz)  
-  - [`gene_specific_summary.txt`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/gene_specific_summary.txt)  
-  - [`gene_condition_source_id`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/gene_condition_source_id)   
 
 - Generated Edge Data: [`CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt)
 
@@ -1132,6 +1127,29 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <br>
 
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)        
+
+<br>
+
+<img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/148005300-5989f62a-095e-4137-86b1-38ff80b98351.png">
+
+## NCBI MedGen 
+            
+**Homepage:** **[`https://www.ncbi.nlm.nih.gov/medgen/`](https://www.ncbi.nlm.nih.gov/medgen/)**      
+**Citation:**  
+>Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
+   
+**Usage:** Parsing NCBI MeGen data to obtain mappings between MedGen identifiers and [Human Protein Ontology identifiers](#human-protein-ontology) and [Mondo Disease Ontology identifiers](#mondo-disease-ontology). This file is combined with data from the [`PHENOTPYE_HPO_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/PHENOTYPE_HPO_MAP.txt) and [`DISEASE_DOID_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/DISEASE_MONDO_MAP.txt) files. For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+- MedGen IDs ➞ HP/MONDO IDs  
+- UMLS CUI IDs ➞ HP/MONDO IDs
+- OMIM IDs ➞ HP/MONDO IDs
+- Orphanet IDs ➞ HP/MONDO IDs  
+
+**Files**  
+- Downloaded Data: [`MGCONSO.RRF.gz`](https://ftp.ncbi.nlm.nih.gov/pub/medgen/MGCONSO.RRF.gz)   
+
+- Generated Data   
+  - Disease and Phenotype Identifier Map: [`MedGen_Disease_Phenotype_identifiers.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/MedGen_Disease_Phenotype_identifiers.txt)                
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
