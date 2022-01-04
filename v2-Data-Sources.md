@@ -874,6 +874,7 @@
 - Entrez Gene IDs ➞ PRO IDs
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
 - STRING IDs ➞ PRO IDs 
+- UniProt Protein Accession ➞ Entrez Gene IDs    
   
 **Files**  
 - Downloaded Data 
@@ -1037,6 +1038,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Entrez Gene IDs ➞ PRO IDs
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
 - STRING IDs ➞ PRO IDs 
+- UniProt Protein Accession ➞ Entrez Gene IDs    
 
 **Files**  
 - Downloaded Data: [`hgnc_complete_set.txt`](http://ftp.ebi.ac.uk/pub/databases/genenames/hgnc/tsv/hgnc_complete_set.txt)     
@@ -1131,6 +1133,39 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <br>
 
+<img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71196432-4db8bc00-224d-11ea-8751-563caaffe8a9.png">
+
+## NCBI Gene  
+            
+**Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
+**Citation:**  
+>Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
+   
+**Usage:** Parsing NCBI Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+- Ensembl Transcript IDs ➞ PRO IDs 
+- Gene Ensembl IDs ➞ Entrez Gene IDs  
+- Gene Ensembl IDs ➞ PRO IDs   
+- Gene Symbols ➞ Transcript Ensembl IDs 
+- Entrez Gene IDs ➞ Transcript Ensembl IDs  
+- Entrez Gene IDs ➞ PRO IDs
+- Protein Ensembl IDs ➞ UniProt Protein Accession  
+- STRING IDs ➞ PRO IDs  
+- UniProt Protein Accession ➞ Entrez Gene IDs    
+
+**Files**  
+- Downloaded Data: [`Homo_sapiens.gene_info.gz`](https://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)   
+
+- Generated Data   
+  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)  
+  - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt)
+  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt) 
+  - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt)  
+  - Uniprot Accession-Entrez Gene Identifier Mapping: [`UNIPROT_ACCESSION_ENTREZ_GENE_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_ACCESSION_ENTREZ_GENE_MAP.txt)              
+
+[**Return to Top**](#release-v200-knowledge-graph-data-sources)        
+
+<br>
+
 <img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/148005300-5989f62a-095e-4137-86b1-38ff80b98351.png">
 
 ## NCBI MedGen 
@@ -1150,37 +1185,6 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 - Generated Data   
   - Disease and Phenotype Identifier Map: [`MedGen_Disease_Phenotype_identifiers.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/MedGen_Disease_Phenotype_identifiers.txt)                
-
-[**Return to Top**](#release-v200-knowledge-graph-data-sources)        
-
-<br>
-
-<img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71196432-4db8bc00-224d-11ea-8751-563caaffe8a9.png">
-
-## NCBI Gene  
-            
-**Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
-**Citation:**  
->Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
-   
-**Usage:** Parsing NCBI Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
-- Ensembl Transcript IDs ➞ PRO IDs 
-- Gene Ensembl IDs ➞ Entrez Gene IDs  
-- Gene Ensembl IDs ➞ PRO IDs   
-- Gene Symbols ➞ Transcript Ensembl IDs 
-- Entrez Gene IDs ➞ Transcript Ensembl IDs  
-- Entrez Gene IDs ➞ PRO IDs
-- Protein Ensembl IDs ➞ UniProt Protein Accession  
-- STRING IDs ➞ PRO IDs  
-
-**Files**  
-- Downloaded Data: [`Homo_sapiens.gene_info.gz`](https://ftp.ncbi.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz)   
-
-- Generated Data   
-  - Merged Gene, RNA, Protein Map: [`Merged_gene_rna_protein_identifiers.pkl`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/Merged_gene_rna_protein_identifiers.pkl)  
-  - Entrez Gene-Ensembl Transcript Identifier Mapping: [`ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENTREZ_GENE_ENSEMBL_TRANSCRIPT_MAP.txt)
-  - Entrez Gene-PRO Identifier Mapping: [`ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENTREZ_GENE_PRO_ONTOLOGY_MAP.txt) 
-  - Ensembl Gene-Entrez Gene Identifier Mapping: [`ENSEMBL_GENE_ENTREZ_GENE_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/ENSEMBL_GENE_ENTREZ_GENE_MAP.txt)               
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)        
 
@@ -1424,6 +1428,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 - Entrez Gene IDs ➞ PRO IDs
 - Protein Ensembl IDs ➞ UniProt Protein Accession  
 - STRING IDs ➞ PRO IDs      
+- UniProt Protein Accession ➞ Entrez Gene IDs    
 
 **Files**  
 - Downloaded Data  
@@ -1435,6 +1440,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
   - Protein-Cofactor Relations: [`UNIPROT_PROTEIN_COFACTOR.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_PROTEIN_COFACTOR.txt) 
   - Protein-Catalyst Relations: [`UNIPROT_PROTEIN_CATALYST.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_PROTEIN_CATALYST.txt)       
   - UniProt Accession-PRO Identifier Mapping: [`UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_ACCESSION_PRO_ONTOLOGY_MAP.txt)  
+  - UniProt Accession-Entrez Gene Identifier Mapping: [`UNIPROT_ACCESSION_ENTREZ_GENE_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/UNIPROT_ACCESSION_ENTREZ_GENE_MAP.txt)  
 
 **Metadata:**  
 *Protein-Catalyst/Cofactor Relations*  
