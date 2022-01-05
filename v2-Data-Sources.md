@@ -471,15 +471,7 @@
   <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
 </tr>
 <tr>
-  <td rowspan="11" align="center"><i>variant</i></td>
-</tr>
-<tr>
-  <td align="center">Type</td>
-  <td align="center">Variant</td>
-</tr>
-<tr>
-  <td align="center">BioLink Class</td>
-  <td align="center">biolink:SequenceVariant</td>
+  <td rowspan="9" align="center"><i>variant</i></td>
 </tr>
 <tr>
   <td align="center">VariationID</td>
@@ -517,15 +509,7 @@
   <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
 </tr>
 <tr>
-  <td rowspan="16" align="center"><i>variant-gene</i></td>
-</tr>
-<tr>
-  <td align="center">Primary Edge Type</td>
-  <td align="center">gene-variant<br>variant-gene</td>
-</tr>
-<tr>
-  <td align="center">Biolink Relation</td>
-  <td align="center">biolink:causally_influences<br>biolink:causally_influenced_by</td>
+  <td rowspan="14" align="center"><i>variant-gene</i></td>
 </tr>
 <tr>
   <td align="center">Origin</td>
@@ -594,15 +578,7 @@
   <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
 </tr>
 <tr>
-  <td rowspan="11" align="center"><i>variant</i></td>
-</tr>
-<tr>
-  <td align="center">Type</td>
-  <td align="center">Variant</td>
-</tr>
-<tr>
-  <td align="center">BioLink Class</td>
-  <td align="center">biolink:SequenceVariant</td>
+  <td rowspan="9" align="center"><i>variant</i></td>
 </tr>
 <tr>
   <td align="center">VariationID</td>
@@ -637,15 +613,7 @@
   <td align="center">ClinVar_Category</td>
 </tr>
 <tr>
-  <td rowspan="4" align="center"><i>Disease/Phenotype</i></td>
-</tr>
-<tr>
-  <td align="center">Type</td>
-  <td align="center">Disease/Phenotype</td>
-</tr>
-<tr>
-  <td align="center">BioLink Class</td>
-  <td align="center">biolink:Disease/biolink:PhenotypicFeature</td>
+  <td rowspan="2" align="center"><i>Disease/Phenotype</i></td>
 </tr>
 <tr>
   <td align="center">Phenotype</td>
@@ -655,15 +623,7 @@
   <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
 </tr>
 <tr>
-  <td rowspan="16" align="center"><i>variant-disease/variant-phenotype</i></td>
-</tr>
-<tr>
-  <td align="center">Primary Edge Type</td>
-  <td align="center">variant-disease/variant-phenotype</td>
-</tr>
-<tr>
-  <td align="center">Biolink Relation</td>
-  <td align="center">biolink:causes_or_contributes_to_condition</td>
+  <td rowspan="14" align="center"><i>variant-disease/variant-phenotype</i></td>
 </tr>
 <tr>
   <td align="center">Origin</td>
