@@ -461,14 +461,263 @@
 
 **Metadata:**  
 *Variant-Gene Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="11" align="center"><i>variant</i></td>
+</tr>
+<tr>
+  <td align="center">Type</td>
+  <td align="center">Variant</td>
+</tr>
+<tr>
+  <td align="center">BioLink Class</td>
+  <td align="center">biolink:SequenceVariant</td>
+</tr>
+<tr>
+  <td align="center">VariationID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">RS# (dbSNP)</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">AlleleID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">RCVaccession</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">Type</td>
+  <td align="center">ClinVar_Type</td>
+</tr>
+<tr>
+  <td align="center">Assembly</td>
+  <td align="center">ClinVar_Assembly</td>
+</tr>
+<tr>
+  <td align="center">GenesPerAllelID</td>
+  <td align="center">ClinVar_GenesPerAllelID</td>
+</tr>
+<tr>
+  <td align="center">Category</td>
+  <td align="center">ClinVar_Category</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="16" align="center"><i>variant-gene</i></td>
+</tr>
+<tr>
+  <td align="center">Primary Edge Type</td>
+  <td align="center">gene-variant<br>variant-gene</td>
+</tr>
+<tr>
+  <td align="center">Biolink Relation</td>
+  <td align="center">biolink:causally_influences<br>biolink:causally_influenced_by</td>
+</tr>
+<tr>
+  <td align="center">Origin</td>
+  <td align="center">ClinVar_Origin</td>
+</tr>
+<tr>
+  <td align="center">OriginSimple</td>
+  <td align="center">ClinVar_OriginSimple</td>
+</tr>
+<tr>
+  <td align="center">SubmitterCategories</td>
+  <td align="center">ClinVar_SubmitterCategories</td>
+</tr>
+<tr>
+  <td align="center">NumberSubmissions</td>
+  <td align="center">ClinVar_NumberSubmissions</td>
+</tr>
+<tr>
+  <td align="center">ClinSigSimple</td>
+  <td align="center">ClinVar_ClinSigSimple</td>
+</tr>
+<tr>
+  <td align="center">ClinicalSignificance</td>
+  <td align="center">ClinVar_ClinicalSignificance</td>
+</tr>
+<tr>
+  <td align="center">ReviewStatus</td>
+  <td align="center">ClinVar_ReviewStatus</td>
+</tr>
+<tr>
+  <td align="center">LastEvaluated</td>
+  <td align="center">ClinVar_LastEvaluated</td>
+</tr>
+<tr>
+  <td align="center">TestedInGTR</td>
+  <td align="center">ClinVar_TestedInGTR</td>
+</tr>
+<tr>
+  <td align="center">Guidelines</td>
+  <td align="center">ClinVar_Guidelines</td>
+</tr>
+<tr>
+  <td align="center">Type</td>
+  <td align="center">ClinVar_Type</td>
+</tr>
+<tr>
+  <td align="center">OtherIDs</td>
+  <td align="center">ClinVar_OtherIDs</td>
+</tr>
+<tr>
+  <td align="center">Citation</td>
+  <td align="center">ClinVar_Citation</td>
+</tr>
+<table>
 
 <br>
 
-*Variant-Disease Relations*  
-
-<br>
-
-*Variant-Phenotype Relations*  
+*Variant-Disease / Variant-Phenotype Relations*  
+<table>
+<tr>
+  <th align="center">Type</th>
+  <th align="center">Source Column</th>
+  <th align="center">Metadata Variable Name</th>
+</tr>  
+<tr>
+  <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="11" align="center"><i>variant</i></td>
+</tr>
+<tr>
+  <td align="center">Type</td>
+  <td align="center">Variant</td>
+</tr>
+<tr>
+  <td align="center">BioLink Class</td>
+  <td align="center">biolink:SequenceVariant</td>
+</tr>
+<tr>
+  <td align="center">VariationID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">RS# (dbSNP)</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">AlleleID</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">RCVaccession</td>
+  <td align="center">dbxref</td>
+</tr>
+<tr>
+  <td align="center">Type</td>
+  <td align="center">ClinVar_Type</td>
+</tr>
+<tr>
+  <td align="center">Assembly</td>
+  <td align="center">ClinVar_Assembly</td>
+</tr>
+<tr>
+  <td align="center">GenesPerAllelID</td>
+  <td align="center">ClinVar_GenesPerAllelID</td>
+</tr>
+<tr>
+  <td align="center">Category</td>
+  <td align="center">ClinVar_Category</td>
+</tr>
+<tr>
+  <td rowspan="4" align="center"><i>Disease/Phenotype</i></td>
+</tr>
+<tr>
+  <td align="center">Type</td>
+  <td align="center">Disease/Phenotype</td>
+</tr>
+<tr>
+  <td align="center">BioLink Class</td>
+  <td align="center">biolink:Disease/biolink:PhenotypicFeature</td>
+</tr>
+<tr>
+  <td align="center">Phenotype</td>
+  <td align="center">ClinVar_Phenotype</td>
+</tr>
+<tr>
+  <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
+</tr>
+<tr>
+  <td rowspan="16" align="center"><i>variant-disease/variant-phenotype</i></td>
+</tr>
+<tr>
+  <td align="center">Primary Edge Type</td>
+  <td align="center">variant-disease/variant-phenotype</td>
+</tr>
+<tr>
+  <td align="center">Biolink Relation</td>
+  <td align="center">biolink:causes_or_contributes_to_condition</td>
+</tr>
+<tr>
+  <td align="center">Origin</td>
+  <td align="center">ClinVar_Origin</td>
+</tr>
+<tr>
+  <td align="center">OriginSimple</td>
+  <td align="center">ClinVar_OriginSimple</td>
+</tr>
+<tr>
+  <td align="center">SubmitterCategories</td>
+  <td align="center">ClinVar_SubmitterCategories</td>
+</tr>
+<tr>
+  <td align="center">NumberSubmissions</td>
+  <td align="center">ClinVar_NumberSubmissions</td>
+</tr>
+<tr>
+  <td align="center">ClinSigSimple</td>
+  <td align="center">ClinVar_ClinSigSimple</td>
+</tr>
+<tr>
+  <td align="center">ClinicalSignificance</td>
+  <td align="center">ClinVar_ClinicalSignificance</td>
+</tr>
+<tr>
+  <td align="center">ReviewStatus</td>
+  <td align="center">ClinVar_ReviewStatus</td>
+</tr>
+<tr>
+  <td align="center">LastEvaluated</td>
+  <td align="center">ClinVar_LastEvaluated</td>
+</tr>
+<tr>
+  <td align="center">TestedInGTR</td>
+  <td align="center">ClinVar_TestedInGTR</td>
+</tr>
+<tr>
+  <td align="center">Guidelines</td>
+  <td align="center">ClinVar_Guidelines</td>
+</tr>
+<tr>
+  <td align="center">Type</td>
+  <td align="center">ClinVar_Type</td>
+</tr>
+<tr>
+  <td align="center">OtherIDs</td>
+  <td align="center">ClinVar_OtherIDs</td>
+</tr>
+<tr>
+  <td align="center">Citation</td>
+  <td align="center">ClinVar_Citation</td>
+</tr>
+<table>
 
 <br>
 
