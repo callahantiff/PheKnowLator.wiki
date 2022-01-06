@@ -27,7 +27,7 @@ python3 generates_dependency_documents.py
 
 The figure below provides an overview of how the `resources/resource_info.txt`, `resources/ontology_source_list.txt`, and `resources/edge_source_list.txt` data sources are connected as well as how they work together.
 
-<a target="_blank" href="https://user-images.githubusercontent.com/8030363/100829717-4b7c4d00-341f-11eb-9e91-5d4de8b07c60.png"> <img src="https://user-images.githubusercontent.com/8030363/100829717-4b7c4d00-341f-11eb-9e91-5d4de8b07c60.png"></a> 
+<a target="_blank" href="https://user-images.githubusercontent.com/8030363/148424764-cccc5b10-dcd6-4ca4-9775-42182e98a453.png"> <img src="https://user-images.githubusercontent.com/8030363/148424764-cccc5b10-dcd6-4ca4-9775-42182e98a453.png"></a> 
   
 ***  
 **GitHub Repository Location:** [`resources/resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/resource_info.txt)  
@@ -35,18 +35,17 @@ The figure below provides an overview of how the `resources/resource_info.txt`, 
 **Purpose:** This file is used as the master organizer for all project resources.   
 
 **File Format:** The program expects the information stored as a `"|"` delimited file:   
-- `EdgeType`: A string label for an edge (node1-node2; ex: 'gene-disease'). The label matches what is used in the `edge_source_list.txt` and `ontology_source_list.txt` files. 
-- `IdentifierPrefixInformation`: Three ";"-separated items used to update a prefix-identifier pair (e.g., :;GO_;GO_). The first item contains the character that separates existing prefixes and identifiers (e.g. ":" in GO:1283834). The second item contains the current prefix and the third item contains the new prefix (i.e. 'GO_' and 'GO_'). If there is no existing prefix (i.e., data source provides only an identifier), leave the second item empty and provide the prefix as the third item. If the existing prefix is correct, type ";;".     
-- `NodeDataTypes`:  A label of "class" or "entity" for each node in an edge separated by `-` (e.g. "class-class"). The "class" label represents nodes from ontologies and "entity" represents nodes from other data sources.      
-- `Relation`: A [Relation Ontology](http://www.obofoundry.org/ontology/ro.html) CURIE (e.g., [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)).       
-- `Delimiter`: A character used to split input text rows into columns (e.g., `t` for `tab-delimited` data or `,` for `comma-delimited` data).       
-- `ColumnIndexes`: Two-column indices separated by `;` (e.g., `0;4` for the first and third columns in the input data source).     
-- `IdentifierMaps`: A string of mapping information for each node in an edge. For example, the string `"2:mapping_file_1.txt;4:mapping_file_2.txt"` means that the first node requires data contained in the 2nd column of the `mapping_file_1.txt` and the second node requires data from the 4th column in the `mapping_file_2.txt` file.      
-- `EvidenceCriteria`: Evidence criteria that can be used to filter an input data source (e.g., scores above a certain cut-off). An evidence set is composed of 3 pieces of ";"-separated information. Multiple evidence sets can be passed as demonstrated by the example above, where each set is separated by "::". Consider the following example: `"4;!=;IEA::8;<;0.0001"`:  
+- `edge_type`: A string label for an edge (node1-node2; ex: 'gene-disease'). The label matches what is used in the `edge_source_list.txt` and `ontology_source_list.txt` files. 
+- `prefixes`: A ";"-separated string where the first item is the final prefix for the subject node and the second is the final prefix for the object node. All prefixes should be the preferred prefix from the [BioRegistry](https://bioregistry.io/registry/).         
+- `relation`: An OBO Foundry ontology CURIE (e.g., [`RO_0000056`](http://www.ontobee.org/ontology/RO?iri=http://purl.obolibrary.org/obo/RO_0000056)).       
+- `delimiter`: A character used to split input text rows into columns (e.g., `t` for `tab-delimited` data or `,` for `comma-delimited` data).       
+- `column_indexes`: Two-column indices separated by `;` (e.g., `0;4` for the first and third columns in the input data source).     
+- `identifier_maps`: A string of mapping information for each node in an edge. For example, the string `"2:mapping_file_1.txt;4:mapping_file_2.txt"` means that the first node requires data contained in the 2nd column of the `mapping_file_1.txt` and the second node requires data from the 4th column in the `mapping_file_2.txt` file.      
+- `evidence_criteria`: Evidence criteria that can be used to filter an input data source (e.g., scores above a certain cut-off). An evidence set is composed of 3 pieces of ";"-separated information. Multiple evidence sets can be passed, where each set is separated by `::`. Consider the following example: `"4;!=;IEA::8;<;0.0001"`:  
   1. The index of the column to apply the evidence criteria to (e.g., "4" and "8" in the example above). 
   2. The operator (i.e., `==`, `!=`, `<`, `>`, `<=`, `>=`, `in`, `.startswith()`, `.endswith()`) to use when filtering (e.g., `!=` and `<` in the example above)  
   3. The value (i.e., `int`, `float`, `str`, `list`) to filter on (e.g., "IEA" and "0.0001" in the example above)         
-- `FilterCriteria`: Filtering criteria that can be used to filter an input data source (e.g., human proteins). An evidence set is composed of 3 pieces of ";"-separated information. ​Multiple filtering sets can be passed as demonstrated by the example above, where each set is separated by "::". Consider the following example: "5;==;P::7;==;9606":  
+- `filter_criteria`: Filtering criteria that can be used to filter an input data source (e.g., human proteins). An evidence set is composed of 3 pieces of ";"-separated information. ​Multiple filtering sets can be passed, where each set is separated by `::`. Consider the following example: "5;==;P::7;==;9606":  
   1. The index of the column to apply the evidence criteria to (e.g., "5" and "7" in the example above)  
   2. The operator (i.e., `==`, `!=`, `<`, `>`, `<=`, `>=`, `in`, `.startswith()`, `.endswith()`) to use when filtering (e.g., `==` and `==` in the example above)  
   3. The value (i.e., `int`, `float`, `str`, `list`) to filter on (e.g., "P" and "9606" in the example above)   
@@ -63,12 +62,12 @@ _NOTE._ You can also pass `dedup` as a **`Filtering Criteria`** (e.g. `2-0;dedup
 
 **TABLE:** An example `resource_info.txt` file is provided in the table below.
 
-Edge Type | Source labels | Data Type | Edge Relation | Subject URI | Object URI | Delimiter | Column Indices | Identifier Maps | Evidence Criteria | Filter Criteria
-:--: | :--: | :--: | -- | -- | -- | :--: | :--: | -- | -- | --
-chemical-gene|;MESH_;|class-entity|RO_0002434|http://purl.obolibrary.org/obo/|http://purl.uniprot.org/geneid/|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
-gene-gene|.;;|entity-entity|RO_0002434|http://purl.uniprot.org/geneid/|http://purl.uniprot.org/geneid/|' '|0;1|0:./resources/data_maps/STRING_ENTREZ_MAP.txt;1:./resources/data_maps/STRING_ENTREZ_MAP.txt|2;>=;700|None
-gene-gobp|;;|entity-class|BFO_0000056|http://purl.uniprot.org/geneid/|http://purl.obolibrary.org/obo/|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|8;==;P|12;==;taxon:9606
-pathway-disease|;;|entity-class|RO_0003302|https://reactome.org/content/detail/|http://purl.obolibrary.org/obo/|t|1;0|1:disease-dbxref-map|None|1;.startswith('R-HSA-');
+edge_type | prefixes | relation | delimiter | column_indexes | identifier_maps | evidence_criteria | filter_criteria
+:--: | :--: | :--: | :--: | :--: | -- | -- | --
+chemical-gene|CHEBI;NCBIGene|RO_0002434|t|1;4|0:./resources/data_maps/MESH_CHEBI_MAP.txt|None|7;==;9606
+gene-gene|NCBIGene;NCBIGene|RO_0002434|t|0;1|0:./resources/data_maps/STRING_ENTREZ_MAP.txt;1:./resources/data_maps/STRING_ENTREZ_MAP.txt|2;>=;700|None
+gene-gobp|NCBIGene;GO|BFO_0000056|t|1;4|0:./resources/edge_data/gene-go_goa_class_data.txt|8;==;P|12;==;taxon:9606
+pathway-disease|reactome;MONDO|RO_0003302|t|1;0|1:disease-dbxref-map|None|1;.startswith('R-HSA-');
 
 <br><br>  
 
@@ -80,7 +79,7 @@ pathway-disease|;;|entity-class|RO_0003302|https://reactome.org/content/detail/|
 
 **Purpose:** This script is used to identify and download specific ontologies.  
 
-**File Format:** The program expects this information to be stored as a `","` delimited file.
+**File Format:** The program expects this information to be stored as a `"|"` delimited file.
 
 <br>
 
@@ -102,13 +101,13 @@ chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 
 **Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between ontology classes and instances of ontology classes.   
 
-**File Format:** The program expects this information to be stored as a `","` delimited file.
+**File Format:** The program expects this information to be stored as a `"|"` delimited file.
 
 <br>
 
 **TABLE:** An example `edge_source_list.txt` file is provided in the table below.
 
-Data Source | URL
+EdgeType | URL
 :--: | --
 chemical-gene | http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz
 gene-gobp | http://geneontology.org/gene-associations/goa_human.gaf.gz
