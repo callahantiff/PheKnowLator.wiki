@@ -744,7 +744,7 @@
   <td align="center">dbxref</td>
 </tr>
 <tr>
-  <td rowspan="4" align="center"><i>gene<br>rna<br>protein</i></td>
+  <td rowspan="3" align="center"><i>gene<br>rna<br>protein</i></td>
 </tr>
 <tr>
   <td align="center">GeneSymbol</td>
@@ -755,14 +755,10 @@
   <td align="center">dbxref</td>
 </tr>
 <tr>
-  <td align="center">OrganismID</td>
-  <td align="center">CTD_OrganismID</td>
-</tr>
-<tr>
   <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
 </tr>
 <tr>
-  <td rowspan="5" align="center"><i>chemical-gene<br>chemical-rna<br>chemical-protein</i></td>
+  <td rowspan="4" align="center"><i>chemical-gene<br>chemical-rna<br>chemical-protein</i></td>
 </tr>
 <tr>
   <td align="center">Interaction</td>
@@ -775,10 +771,6 @@
 <tr>
   <td align="center">PubMedIDs</td>
   <td align="center">CTD_PubMedIDs</td>
-</tr>
-<tr>
-  <td align="center">OrganismID</td>
-  <td align="center">CTD_OrganismID</td>
 </tr>
 <table> 
 
