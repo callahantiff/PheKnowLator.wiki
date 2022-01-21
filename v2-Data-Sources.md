@@ -1424,29 +1424,21 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
   <td colspan="3" align="center"><b><i>Node Metadata</i></b></td>
 </tr>
 <tr>
-  <td rowspan="3" align="center"><i>pathway</i></td>
+  <td rowspan="2" align="center"><i>pathway</i></td>
 </tr>
 <tr>
   <td align="center">ReactomeID</td>
   <td align="center">dbxref</td>
 </tr>
 <tr>
-  <td align="center">Species</td>
-  <td align="center">Reactome_Species</td>
-</tr>
-<tr>
   <td colspan="3" align="center"><b><i>Edge Metadata</i></b></td>
 </tr>
 <tr>
-  <td rowspan="3" align="center"><i>chemical-pathway</i></td>
+  <td rowspan="2" align="center"><i>chemical-pathway</i></td>
 </tr>
 <tr>
   <td align="center">EvidenceID</td>
   <td align="center">Reactome_EvidenceID</td>
-</tr>
-<tr>
-  <td align="center">Species</td>
-  <td align="center">Reactome_Species</td>
 </tr>
 <table>
 
