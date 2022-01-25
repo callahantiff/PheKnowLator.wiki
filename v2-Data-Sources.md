@@ -940,7 +940,11 @@
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `diseaseType` != "group". Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:      
+**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:  
+- `gene-disease`: `diseaseType` == "disease"   
+- `gene-phenotype`: `diseaseType` == "phenotype"   
+
+Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:      
 - OMIM, ORPHA, UMLS, ICD ➞ DOID 
 - OMIM, ORPHA, UMLS, ICD ➞ HPO  
 
