@@ -7,11 +7,13 @@
 
 ## Releases   
 - **Current:**
-  - [[v2.0.0]]  
-    - [[v2 Data Sources]]  
+  - [[v4.0.0]]  
+    - [[v4 Data Sources]]  
 - **Archived:**  
   - [[v1.0.0]]  
     - [[v1 Data Sources]]   
+  - [[v2.0.0]]  
+    - [[v2 Data Sources]]  
 
 ## FAQs  
 - [[How to Get Involved]]  
