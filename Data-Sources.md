@@ -1,13 +1,7 @@
 # Knowledge Graph Data Sources  
 
-## Releases   
-* [v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#release-v100)    
-* [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/Data-Sources#release-v200)  
-
-<br>
-
 ***  
-## Release v1.0.0  
+## Release v2.0.0  
 **Full Documentation:** [Release v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0)  
 **Rationale:** The ontologies and data sources used in this release were initially selected because they were used in a recent [knowledge graph](https://github.com/bio-ontology-research-group/walking-rdf-and-owl) constructed by Robert Hoehndorf's lab. We extended this work to include data from the [Comparative Toxicogenomics Database](https://ctdbase.org/) to allow for the incorporation of additional `chemical-entity` relations.
 ***  
