@@ -12,7 +12,7 @@
 - **Archived:**  
   - [[v1.0.0]]  
     - [[v1 Data Sources]]   
-  - [[v2.0.0-v3.0.0]]  
+  - [[v2-v3]]  
     - [[v2 Data Sources]]  
 
 ## FAQs  
