@@ -13,7 +13,7 @@
   - [[v1.0.0]]  
     - [[v1 Data Sources]]   
   - [[v2-v3]]  
-    - [[v2 Data Sources]]  
+    - [[Data Sources]]  
 
 ## FAQs  
 - [[How to Get Involved]]  
