@@ -21,7 +21,19 @@
 
 ***  
 
-## ONTOLOGIES   
+## ONTOLOGIES  
+- [Cell Ontology](#cell-ontology)  
+- [Cell Line Ontology](#cell-line-ontology)
+- [Chemical Entities of Biological Interest Ontology](#chemical-entities-of-biological-interest-ontology)
+- [Gene Ontology](#gene-ontology)
+- [Human Phenotype Ontology](#human-phenotype-ontology)
+- [Mondo Disease Ontology](#mondo-disease-ontology)
+- [Pathway Ontology](#pathway-ontology)
+- [Protein Ontology](#protein-ontology)
+- [Relations Ontology](#relations-ontology)
+- [Sequence Ontology](#sequence-ontology)
+- [Uber-Anatomy Ontology](#uber-anatomy-ontology)
+- [Vaccine Ontology](#vaccine-ontology)   
 
 *** 
 
@@ -35,7 +47,7 @@
 **Citation:**  
 > Bard J, Rhee SY, Ashburner M. [An ontology for cell types](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-2-r21). Genome Biology. 2005;6(2):R21 
 
-**Usage:** Utilized to connect `transcripts` and `proteins` to `cells`. Additionally, the edges between this ontology and its dependencies are utilized:
+**Usage:** The Cell Ontology (`CL`) was utilized to connect `transcripts` and `proteins` to `cells`. Additionally, the edges between this ontology and its dependencies are utilized:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)** 
 - **[`GO`](http://geneontology.org/)**  
 - **[`PATO`](https://github.com/pato-ontology/pato/)** 
@@ -55,7 +67,7 @@
 **Citation:**  
 > Sarntivijai S, Lin Y, Xiang Z, Meehan TF, Diehl AD, Vempati UD, Schürer SC, Pang C, Malone J, Parkinson H, Liu Y. [CLO: the cell line ontology](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4387853/). Journal of Biomedical Semantics. 2014;5(1):37 
 
-**Usage:** Utilized this ontology to map `cell lines` to `transcripts` and `proteins`. Additionally, the edges between this ontology and its dependencies are utilized: 
+**Usage:** The Cell Line Ontology (`CLO`) was utilized this ontology to map `cell lines` to `transcripts` and `proteins`. Additionally, the edges between this ontology and its dependencies are utilized: 
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
 - **[`DOID`](http://disease-ontology.org/)**
 - **[`NCBITaxon`](https://github.com/obophenotype/ncbitaxon)**
@@ -67,13 +79,13 @@
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770658-7a3f7600-1d2b-11ea-90dc-3967648ac75a.png">
 
-## ChEBI Ontology - Lite  
+## Chemical Entities of Biological Interest Ontology  
   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
 > Hastings J, Owen G, Dekker A, Ennis M, Kale N, Muthukrishnan V, Turner S, Swainston N, Mendes P, Steinbeck C. [ChEBI in 2016: Improved services and an expanding collection of metabolites](https://academic.oup.com/nar/article-abstract/44/D1/D1214/2502583). Nucleic Acids Research. 2015;44(D1):D1214-9 
 
-**Usage:** Utilized to connect `chemicals` to `complexes`, `diseases`, `genes`, `GO biological processes`, `GO cellular components`, `GO molecular functions`, `pathways`, `phenotypes`, `reactions`, and `transcripts`. 
+**Usage:** The Chemical Entities of Biological Interest (`ChEBI`) Ontology was utilized to connect `chemicals` to `complexes`, `diseases`, `genes`, `GO biological processes`, `GO cellular components`, `GO molecular functions`, `pathways`, `phenotypes`, `reactions`, and `transcripts`. 
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)      
 
@@ -89,7 +101,7 @@
 > 
 > The Gene Ontology Consortium. [The Gene Ontology Resource: 20 years and still GOing strong](https://academic.oup.com/nar/article/47/D1/D330/5160994). Nucleic Acids Research. 2018;47(D1):D330-8
 
-**Usage:** Utilized to connect `biological processes`, `cellular components`, and `molecular functions` to `chemicals`, `pathways`, and `proteins`. Additionally, the edges between this ontology and its dependencies are utilized: 
+**Usage:** The Gene Ontology (`GO`) was utilized to connect `biological processes`, `cellular components`, and `molecular functions` to `chemicals`, `pathways`, and `proteins`. Additionally, the edges between this ontology and its dependencies are utilized: 
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
 - **[`NCBITaxon`](https://github.com/obophenotype/ncbitaxon)**
 - **[`RO`](https://github.com/oborel/obo-relations/)**  
@@ -181,7 +193,7 @@
 **Citation:**  
 > Köhler S, Carmody L, Vasilevsky N, Jacobsen JO, Danis D, Gourdine JP, Gargano M, Harris NL, Matentzoglu N, McMurry JA, Osumi-Sutherland D. [Expansion of the Human Phenotype Ontology (HPO) knowledge base and resources](https://academic.oup.com/nar/article-abstract/47/D1/D1018/5198478). Nucleic Acids Research. 2018;47(D1):D1018-27
    
-**Usage:** Utilized to connect `phenotypes` to `chemicals`, `diseases`, `genes`, and `variants`. Additionally, the edges between this ontology and its dependencies are utilized: 
+**Usage:** The Human Phenotype Ontology (`HP`) was utilized to connect `phenotypes` to `chemicals`, `diseases`, `genes`, and `variants`. Additionally, the edges between this ontology and its dependencies are utilized: 
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**
 - **[`GO`](http://geneontology.org/)**  
@@ -264,7 +276,7 @@
 **Citation:**  
 > Mungall CJ, McMurry JA, Köhler S, Balhoff JP, Borromeo C, Brush M, Carbon S, Conlin T, Dunn N, Engelstad M, Foster E. [The Monarch Initiative: an integrative data and analytic platform connecting phenotypes to genotypes across species](https://academic.oup.com/nar/article-abstract/45/D1/D712/2605791). Nucleic Acids Research. 2017;45(D1):D712-22  
 
-**Usage:** Utilized to connect `diseases` to `chemicals`, `phenotypes`, `genes`, and `variants`. Additionally, the edges between this ontology and its dependencies are utilized:
+**Usage:** The Mondo Disease Ontology (`Mondo`) was utilized to connect `diseases` to `chemicals`, `phenotypes`, `genes`, and `variants`. Additionally, the edges between this ontology and its dependencies are utilized:
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**
 - **[`NCBITaxon`](https://www.ncbi.nlm.nih.gov/taxonomy)**
 - **[`GO`](http://geneontology.org/)**  
@@ -283,7 +295,7 @@
 **Citation:**  
 > Petri V, Jayaraman P, Tutaj M, Hayman GT, Smith JR, De Pons J, Laulederkind SJ, Lowry TF, Nigam R, Wang SJ, Shimoyama M. [The pathway ontology–updates and applications](https://www.ncbi.nlm.nih.gov/pubmed/24499703). Journal of Biomedical Semantics. 2014;5(1):7.
 
-**Usage:** Utilized to connect `pathways` to `GO biological processes`, `GO cellular components`, `GO molecular functions`, `Reactome pathways`. Several steps are taken in order to connect `Pathway Ontology` identifiers to `Reactome` pathways and `GO biological processes`. To connect `Pathway Ontology` identifiers to `Reactome` pathways, we use [ComPath Pathway Database Mappings](https://github.com/ComPath/resources/tree/master/mappings) developed by Daniel Domingo-Fernández ([PMID:30564458](https://www.ncbi.nlm.nih.gov/pubmed/30564458)).  
+**Usage:** The Pathway Ontology (`PW`) was utilized to connect `pathways` to `GO biological processes`, `GO cellular components`, `GO molecular functions`, `Reactome pathways`. Several steps are taken in order to connect `Pathway Ontology` identifiers to `Reactome` pathways and `GO biological processes`. To connect `Pathway Ontology` identifiers to `Reactome` pathways, we use [ComPath Pathway Database Mappings](https://github.com/ComPath/resources/tree/master/mappings) developed by Daniel Domingo-Fernández ([PMID:30564458](https://www.ncbi.nlm.nih.gov/pubmed/30564458)).  
 
 **Files**  
 - Downloaded Mapping Data  
@@ -304,7 +316,7 @@
 **Citation:**  
 > Natale DA, Arighi CN, Barker WC, Blake JA, Bult CJ, Caudy M, Drabkin HJ, D’Eustachio P, Evsikov AV, Huang H, Nchoutmboube J. [The Protein Ontology: a structured representation of protein forms and complexes](https://academic.oup.com/nar/article-abstract/39/suppl_1/D539/2508558). Nucleic Acids Research. 2010;39(suppl_1):D539-45   
 
-**Usage:** Utilized to connect `proteins` to `chemicals`, `genes`, `anatomy`, `catalysts`, `cell lines`, `cofactors`, `complexes`, `GO biological processes`, `GO cellular components`, `GO molecular functions`, `pathways`, `proteins`, `reactions`, and `transcripts`. Additionally, the edges between this ontology and its dependencies are utilized:
+**Usage:** The Protein Ontology (`PR`) was utilized to connect `proteins` to `chemicals`, `genes`, `anatomy`, `catalysts`, `cell lines`, `cofactors`, `complexes`, `GO biological processes`, `GO cellular components`, `GO molecular functions`, `pathways`, `proteins`, `reactions`, and `transcripts`. Additionally, the edges between this ontology and its dependencies are utilized:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
 - **[`DOID`](http://disease-ontology.org/)**  
 - **[`GO`](http://geneontology.org/)**  
@@ -337,7 +349,7 @@
 **Citation:**  
 > Smith B, Ceusters W, Klagges B, Köhler J, Kumar A, Lomax J, Mungall C, Neuhaus F, Rector AL, Rosse C. [Relations in biomedical ontologies](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2005-6-5-r46). Genome Biology. 2005;6(5):R46.   
 
-**Usage:** Utilizing this ontology to connect all data sources in knowledge graph. Additionally, the ontology is queried prior to building the knowledge graph to identify all relations, their inverse properties, and their labels.  
+**Usage:** The Relations Ontology (`RO`) was utilized to connect all data sources in knowledge graph. Additionally, the ontology is queried prior to building the knowledge graph to identify all relations, their inverse properties, and their labels.  
 
 **Files**  
 - Generated RO Data  
@@ -356,7 +368,7 @@
 **Citation:**  
 > Eilbeck K, Lewis SE, Mungall CJ, Yandell M, Stein L, Durbin R, Ashburner M. [The Sequence Ontology: a tool for the unification of genome annotations](https://link.springer.com/article/10.1186/gb-2005-6-5-r44). Genome Biology. 2005;6(5):R44
 
-**Usage:** Utilized to connect `transcripts` and other genomic material like `genes` and `variants`.  
+**Usage:** The Sequence Ontology (`SO`) was utilized to connect `transcripts` and other genomic material like `genes` and `variants`.  
 
 **Files**  
 - Generated Mapping Data  
@@ -375,7 +387,7 @@
 **Citation:**  
 > Mungall CJ, Torniai C, Gkoutos GV, Lewis SE, Haendel MA. [Uberon, an integrative multi-species anatomy ontology](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5). Genome Biology. 2012;13(1):R5   
 
-**Usage:** Utilized to connect `tissues`, `fluids`, and `cells` to `proteins` and `transcripts`. Additionally, the edges between this ontology and its dependencies are utilized:
+**Usage:** The Uber-Anatomy Ontology (`UBERON`) was utilized to connect `tissues`, `fluids`, and `cells` to `proteins` and `transcripts`. Additionally, the edges between this ontology and its dependencies are utilized:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
 - **[`CL`](http://www.obofoundry.org/ontology/cl.html)**  
 - **[`GO`](http://geneontology.org/)**  
@@ -395,7 +407,7 @@
 >
 > Xiang Z, Todd T, Ku KP, Kovacic BL, Larson CB, Chen F, Hodges AP, Tian Y, Olenzek EA, Zhao B, Colby LA. [VIOLIN: vaccine investigation and online information network](https://academic.oup.com/nar/article-abstract/36/suppl_1/D923/2505793). Nucleic Acids Research. 2007;36(suppl_1):D923-8   
 
-**Usage:** Utilized the edges between this ontology and its dependencies:
+**Usage:** The Vaccine Ontology (`VO`) was utilized for the edges between it and its dependencies:
 - **[`ChEBI`](https://www.ebi.ac.uk/chebi/)**  
 - **[`DOID`](http://disease-ontology.org/)**    
 - **[`GO`](http://geneontology.org/)**  
@@ -408,7 +420,21 @@
 
 ***  
 
-## DATA SOURCES 
+## DATA SOURCES  
+- [BioPortal](#bioportal)  
+- [ClinVar](#clinvar)            
+- [Comparative Toxicogenomics Database](#comparative-toxicogenomics-database) 
+- [DisGeNET](#disgenet)  
+- [Ensembl](#ensembl) 
+- [GeneMANIA](#genemania) 
+- [Genotype-Tissue Expression Project](#genotype-tissue-expression-project)
+- [Human Genome Organisation Gene Nomenclature Committee](#human-genome-organisation-gene-nomenclature-committee)  
+- [Human Protein Atlas](#human-protein-atlas)  
+- [National Center for Biotechnology Information Gene](#national-center-for-biotechnology-information-gene)  
+- [National Center for Biotechnology Information MedGen](#national-center-for-biotechnology-information-medgen)  
+- [Reactome Pathway Database](#reactome-pathway-database)  
+- [Search Tool for Recurring Instances of Neighbouring Genes Database](#search-tool-for-recurring-instances-of-neighbouring-genes-database)  
+- [Universal Protein Resource Knowledgebase](#universal-protein-resource-knowledgebase)  
 
 *** 
 <br>   
@@ -423,7 +449,7 @@
 >
 >Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
     
-**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script. 
+**Usage:** BioPortal was utilized to obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script. 
 
 ⭐ **ALTERNATIVE METHOD**⭐  Since the above approach can take over two days to process, we have developed an alternative solution which downloads the [`mesh2021.nt`](ftp://nlmpubs.nlm.nih.gov/online/mesh/rdf/2021/mesh2021.nt) data file directly from MeSH and the [`Flat_file_tab_delimited/names.tsv.gz`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/Flat_file_tab_delimited/names.tsv.gz) file directly from ChEBI. Using these files, we have recapitulated the [`LOOM`](https://www.bioontology.org/wiki/BioPortal_Mappings) algorithm implemented by BioPortal when creating mappings between these resources. The procedure is relatively straightforward and utilizes the following information from each resource:
 - For all MeSH `SCR Chemicals`, obtain the following information:  
@@ -449,7 +475,7 @@
 **Citation:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
-**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data files (list under the *Downloaded Data* heading below) are combined and filtered to create the most robust file of variants. Detailed explanations of the steps performed can be found in the Clinvar Variant-Diseases and Phenotypes section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/19378cb89847880cfbfa5943a77f23ff77a87a36/notebooks/Data_Preparation.ipynb) notebook. The original data are not filtered prior to constructing edges, but it is advised to apply filters from the available metadata prior to performing any downstream analyses.        
+**Usage:** ClinVar was utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data files (list under the *Downloaded Data* heading below) are combined and filtered to create the most robust file of variants. Detailed explanations of the steps performed can be found in the Clinvar Variant-Diseases and Phenotypes section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/19378cb89847880cfbfa5943a77f23ff77a87a36/notebooks/Data_Preparation.ipynb) notebook. The original data are not filtered prior to constructing edges, but it is advised to apply filters from the available metadata prior to performing any downstream analyses.        
 
 **Files**   
 - Downloaded Data 
@@ -695,7 +721,7 @@
 >
 > Davis AP, Grondin CJ, Johnson RJ, Sciaky D, McMorran R, Wiegers J, Wiegers TC, Mattingly CJ. [The comparative toxicogenomics database: update 2019](https://academic.oup.com/nar/article-abstract/47/D1/D948/5106145). Nucleic Acids Research. 2018;47(D1):D948-54   
 
-**Usage:** Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:  
+**Usage:** The Comparative Toxicogenomics Database (CTD) was utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:  
 - Chemical-Disease/Phenotype Relations    
   - `chemical-disease`: `PubMedIDs` != "" 
   - `chemical-phenotype`: `PubMedIDs` != ""
@@ -940,7 +966,7 @@
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:  
+**Usage:** DisGeNET was utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:  
 - `gene-disease`: `diseaseType` == "disease"   
 - `gene-phenotype`: `diseaseType` == "phenotype"   
 
@@ -1070,7 +1096,7 @@ Additionally, data from this source was used to create mappings between differen
 **Citation:**    
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
 
-**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology) in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)):  
+**Usage:** Ensembl data was utilized to create mappings between Ensembl genes, transcripts, and proteins with [NCBI Gene identifiers](#national-center-for-biotechnology-information-gene), [HUGO gene symbols](#human-genome-organisation-gene-nomenclature-committee), [UniProt Accession identifiers](#universal-protein-resource-knowledgebase), and [Protein Ontology identifiers](#protein-ontology) in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -1108,7 +1134,7 @@ Additionally, data from this source was used to create mappings between differen
 **Citation:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
 
-**Usage:** Utilized to create `gene-gene` edges.
+**Usage:** GeneMANIA was utilized to create `gene-gene` edges.
 
 **Files**  
 - Downloaded Data: [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
@@ -1141,13 +1167,13 @@ Additionally, data from this source was used to create mappings between differen
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73308000-8b115180-41dc-11ea-8757-d2e8831b4663.png">
 
-## The Genotype-Tissue Expression (GTEx) Project
+## Genotype-Tissue Expression Project
 
 **Homepage:** **[`https://gtexportal.org/home/`](https://gtexportal.org/home/)**          
 **Citation:**  
 > Lonsdale J, Thomas J, Salvatore M, Phillips R, Lo E, Shad S, Hasz R, Walters G, Garcia F, Young N, Foster B. [The genotype-tissue expression (GTEx) project](http://www.nature.com/ng/journal/v45/n6/full/ng.2653.html). Nature Genetics. 2013;45(6):580 
 
-**Usage:** Utilized to create edges between `protein-cell`, `protein-anatomy`, `rna-cell` and `rna-anatomy` entities.  
+**Usage:** The Genotype-Tissue Expression (GTEx) Project was utilized to create edges between `protein-cell`, `protein-anatomy`, `rna-cell` and `rna-anatomy` entities.  
 - We chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE)
 >The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases). For analyses, we recommend filterng the metadata to only keep `ExpressionValues` >= `1.0`.  
 - Zooma was utilized to automatically annotate the `154` unique tissues and cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON and EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
@@ -1226,7 +1252,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="160" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73328621-b1081780-4217-11ea-9523-77e2770abd62.png">
 
-## HUGO Gene Nomenclature Committee  
+## Human Genome Organisation Gene Nomenclature Committee    
             
 **Homepage:** **[`https://www.genenames.org/`](https://www.genenames.org/)**      
 **Citations:** 
@@ -1234,7 +1260,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 > 
 >Yates B, Braschi B, Gray K, Seal R, Tweedie S, Bruford E. [Genenames.org: the HGNC and VGNC Resources in 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210531/). Nucleic Acids Research. 2017;45(D1):D619-625 
    
-**Usage:** Parsing HUGO data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** The Human Genome Organisation (HUGO) data was utilized to obtain mappings between [NCBI Gene identifiers](#national-center-for-biotechnology-information-gene), HUGO gene symbols, [UniProt Accession identifiers](#universal-protein-resource-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):     
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -1264,7 +1290,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges.  
+**Usage:** The Human Protein Atlas (HPA) was utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges.  
 - Evidence between gene and RNA expression in specific tissue types was derived by HPA. For analyses, we recommend filterng the metadata to only keep `ExpressionValues` >= `1.0`. 
 - Zooma was utilized to automatically annotate the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).
 - The original data is filtered such that only records meeting the following criteria were included:  
@@ -1340,13 +1366,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71196432-4db8bc00-224d-11ea-8751-563caaffe8a9.png">
 
-## NCBI Gene  
+## National Center for Biotechnology Information Gene  
             
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** The National Center for Biotechnology Information (NCBI) Gene data was utilized to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):   
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -1373,13 +1399,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/148005300-5989f62a-095e-4137-86b1-38ff80b98351.png">
 
-## NCBI MedGen 
+## National Center for Biotechnology Information MedGen 
             
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/medgen/`](https://www.ncbi.nlm.nih.gov/medgen/)**      
 **Citation:**  
 >Louden DN. [Medgen: NCBI’s Portal to Information on Medical Conditions with a Genetic Component](https://www.tandfonline.com/doi/full/10.1080/02763869.2020.1726152?casa_token=FCd6xXiICg4AAAAA%3A-JKUAwWkKLa_LQ4Rc8PVA-pq17i-WjmNVl6MZepjxafeqmegSdn30jlCuLj6AW_WW4ZPGo2suw6L). Medical Reference Services Quarterly. 2020 Apr 2;39(2):183-91.  
    
-**Usage:** Parsing NCBI MeGen data to obtain mappings between MedGen identifiers and [Human Protein Ontology identifiers](#human-protein-ontology) and [Mondo Disease Ontology identifiers](#mondo-disease-ontology). This file is combined with data from the [`PHENOTPYE_HPO_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/PHENOTYPE_HPO_MAP.txt) and [`DISEASE_DOID_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/DISEASE_MONDO_MAP.txt) files. For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** The National Center for Biotechnology Information MedGen was utilized to obtain mappings between MedGen identifiers and [Human Protein Ontology identifiers](#human-protein-ontology) and [Mondo Disease Ontology identifiers](#mondo-disease-ontology). This file is combined with data from the [`PHENOTPYE_HPO_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/PHENOTYPE_HPO_MAP.txt) and [`DISEASE_DOID_MAP.txt`](https://storage.googleapis.com/pheknowlator/current_build/data/processed_data/DISEASE_MONDO_MAP.txt) files. For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - MedGen IDs ➞ HP/MONDO IDs  
 - UMLS CUI IDs ➞ HP/MONDO IDs
 - OMIM IDs ➞ HP/MONDO IDs
@@ -1403,7 +1429,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**   
 > Fabregat A, Jupe S, Matthews L, Sidiropoulos K, Gillespie M, Garapati P, Haw R, Jassal B, Korninger F, May B, Milacic M. [The reactome pathway knowledgebase](https://academic.oup.com/nar/article-abstract/46/D1/D649/4626770). Nucleic Acids Research. 2017;46(D1):D649-55  
 
-**Usage:** Utilized to create `chemical-pathway`, `GO Biological process-pathway`, `pathway-GO Cellular component`, `GO Molecular function-pathway`, and `protein-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:  
+**Usage:** The Reactome Pathway Database was utilized to create `chemical-pathway`, `GO Biological process-pathway`, `pathway-GO Cellular component`, `GO Molecular function-pathway`, and `protein-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:  
 - `chemical-pathway`: `column[5]` == "Homo sapiens"        
 - `GO Biological Process-pathway`: `column[5]` startswith "REACTOME", `column[8]` == "P", `column[12]` == "taxon:9606", and `column[3]` not in `["NOT"]`     
 - `pathway-GO Cellular Component`: `column[5]` startswith "REACTOME", `column[8]` == "C", `column[12]` == "taxon:9606", and `column[3]` not in `["NOT"]`   
@@ -1555,13 +1581,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771659-220a7300-1d2f-11ea-9fcf-8862b60d22d6.png">
 
-## STRING Database  
+## Search Tool for Recurring Instances of Neighbouring Genes Database  
            
 **Homepage:** **[`string-db.org`](https://string-db.org/)**      
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
 
-**Usage:** This data was used to create `protein-protein` edges. For analyses, we recommend filtering these edges such that only records with a `combined_score` >= "700" (>90th percentile) are included.        
+**Usage:** The Search Tool for Recurring Instances of Neighbouring Genes (STRING) Database was utilized to create `protein-protein` edges. For analyses, we recommend filtering these edges such that only records with a `combined_score` >= "700" (>90th percentile) are included.        
 
 **Files**  
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
@@ -1610,13 +1636,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="190" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771698-3ea6ab00-1d2f-11ea-932f-d0ee223388fa.png">
 
-## UniProt Knowledgebase 
+## Universal Protein Resource Knowledgebase   
             
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
 **Citation:**   
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
-**Usage:** To obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** The Universal Protein Resource (UniProt) Knowledgebase was utilized to obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#national-center-for-biotechnology-information-gene), [HUGO gene symbols](#human-genome-organisation-gene-nomenclature-committee), [Universal Protein Resource (UniProt) Accession identifiers](#universal-protein-resource-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
