@@ -21,7 +21,7 @@
 
 <br>   
 
-***  
+*** 
 
 ## ONTOLOGIES   
 
@@ -98,11 +98,6 @@
 - **[`UBERON`](https://uberon.github.io/)**         
 
 **Other Gene Ontology Data Used:** [`goa_human.gaf.gz`](http://geneontology.org/gene-associations/goa_human.gaf.gz)  
-
-  **Usage:** Utilized to create `protein-gobp`, `protein-gocc`, and `protein-gomf` edges. The original data is filtered such that only records meeting the following criteria were included:  
-    - `Protein-GO Biological Process`: `column[3]` not in `["NOT"]` and `column[8]` == `"P"` and `column[11]` == `"protein"` and `column[12]` == `"taxon:9606"`  
-    - `Protein-GO Cellular Component`: `column[3]` not in `["NOT"]` and `column[8]` == `"C"` and `column[11]` == `"protein"` and `column[12]` == `"taxon:9606"`  
-    - `Protein-GO Molecular Function`: `column[3]` not in `["NOT"]` and `column[8]` == `"F"` and `column[11]` == `"protein"` and `column[12]` == `"taxon:9606"`
 
 [**Return to Top**](#release-v200-knowledge-graph-data-sources)       
 
@@ -320,7 +315,12 @@
 **Citation:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
-**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data files (list under the *Downloaded Data* heading below) are combined and filtered to create the most robust file of variants. Detailed explanations of the steps performed can be found in the Clinvar Variant-Diseases and Phenotypes section of the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/19378cb89847880cfbfa5943a77f23ff77a87a36/notebooks/Data_Preparation.ipynb) notebook. The original data are not filtered prior to constructing edges, but it is advised to apply filters from the available metadata prior to performing any downstream analyses.        
+**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:
+- `Assembly` = "GRCh38"
+- `ClinSigSimple` = `1`
+  - >1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"
+
+- `ReviewStatus` in ["criteria provided, multiple submitters, no conflicts", "reviewed by expert panel", "practice guideline"]       
 
 **Files**   
 - Downloaded Data 
@@ -345,20 +345,16 @@
 >
 > Davis AP, Grondin CJ, Johnson RJ, Sciaky D, McMorran R, Wiegers J, Wiegers TC, Mattingly CJ. [The comparative toxicogenomics database: update 2019](https://academic.oup.com/nar/article-abstract/47/D1/D948/5106145). Nucleic Acids Research. 2018;47(D1):D948-54   
 
-**Usage:** Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:  
-- Chemical-Disease/Phenotype Relations    
-  - `chemical-disease`: `PubMedIDs` != "" 
-  - `chemical-phenotype`: `PubMedIDs` != ""
-- Chemical-Gene Relations  
-  - `chemical-gene`: `Organism` == "Homo sapiens", `GeneForms` == "gene", and `PubMedIDs` != "" 
-  - `chemical-protein`: `Organism` == "Homo sapiens", `GeneForms` == "protein", and `PubMedIDs` != "" 
-  - `chemical-rna`: `Organism` == "Homo sapiens", `GeneForms` == "mRNA", and `affects` and `PubMedIDs` != "" 
-- Chemical-GO Relations  
-  - `chemical-GO biological process`: `PhenotypeName` == "Biological Process"  
-  - `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component"
-  - `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" 
-- Gene-Pathway Relations  
-  - `gene-pathway`: `column[5]` == "Homo sapiens"  
+Usage: Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:
+- `chemical-disease`: `DirectEvidence` != ""
+- `chemical-gene`: `Organism` == "Homo sapiens", `GeneForms` == "gene", and affects not in `InteractionActions`
+- `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` <= "1.04e-47" (10th percentile)
+- `chemical-GO cellular components`: `PhenotypeName` == "Cellular Component" and `Interaction` <= "1.04e-47" (10th percentile)
+- `chemical-GO molecular functions`: `PhenotypeName` == "Molecular Function" and `Interaction` <= "1.04e-47" (10th percentile)
+- `chemical-phenotype`: `DirectEvidence` != ""
+- `chemical-protein`: `Organism` == "Homo sapiens", `GeneForms` == "protein", and affects not in `InteractionActions`
+- `chemical-rna`: `Organism` == "Homo sapiens", `GeneForms` == "mRNA", and affects and activity not in `InteractionActions`
+- `gene-pathway edges`: `PathwayName` == R-HSA-
 
 **Files**  
 - Downloaded Data    
@@ -382,13 +378,9 @@
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:  
-- `gene-disease`: `diseaseType` == "disease"   
-- `gene-phenotype`: `diseaseType` == "phenotype"   
-
-Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:      
-- OMIM, ORPHA, UMLS, ICD ➞ DOID 
-- OMIM, ORPHA, UMLS, ICD ➞ HPO  
+**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `EI` >= "1.0" (90th percentile). Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:  
+- OMIM, ORPHA, UMLS, ICD ➞ DOID
+- OMIM, ORPHA, UMLS, ICD ➞ HPO
 
 **Files**  
 - Downloaded Data 
@@ -467,17 +459,11 @@ Additionally, data from this source was used to create mappings between differen
 **Citation:**  
 > Lonsdale J, Thomas J, Salvatore M, Phillips R, Lo E, Shad S, Hasz R, Walters G, Garcia F, Young N, Foster B. [The genotype-tissue expression (GTEx) project](http://www.nature.com/ng/journal/v45/n6/full/ng.2653.html). Nature Genetics. 2013;45(6):580 
 
-**Usage:** Utilized to create edges between `protein-cell`, `protein-anatomy`, `rna-cell` and `rna-anatomy` entities.  
-- We chose to use the `RNASeQC` file over the `RSEM` file as advised by the [GTEx website](https://sites.google.com/broadinstitute.org/gtex-faqs/home#h.p_X47Tjz9cZmVE)
->The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases). For analyses, we recommend filterng the metadata to only keep `ExpressionValues` >= `1.0`.  
-- Zooma was utilized to automatically annotate the `154` unique tissues and cell types. GTEx provides [mappings](https://gtexportal.org/home/samplingSitePage) from tissue types to UBERON and EFO. These provided mappings were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts). 
-- The original data is filtered such that only records meeting the following criteria were included:  
-  - Protein-Anatomy/Cell Relations      
-    - `protein-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy`
-    - `protein-Cell`: `column[3]` == `Evidence at protein level` and `column[4]` == `cell line`
-  - RNA-Anatomy/Cell Relations      
-    - `rna-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy`
-    - `rna-Cell`: `column[3]` == `Evidence at protein level` and `column[4]` == `cell line`
+**Usage:** Utilized to create edges between `protein-cell`, `protein-anatomy`, `rna-cell` and `rna-anatomy` entities. The original data were filtered such that only those edges where the median TPM was >=`1.0` and genes were of any type other than protein-coding were included. It should also be noted that we chose to use the RNASeQC file over the RSEM file as advised by the GTEx website.
+
+>The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases).
+
+The file contains `54` unique tissue and/or cell types. GTEx provides mappings from tissue types to UBERON and EFO. These provided [mappings](https://gtexportal.org/home/samplingSitePage) were verified and extended, such that all samples which referenced a cell type were also mapped to the Cell and the Cell Line ontologies. This resulted in a total of `56` mappings (`1.04` mappings/concepts).
 
 **Files**  
 - Downloaded Data: [`GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct`](https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz)
@@ -534,16 +520,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges.  
-- Evidence between gene and RNA expression in specific tissue types was derived by HPA. For analyses, we recommend filterng the metadata to only keep `ExpressionValues` >= `1.0`. 
-- Zooma was utilized to automatically annotate the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).
-- The original data is filtered such that only records meeting the following criteria were included:  
-  - Protein-Anatomy/Cell Relations      
-    - `protein-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy`
-    - `protein-Cell`: `column[3]` == `Evidence at protein level` and `column[4]` == `cell line`
-  - RNA-Anatomy/Cell Relations      
-    - `rna-anatomy`: `column[3]` == `Evidence at protein level` and `column[4]` == `anatomy`
-    - `rna-Cell`: `column[3]` == `Evidence at protein level` and `column[4]` == `cell line`` 
+**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges. Evidence between gene and RNA expression in specific tissue types was derived by HPA, such that the [consensus normalized expression](https://www.proteinatlas.org/about/assays+annotation#normalization_rna) was >=`1.0`. Zooma was utilized to automatically annotate the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).
 
 **Files**  
 - Downloaded Data: [`proteinatlas_search.tsv`](https://www.proteinatlas.org/api/search_download.php?search=&columns=g,eg,up,pe,rnatsm,rnaclsm,rnacasm,rnabrsm,rnabcsm,rnablsm,scl,t_RNA_adipose_tissue,t_RNA_adrenal_gland,t_RNA_amygdala,t_RNA_appendix,t_RNA_basal_ganglia,t_RNA_bone_marrow,t_RNA_breast,t_RNA_cerebellum,t_RNA_cerebral_cortex,t_RNA_cervix,_uterine,t_RNA_colon,t_RNA_corpus_callosum,t_RNA_ductus_deferens,t_RNA_duodenum,t_RNA_endometrium_1,t_RNA_epididymis,t_RNA_esophagus,t_RNA_fallopian_tube,t_RNA_gallbladder,t_RNA_heart_muscle,t_RNA_hippocampal_formation,t_RNA_hypothalamus,t_RNA_kidney,t_RNA_liver,t_RNA_lung,t_RNA_lymph_node,t_RNA_midbrain,t_RNA_olfactory_region,t_RNA_ovary,t_RNA_pancreas,t_RNA_parathyroid_gland,t_RNA_pituitary_gland,t_RNA_placenta,t_RNA_pons_and_medulla,t_RNA_prostate,t_RNA_rectum,t_RNA_retina,t_RNA_salivary_gland,t_RNA_seminal_vesicle,t_RNA_skeletal_muscle,t_RNA_skin_1,t_RNA_small_intestine,t_RNA_smooth_muscle,t_RNA_spinal_cord,t_RNA_spleen,t_RNA_stomach_1,t_RNA_testis,t_RNA_thalamus,t_RNA_thymus,t_RNA_thyroid_gland,t_RNA_tongue,t_RNA_tonsil,t_RNA_urinary_bladder,t_RNA_vagina,t_RNA_B-cells,t_RNA_dendritic_cells,t_RNA_granulocytes,t_RNA_monocytes,t_RNA_NK-cells,t_RNA_T-cells,t_RNA_total_PBMC,cell_RNA_A-431,cell_RNA_A549,cell_RNA_AF22,cell_RNA_AN3-CA,cell_RNA_ASC_diff,cell_RNA_ASC_TERT1,cell_RNA_BEWO,cell_RNA_BJ,cell_RNA_BJ_hTERT+,cell_RNA_BJ_hTERT+_SV40_Large_T+,cell_RNA_BJ_hTERT+_SV40_Large_T+_RasG12V,cell_RNA_CACO-2,cell_RNA_CAPAN-2,cell_RNA_Daudi,cell_RNA_EFO-21,cell_RNA_fHDF/TERT166,cell_RNA_HaCaT,cell_RNA_HAP1,cell_RNA_HBEC3-KT,cell_RNA_HBF_TERT88,cell_RNA_HDLM-2,cell_RNA_HEK_293,cell_RNA_HEL,cell_RNA_HeLa,cell_RNA_Hep_G2,cell_RNA_HHSteC,cell_RNA_HL-60,cell_RNA_HMC-1,cell_RNA_HSkMC,cell_RNA_hTCEpi,cell_RNA_hTEC/SVTERT24-B,cell_RNA_hTERT-HME1,cell_RNA_HUVEC_TERT2,cell_RNA_K-562,cell_RNA_Karpas-707,cell_RNA_LHCN-M2,cell_RNA_MCF7,cell_RNA_MOLT-4,cell_RNA_NB-4,cell_RNA_NTERA-2,cell_RNA_PC-3,cell_RNA_REH,cell_RNA_RH-30,cell_RNA_RPMI-8226,cell_RNA_RPTEC_TERT1,cell_RNA_RT4,cell_RNA_SCLC-21H,cell_RNA_SH-SY5Y,cell_RNA_SiHa,cell_RNA_SK-BR-3,cell_RNA_SK-MEL-30,cell_RNA_T-47d,cell_RNA_THP-1,cell_RNA_TIME,cell_RNA_U-138_MG,cell_RNA_U-2_OS,cell_RNA_U-2197,cell_RNA_U-251_MG,cell_RNA_U-266/70,cell_RNA_U-266/84,cell_RNA_U-698,cell_RNA_U-87_MG,cell_RNA_U-937,cell_RNA_WM-115,blood_RNA_basophil,blood_RNA_classical_monocyte,blood_RNA_eosinophil,blood_RNA_gdT-cell,blood_RNA_intermediate_monocyte,blood_RNA_MAIT_T-cell,blood_RNA_memory_B-cell,blood_RNA_memory_CD4_T-cell,blood_RNA_memory_CD8_T-cell,blood_RNA_myeloid_DC,blood_RNA_naive_B-cell,blood_RNA_naive_CD4_T-cell,blood_RNA_naive_CD8_T-cell,blood_RNA_neutrophil,blood_RNA_NK-cell,blood_RNA_non-classical_monocyte,blood_RNA_plasmacytoid_DC,blood_RNA_T-reg,blood_RNA_total_PBMC,brain_RNA_amygdala,brain_RNA_basal_ganglia,brain_RNA_cerebellum,brain_RNA_cerebral_cortex,brain_RNA_hippocampal_formation,brain_RNA_hypothalamus,brain_RNA_midbrain,brain_RNA_olfactory_region,brain_RNA_pons_and_medulla,brain_RNA_thalamus&format=tsv)
@@ -600,12 +577,12 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**   
 > Fabregat A, Jupe S, Matthews L, Sidiropoulos K, Gillespie M, Garapati P, Haw R, Jassal B, Korninger F, May B, Milacic M. [The reactome pathway knowledgebase](https://academic.oup.com/nar/article-abstract/46/D1/D649/4626770). Nucleic Acids Research. 2017;46(D1):D649-55  
 
-**Usage:** Utilized to create `chemical-pathway`, `GO Biological process-pathway`, `pathway-GO Cellular component`, `GO Molecular function-pathway`, and `protein-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:  
-- `chemical-pathway`: `column[5]` == "Homo sapiens"        
-- `GO Biological Process-pathway`: `column[5]` startswith "REACTOME", `column[8]` == "P", `column[12]` == "taxon:9606", and `column[3]` not in `["NOT"]`     
-- `pathway-GO Cellular Component`: `column[5]` startswith "REACTOME", `column[8]` == "C", `column[12]` == "taxon:9606", and `column[3]` not in `["NOT"]`   
-- `GO Molecular Function-Pathway`: `column[5]` startswith "REACTOME", `column[8]` == "F", `column[12]` == "taxon:9606", and `column[3]` not in `["NOT"]`    
-- `protein-pathway`: `column[5]` == "Homo sapiens"  
+**Usage:** Utilized to create `chemical-pathway`, `GO Biological process-pathway`, `pathway-GO Cellular component`, `GO Molecular function-pathway`, and `protein-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:
+- `chemical-pathway`: column[5] == "Homo sapiens"
+- `GO Biological process-pathway`: column[5] startswith "REACTOME", column[8] == "P", and column[12] == "taxon:9606"
+- `pathway-GO Cellular component`: column[5] startswith "REACTOME", column[8] == "C", and column[12] == "taxon:9606"
+- `GO Molecular function-pathway`: column[5] startswith "REACTOME", column[8] == "F", and column[12] == "taxon:9606"
+- `protein-pathway`: column[5] == "Homo sapiens" 
 
 **Files**  
 - Downloaded Data  
@@ -625,7 +602,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
 
-**Usage:** This data was used to create `protein-protein` edges. For analyses, we recommend filtering these edges such that only records with a `combined_score` >= "700" (>90th percentile) are included.        
+**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700" (>90th percentile).       
 
 **Files**  
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
