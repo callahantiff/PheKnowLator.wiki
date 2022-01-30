@@ -293,13 +293,13 @@
 - [DisGeNET](#disgenet)  
 - [Ensembl](#ensembl) 
 - [GeneMANIA](#genemania) 
-- [The Genotype-Tissue Expression (GTEx) Project](#the-genotype-tissue-expression-gtex-project)
-- [Human Genome Organisation (HUGO) Gene Nomenclature Committee](#human-genome-organisation-hugo-gene-nomenclature-committee)  
+- [Genotype-Tissue Expression Project](#genotype-tissue-expression-project)
+- [Human Genome Organisation Gene Nomenclature Committee](#human-genome-organisation-gene-nomenclature-committee)  
 - [Human Protein Atlas](#human-protein-atlas)  
-- [National Center for Biotechnology Information (NCBI) Gene](#national-center-for-biotechnology-information-ncbi-gene)  
+- [National Center for Biotechnology Information Gene](#national-center-for-biotechnology-information-gene)  
 - [Reactome Pathway Database](#reactome-pathway-database)  
-- [Search Tool for Recurring Instances of Neighbouring Genes (STRING) Database](#search-tool-for-recurring-instances-of-neighbouring-genes-string-database)  
-- [Universal Protein Resource (UniProt) Knowledgebase](#universal-protein-resource-uniport-knowledgebase)  
+- [Search Tool for Recurring Instances of Neighbouring Genes Database](#search-tool-for-recurring-instances-of-neighbouring-genes-database)  
+- [Universal Protein Resource Knowledgebase](#universal-protein-resource-knowledgebase)   
 
 *** 
 <br>   
@@ -314,7 +314,7 @@
 >
 >Ghazvinian A, Noy NF, Musen MA. [Creating mappings for ontologies in biomedicine: simple methods work](https://www.ncbi.nlm.nih.gov/pmc/articles/pmc2815474/). In AMIA Annual Symposium Proceedings 2009 (Vol. 2009, p. 198). American Medical Informatics Association
     
-**Usage:** To obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script. 
+**Usage:** BioPortal was utilized to obtain mappings between `MeSH identifiers` and `ChEBI identifiers` for `chemicals-diseases`, `chemicals-genes`, `chemical-GO biological processes`, `chemicals-GO cellular components`, `chemicals-GO molecular functions`, `chemicals-phenotypes`, `chemicals-proteins`, and `chemicals-transcripts`. Additional information on how this data was processed can be obtained from the [`NCBO_rest_api.py`](https://gist.github.com/callahantiff/a28fb3160782f42f104e9ec41553af0d) GitHub Gist script. 
 
 ⭐ **ALTERNATIVE METHOD**⭐  Since the above approach can take over two days to process, we have developed an alternative solution which downloads the [`mesh2021.nt`](ftp://nlmpubs.nlm.nih.gov/online/mesh/rdf/2021/mesh2021.nt) data file directly from MeSH and the [`Flat_file_tab_delimited/names.tsv.gz`](ftp://ftp.ebi.ac.uk/pub/databases/chebi/Flat_file_tab_delimited/names.tsv.gz) file directly from ChEBI. Using these files, we have recapitulated the [`LOOM`](https://www.bioontology.org/wiki/BioPortal_Mappings) algorithm implemented by BioPortal when creating mappings between these resources. The procedure is relatively straightforward and utilizes the following information from each resource:
 - For all MeSH `SCR Chemicals`, obtain the following information:  
@@ -340,7 +340,7 @@
 **Citation:**    
 > Landrum MJ, Lee JM, Benson M, Brown GR, Chao C, Chitipiralla S, Gu B, Hart J, Hoffman D, Jang W, Karapetyan K. [ClinVar: improving access to variant interpretations and supporting evidence](https://academic.oup.com/nar/article-abstract/46/D1/D1062/4641904). Nucleic Acids Research. 2017;46(D1):D1062-7
 
-**Usage:** Utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:
+**Usage:** ClinVar was utilized to create `variant-gene`, `variant-disease`, and `variant-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included:
 - `Assembly` = "GRCh38"
 - `ClinSigSimple` = `1`
   - >1 = at least one current record submitted with an interpretation of Likely pathogenic or Pathogenic (independent of whether that record includes assertion criteria and evidence)"
@@ -370,7 +370,7 @@
 >
 > Davis AP, Grondin CJ, Johnson RJ, Sciaky D, McMorran R, Wiegers J, Wiegers TC, Mattingly CJ. [The comparative toxicogenomics database: update 2019](https://academic.oup.com/nar/article-abstract/47/D1/D948/5106145). Nucleic Acids Research. 2018;47(D1):D948-54   
 
-Usage: Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:
+Usage: Comparative Toxicogenomics Database (CTD) was utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biological process`, `chemical-GO cellular components`, `chemical-GO molecular functions`, `chemical-phenotype`, `chemical-protein`, `chemical-rna`, and `gene-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:
 - `chemical-disease`: `DirectEvidence` != ""
 - `chemical-gene`: `Organism` == "Homo sapiens", `GeneForms` == "gene", and affects not in `InteractionActions`
 - `chemical-GO biological process`: `PhenotypeName` == "Biological Process" and `Interaction` <= "1.04e-47" (10th percentile)
@@ -403,7 +403,7 @@ Usage: Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biol
 >
 > Piñero J, Ramírez-Anguita JM, Saüch-Pitarch J, Ronzano F, Centeno E, Sanz F, Furlong LI. [The DisGeNET knowledge platform for disease genomics: 2019 update](https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkz1021/5611674). Nucleic Acids Research. 2019.
   
-**Usage:** Utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `EI` >= "1.0" (90th percentile). Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:  
+**Usage:** DisGeNET was utilized to create `gene-disease`, and `gene-phenotype` edges. The original data is filtered such that only records meeting the following criteria were included: `EI` >= "1.0" (90th percentile). Additionally, data from this source was used to create mappings between different types of disease and phenotype identifiers, including:  
 - OMIM, ORPHA, UMLS, ICD ➞ DOID
 - OMIM, ORPHA, UMLS, ICD ➞ HPO
 
@@ -428,7 +428,7 @@ Usage: Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biol
 **Citation:**    
 > Zerbino DR, Achuthan P, Akanni W, Amode MR, Barrell D, Bhai J, Billis K, Cummins C, Gall A, Girón CG, Gil L. [Ensembl 2018](https://academic.oup.com/nar/article/46/D1/D754/4634002). Nucleic Acids Research. 2017;46(D1):D754-61
 
-**Usage:** This data was used to create mappings between Ensembl genes, transcripts, and proteins with [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology) in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)):  
+**Usage:** Ensembl data was utilized to create mappings between Ensembl genes, transcripts, and proteins with [NCBI Gene identifiers](#national-center-for-biotechnology-information-gene), [HUGO gene symbols](#human-genome-organisation-gene-nomenclature-committee), [UniProt Accession identifiers](#universal-protein-resource-knowledgebase), and [Protein Ontology identifiers](#protein-ontology) in the knowledge graph (for additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)):   
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -466,7 +466,7 @@ Usage: Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biol
 **Citation:**    
 > Warde-Farley D, Donaldson SL, Comes O, Zuberi K, Badrawi R, Chao P, Franz M, Grouios C, Kazi F, Lopes CT, Maitland A. [The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function](https://academic.oup.com/nar/article-abstract/38/suppl_2/W214/1126704). Nucleic Acids Research. 2010;38(suppl_2):W214-20
 
-**Usage:** Utilized to create `gene-gene` edges.
+**Usage:** GeneMANIA was utilized to create `gene-gene` edges.
 
 **Files**  
 - Downloaded Data: [`COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt`](http://genemania.org/data/current/Homo_sapiens.COMBINED/COMBINED.DEFAULT_NETWORKS.BP_COMBINING.txt)      
@@ -478,13 +478,13 @@ Usage: Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biol
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73308000-8b115180-41dc-11ea-8757-d2e8831b4663.png">
 
-## The Genotype-Tissue Expression (GTEx) Project
+## Genotype-Tissue Expression Project
 
 **Homepage:** **[`https://gtexportal.org/home/`](https://gtexportal.org/home/)**          
 **Citation:**  
 > Lonsdale J, Thomas J, Salvatore M, Phillips R, Lo E, Shad S, Hasz R, Walters G, Garcia F, Young N, Foster B. [The genotype-tissue expression (GTEx) project](http://www.nature.com/ng/journal/v45/n6/full/ng.2653.html). Nature Genetics. 2013;45(6):580 
 
-**Usage:** Utilized to create edges between `protein-cell`, `protein-anatomy`, `rna-cell` and `rna-anatomy` entities. The original data were filtered such that only those edges where the median TPM was >=`1.0` and genes were of any type other than protein-coding were included. It should also be noted that we chose to use the RNASeQC file over the RSEM file as advised by the GTEx website.
+**Usage:** The Genotype-Tissue Expression (GTEx) Project was utilized to create edges between `protein-cell`, `protein-anatomy`, `rna-cell` and `rna-anatomy` entities. The original data were filtered such that only those edges where the median TPM was >=`1.0` and genes were of any type other than protein-coding were included. It should also be noted that we chose to use the RNASeQC file over the RSEM file as advised by the GTEx website.
 
 >The RSEM estimates are based on combining isoform-level estimates, which adds uncertainty to the resulting gene-level values (the isoform-level estimates are highly inaccurate in some cases).
 
@@ -507,7 +507,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="160" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73328621-b1081780-4217-11ea-9523-77e2770abd62.png">
 
-## Human Genome Organisation (HUGO) Gene Nomenclature Committee  
+## Human Genome Organisation Gene Nomenclature Committee  
             
 **Homepage:** **[`https://www.genenames.org/`](https://www.genenames.org/)**      
 **Citations:** 
@@ -515,7 +515,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 > 
 >Yates B, Braschi B, Gray K, Seal R, Tweedie S, Bruford E. [Genenames.org: the HGNC and VGNC Resources in 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5210531/). Nucleic Acids Research. 2017;45(D1):D619-625 
    
-**Usage:** Parsing HUGO data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** The Human Genome Organisation (HUGO) data was utilized to obtain mappings between [NCBI Gene identifiers](#national-center-for-biotechnology-information-gene), HUGO gene symbols, [UniProt Accession identifiers](#universal-protein-resource-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -545,7 +545,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**  
 > Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I. [Tissue-based map of the human proteome](https://science.sciencemag.org/content/347/6220/1260419.short). Science. 2015;347(6220):1260419
 
-**Usage:** Utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges. Evidence between gene and RNA expression in specific tissue types was derived by HPA, such that the [consensus normalized expression](https://www.proteinatlas.org/about/assays+annotation#normalization_rna) was >=`1.0`. Zooma was utilized to automatically annotate the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).
+**Usage:** The Human Protein Atlas (HPA) was utilized to create `rna-cell`, `rna-anatomy`, `protein-cell`, and `protein-anatomy` edges. Evidence between gene and RNA expression in specific tissue types was derived by HPA, such that the [consensus normalized expression](https://www.proteinatlas.org/about/assays+annotation#normalization_rna) was >=`1.0`. Zooma was utilized to automatically annotate the `153` unique tissues and cell types from Human Protein Atlas for all human protein-coding genes in the [Human Proteome](https://www.proteinatlas.org/humanproteome) to the Cell Ontology, Cell Line Ontology, and the Uber-Anatomy Ontology. To best represent each concept, the automatic mappings from Zooma were extend through manual mapping efforts to ensure each concept cell type was matched to a Cell Ontology, Cell Line Ontology, and UBERON ontology term. This resulted in a total of `281` mappings (`1.84` mappings/concepts).
 
 **Files**  
 - Downloaded Data: [`proteinatlas_search.tsv`](https://www.proteinatlas.org/api/search_download.php?search=&columns=g,eg,up,pe,rnatsm,rnaclsm,rnacasm,rnabrsm,rnabcsm,rnablsm,scl,t_RNA_adipose_tissue,t_RNA_adrenal_gland,t_RNA_amygdala,t_RNA_appendix,t_RNA_basal_ganglia,t_RNA_bone_marrow,t_RNA_breast,t_RNA_cerebellum,t_RNA_cerebral_cortex,t_RNA_cervix,_uterine,t_RNA_colon,t_RNA_corpus_callosum,t_RNA_ductus_deferens,t_RNA_duodenum,t_RNA_endometrium_1,t_RNA_epididymis,t_RNA_esophagus,t_RNA_fallopian_tube,t_RNA_gallbladder,t_RNA_heart_muscle,t_RNA_hippocampal_formation,t_RNA_hypothalamus,t_RNA_kidney,t_RNA_liver,t_RNA_lung,t_RNA_lymph_node,t_RNA_midbrain,t_RNA_olfactory_region,t_RNA_ovary,t_RNA_pancreas,t_RNA_parathyroid_gland,t_RNA_pituitary_gland,t_RNA_placenta,t_RNA_pons_and_medulla,t_RNA_prostate,t_RNA_rectum,t_RNA_retina,t_RNA_salivary_gland,t_RNA_seminal_vesicle,t_RNA_skeletal_muscle,t_RNA_skin_1,t_RNA_small_intestine,t_RNA_smooth_muscle,t_RNA_spinal_cord,t_RNA_spleen,t_RNA_stomach_1,t_RNA_testis,t_RNA_thalamus,t_RNA_thymus,t_RNA_thyroid_gland,t_RNA_tongue,t_RNA_tonsil,t_RNA_urinary_bladder,t_RNA_vagina,t_RNA_B-cells,t_RNA_dendritic_cells,t_RNA_granulocytes,t_RNA_monocytes,t_RNA_NK-cells,t_RNA_T-cells,t_RNA_total_PBMC,cell_RNA_A-431,cell_RNA_A549,cell_RNA_AF22,cell_RNA_AN3-CA,cell_RNA_ASC_diff,cell_RNA_ASC_TERT1,cell_RNA_BEWO,cell_RNA_BJ,cell_RNA_BJ_hTERT+,cell_RNA_BJ_hTERT+_SV40_Large_T+,cell_RNA_BJ_hTERT+_SV40_Large_T+_RasG12V,cell_RNA_CACO-2,cell_RNA_CAPAN-2,cell_RNA_Daudi,cell_RNA_EFO-21,cell_RNA_fHDF/TERT166,cell_RNA_HaCaT,cell_RNA_HAP1,cell_RNA_HBEC3-KT,cell_RNA_HBF_TERT88,cell_RNA_HDLM-2,cell_RNA_HEK_293,cell_RNA_HEL,cell_RNA_HeLa,cell_RNA_Hep_G2,cell_RNA_HHSteC,cell_RNA_HL-60,cell_RNA_HMC-1,cell_RNA_HSkMC,cell_RNA_hTCEpi,cell_RNA_hTEC/SVTERT24-B,cell_RNA_hTERT-HME1,cell_RNA_HUVEC_TERT2,cell_RNA_K-562,cell_RNA_Karpas-707,cell_RNA_LHCN-M2,cell_RNA_MCF7,cell_RNA_MOLT-4,cell_RNA_NB-4,cell_RNA_NTERA-2,cell_RNA_PC-3,cell_RNA_REH,cell_RNA_RH-30,cell_RNA_RPMI-8226,cell_RNA_RPTEC_TERT1,cell_RNA_RT4,cell_RNA_SCLC-21H,cell_RNA_SH-SY5Y,cell_RNA_SiHa,cell_RNA_SK-BR-3,cell_RNA_SK-MEL-30,cell_RNA_T-47d,cell_RNA_THP-1,cell_RNA_TIME,cell_RNA_U-138_MG,cell_RNA_U-2_OS,cell_RNA_U-2197,cell_RNA_U-251_MG,cell_RNA_U-266/70,cell_RNA_U-266/84,cell_RNA_U-698,cell_RNA_U-87_MG,cell_RNA_U-937,cell_RNA_WM-115,blood_RNA_basophil,blood_RNA_classical_monocyte,blood_RNA_eosinophil,blood_RNA_gdT-cell,blood_RNA_intermediate_monocyte,blood_RNA_MAIT_T-cell,blood_RNA_memory_B-cell,blood_RNA_memory_CD4_T-cell,blood_RNA_memory_CD8_T-cell,blood_RNA_myeloid_DC,blood_RNA_naive_B-cell,blood_RNA_naive_CD4_T-cell,blood_RNA_naive_CD8_T-cell,blood_RNA_neutrophil,blood_RNA_NK-cell,blood_RNA_non-classical_monocyte,blood_RNA_plasmacytoid_DC,blood_RNA_T-reg,blood_RNA_total_PBMC,brain_RNA_amygdala,brain_RNA_basal_ganglia,brain_RNA_cerebellum,brain_RNA_cerebral_cortex,brain_RNA_hippocampal_formation,brain_RNA_hypothalamus,brain_RNA_midbrain,brain_RNA_olfactory_region,brain_RNA_pons_and_medulla,brain_RNA_thalamus&format=tsv)
@@ -563,13 +563,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71196432-4db8bc00-224d-11ea-8751-563caaffe8a9.png">
 
-## National Center for Biotechnology Information (NCBI) Gene  
+## National Center for Biotechnology Information Gene  
             
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** The National Center for Biotechnology Information (NCBI) Gene data was utilized to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -602,7 +602,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 **Citation:**   
 > Fabregat A, Jupe S, Matthews L, Sidiropoulos K, Gillespie M, Garapati P, Haw R, Jassal B, Korninger F, May B, Milacic M. [The reactome pathway knowledgebase](https://academic.oup.com/nar/article-abstract/46/D1/D649/4626770). Nucleic Acids Research. 2017;46(D1):D649-55  
 
-**Usage:** Utilized to create `chemical-pathway`, `GO Biological process-pathway`, `pathway-GO Cellular component`, `GO Molecular function-pathway`, and `protein-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:
+**Usage:** The Reactome Database was utilized to create `chemical-pathway`, `GO Biological process-pathway`, `pathway-GO Cellular component`, `GO Molecular function-pathway`, and `protein-pathway` edges. The original data is filtered such that only records meeting the following criteria were included:
 - `chemical-pathway`: column[5] == "Homo sapiens"
 - `GO Biological process-pathway`: column[5] startswith "REACTOME", column[8] == "P", and column[12] == "taxon:9606"
 - `pathway-GO Cellular component`: column[5] startswith "REACTOME", column[8] == "C", and column[12] == "taxon:9606"
@@ -621,13 +621,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771659-220a7300-1d2f-11ea-9fcf-8862b60d22d6.png">
 
-## Search Tool for Recurring Instances of Neighbouring Genes (STRING) Database  
+## Search Tool for Recurring Instances of Neighbouring Genes Database  
            
 **Homepage:** **[`string-db.org`](https://string-db.org/)**      
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
 
-**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700" (>90th percentile).       
+**Usage:** The Search Tool for Recurring Instances of Neighbouring Genes (STRING) Database was utilized to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700" (>90th percentile).       
 
 **Files**  
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
@@ -640,13 +640,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="190" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771698-3ea6ab00-1d2f-11ea-932f-d0ee223388fa.png">
 
-## Universal Protein Resource (UniProt) Knowledgebase 
+## Universal Protein Resource Knowledgebase 
             
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
 **Citation:**   
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
-**Usage:** To obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** The Universal Protein Resource (UniProt) Knowledgebase was utilized to obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#national-center-for-biotechnology-information-gene), [HUGO gene symbols](#human-genome-organisation-gene-nomenclature-committee), [Universal Protein Resource (UniProt) Accession identifiers](#universal-protein-resource-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):   
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
