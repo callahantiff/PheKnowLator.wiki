@@ -14,7 +14,7 @@
     - [[v1 Data Sources]] 
   - [[v2.0.0]]  
     - [[v2 Data Sources]]   
-  - [[v2-v3]]  
+  - [[v3.0.0]]  
     - [[v2-v3 Data Sources]]  
 
 ## FAQs  
