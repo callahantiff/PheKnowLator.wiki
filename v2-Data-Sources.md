@@ -8,19 +8,7 @@
 
 **Data Access:**  
 - [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
-- [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.1.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.1.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)    
-
-
-
-***  
-
-# Release V2.0.0 Knowledge Graph Data Sources  
-
-<br>
-
-**Release:** **[`v2.0.0`](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)**    
-
-**Data Access:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
+- [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.1.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.1.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)      
 
 **Dependencies:**  
 - [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb) documents the creation of all generated data
