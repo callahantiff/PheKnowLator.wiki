@@ -23,7 +23,19 @@
 
 *** 
 
-## ONTOLOGIES   
+## ONTOLOGIES 
+- [Cell Ontology](#cell-ontology)  
+- [Cell Line Ontology](#cell-line-ontology)
+- [Chemical Entities of Biological Interest (ChEBI) Ontology](#chemical-entities-of-biological-interest-chebi-ontology)
+- [Gene Ontology](#gene-ontology)
+- [Human Phenotype Ontology](#human-phenotype-ontology)
+- [Mondo Disease Ontology](#mondo-disease-ontology)
+- [Pathway Ontology](#pathway-ontology)
+- [Protein Ontology](#protein-ontology)
+- [Relations Ontology](#relations-ontology)
+- [Sequence Ontology](#sequence-ontology)
+- [Uber-Anatomy Ontology](#uber-anatomy-ontology)
+- [Vaccine Ontology](#vaccine-ontology)   
 
 *** 
 
@@ -69,7 +81,7 @@
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770658-7a3f7600-1d2b-11ea-90dc-3967648ac75a.png">
 
-## ChEBI Ontology - Lite  
+## Chemical Entities of Biological Interest (ChEBI) Ontology  
   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
@@ -274,7 +286,20 @@
 
 ***  
 
-## DATA SOURCES 
+## DATA SOURCES  
+- [BioPortal](#bioportal)  
+- [ClinVar](#clinvar)            
+- [Comparative Toxicogenomics Database](#comparative-toxicogenomics-database) 
+- [DisGeNET](#disgenet)  
+- [Ensembl](#ensembl) 
+- [GeneMANIA](#genemania) 
+- [The Genotype-Tissue Expression (GTEx) Project](#the-genotype-tissue-expression-gtex-project)
+- [Human Genome Organisation (HUGO) Gene Nomenclature Committee](#human-genome-organisation-hugo-gene-nomenclature-committee)  
+- [Human Protein Atlas](#human-protein-atlas)  
+- [National Center for Biotechnology Information (NCBI) Gene](#national-center-for-biotechnology-information-ncbi-gene)  
+- [Reactome Pathway Database](#reactome-pathway-database)  
+- [Search Tool for Recurring Instances of Neighbouring Genes (STRING) Database](#search-tool-for-recurring-instances-of-neighbouring-genes-string-database)  
+- [Universal Protein Resource (UniProt) Knowledgebase](#universal-protein-resource-uniport-knowledgebase)  
 
 *** 
 <br>   
@@ -482,7 +507,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="160" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73328621-b1081780-4217-11ea-9523-77e2770abd62.png">
 
-## HUGO Gene Nomenclature Committee  
+## Human Genome Organisation (HUGO) Gene Nomenclature Committee  
             
 **Homepage:** **[`https://www.genenames.org/`](https://www.genenames.org/)**      
 **Citations:** 
@@ -538,7 +563,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71196432-4db8bc00-224d-11ea-8751-563caaffe8a9.png">
 
-## NCBI Gene  
+## National Center for Biotechnology Information (NCBI) Gene  
             
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
 **Citation:**  
@@ -596,7 +621,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771659-220a7300-1d2f-11ea-9fcf-8862b60d22d6.png">
 
-## STRING Database  
+## Search Tool for Recurring Instances of Neighbouring Genes (STRING) Database  
            
 **Homepage:** **[`string-db.org`](https://string-db.org/)**      
 **Citation:**   
@@ -615,7 +640,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="190" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771698-3ea6ab00-1d2f-11ea-932f-d0ee223388fa.png">
 
-## UniProt Knowledgebase 
+## Universal Protein Resource (UniProt) Knowledgebase 
             
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
 **Citation:**   
