@@ -69,7 +69,7 @@
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70770658-7a3f7600-1d2b-11ea-90dc-3967648ac75a.png">
 
-## ChEBI Ontology - Lite  
+## Chemical Entities of Biological Interest (ChEBI) Ontology    
   
 **Homepage:** **[`https://www.ebi.ac.uk/chebi/`](https://www.ebi.ac.uk/chebi/)**  
 **Citation:**  
@@ -274,7 +274,20 @@
 
 ***  
 
-## DATA SOURCES 
+## DATA SOURCES  
+- [BioPortal](#bioportal)  
+- [ClinVar](#clinvar)            
+- [Comparative Toxicogenomics Database](#comparative-toxicogenomics-database) 
+- [DisGeNET](#disgenet)  
+- [Ensembl](#ensembl) 
+- [GeneMANIA](#genemania) 
+- [Genotype-Tissue Expression Project](#genotype-tissue-expression-project)
+- [Human Genome Organisation Gene Nomenclature Committee](#human-genome-organisation-gene-nomenclature-committee)  
+- [Human Protein Atlas](#human-protein-atlas)  
+- [National Center for Biotechnology Information Gene](#national-center-for-biotechnology-information-gene)  
+- [Reactome Pathway Database](#reactome-pathway-database)  
+- [Search Tool for Recurring Instances of Neighbouring Genes Database](#search-tool-for-recurring-instances-of-neighbouring-genes-database)  
+- [Universal Protein Resource Knowledgebase](#universal-protein-resource-knowledgebase)    
 
 *** 
 <br>   
@@ -337,7 +350,7 @@
 
 <img align="right" width="175" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771224-917f6300-1d2d-11ea-9368-fa226afb18b6.png">
 
-## Comparative Toxicogenomics Database 
+## Comparative Toxicogenomics Database  
             
 **Homepage:** **[`http://ctdbase.org/`](http://ctdbase.org/)**     
 **Citations:**    
@@ -453,7 +466,7 @@ Usage: Utilized to create `chemical-disease`, `chemical-gene`, `chemical-GO biol
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73308000-8b115180-41dc-11ea-8757-d2e8831b4663.png">
 
-## The Genotype-Tissue Expression (GTEx) Project
+## Genotype-Tissue Expression (GTEx) Project
 
 **Homepage:** **[`https://gtexportal.org/home/`](https://gtexportal.org/home/)**          
 **Citation:**  
@@ -482,7 +495,7 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="160" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/73328621-b1081780-4217-11ea-9523-77e2770abd62.png">
 
-## HUGO Gene Nomenclature Committee  
+## Human Genome Organisation Gene Nomenclature Committee  
             
 **Homepage:** **[`https://www.genenames.org/`](https://www.genenames.org/)**      
 **Citations:** 
@@ -538,13 +551,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="100" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/71196432-4db8bc00-224d-11ea-8751-563caaffe8a9.png">
 
-## NCBI Gene  
+## National Center for Biotechnology Information Gene  
             
 **Homepage:** **[`https://www.ncbi.nlm.nih.gov/gene/`](https://www.ncbi.nlm.nih.gov/gene/)**      
 **Citation:**  
 >Maglott D, Ostell J, Pruitt KD, Tatusova T. [Entrez Gene: gene-centered information at NCBI](https://academic.oup.com/nar/article-abstract/33/suppl_1/D54/2505255). Nucleic Acids Research. 2005;33(suppl_1):D54-8.   
    
-**Usage:** Parsing NCBI Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** Parsing the National Center for Biotechnology Information (NCBI) Gene data to obtain mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
@@ -596,13 +609,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="200" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771659-220a7300-1d2f-11ea-9fcf-8862b60d22d6.png">
 
-## STRING Database  
+## Search Tool for Recurring Instances of Neighbouring Genes Database  
            
 **Homepage:** **[`string-db.org`](https://string-db.org/)**      
 **Citation:**   
 > Szklarczyk D, Gable AL, Lyon D, Junge A, Wyder S, Huerta-Cepas J, Simonovic M, Doncheva NT, Morris JH, Bork P, Jensen LJ. [STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets](https://academic.oup.com/nar/article-abstract/47/D1/D607/5198476). Nucleic Acids Research. 2018;47(D1):D607-13   
 
-**Usage:** This data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700" (>90th percentile).       
+**Usage:** Search Tool for Recurring Instances of Neighbouring Genes (STRING) Database data was used to create `protein-protein` edges. The original data is filtered such that only records meeting the following criteria were included: `combined_score` >= "700" (>90th percentile).       
 
 **Files**  
 - Downloaded Data: [`9606.protein.links.v11.0.txt.gz`](https://stringdb-static.org/download/protein.links.v11.0/9606.protein.links.v11.0.txt.gz)  
@@ -615,13 +628,13 @@ The final mapping set was combined with terms from the [Human Protein Atlas](htt
 
 <img align="right" width="190" alt="Screen Shot 2019-12-12 at 21 59 22" src="https://user-images.githubusercontent.com/8030363/70771698-3ea6ab00-1d2f-11ea-932f-d0ee223388fa.png">
 
-## UniProt Knowledgebase 
+## Universal Protein Resource Knowledgebase 
             
 **Homepage:** **[`https://www.uniprot.org/`](https://www.uniprot.org/)**         
 **Citation:**   
 > UniProt Consortium. [UniProt: a worldwide hub of protein knowledge](https://academic.oup.com/nar/article-abstract/47/D1/D506/5160987). Nucleic acids research. 2018;47(D1):D506-15  
 
-**Usage:** To obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [UniProt Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
+**Usage:** To obtain `cofactor`/`catalyst`-`protein` and `protein-coding gene`-`protein` edges as well as mappings between [NCBI Gene identifiers](#ncbi-gene), [HUGO gene symbols](#hugo-gene-nomenclature-committee), [Universal Protein Resource (UniProt) Accession identifiers](#uniprot-knowledgebase), and [Protein Ontology identifiers](#protein-ontology). For additional details on the processing of these data, see [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb):    
 - Ensembl Transcript IDs ➞ PRO IDs 
 - Gene Ensembl IDs ➞ Entrez Gene IDs  
 - Gene Ensembl IDs ➞ PRO IDs   
