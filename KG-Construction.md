@@ -330,7 +330,16 @@ nodedf_bad_nodes = nodedf[~pd.isna(nodedf['bad'])].drop_duplicates()
 </tr>
 <tr>
   <td rowspan="1"><i>Example Output</i></td>
-  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.</td>
+  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.<br>Or see, an example before:<br><br>
+<pre><code>import networkx as nx
+from rdflib import URIRef
+# read in graph
+f = 'XXXX_OWL_NetworkxMultiDiGraph.gpickle'
+kg = nx.read_gpickle(f)
+# look up nodes
+kg[URIRef('http://purl.obolibrary.org/obo/CHEBI_73558')]
+kg[URIRef('http://purl.obolibrary.org/obo/CHEBI_28940')]
+</code></pre></td>
 </tr>
 <tr><td colspan="3"></td></tr>
 <tr>
@@ -474,7 +483,16 @@ RELATIONS   958453   &lt;http://purl.obolibrary.org/obo/RO_0002444&gt;   parasit
 </tr>
 <tr>
   <td rowspan="1"><i>Example Output</i></td>
-  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.</td>
+  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.<br>Or see, an example before:<br><br>
+<pre><code>import networkx as nx
+from rdflib import URIRef
+# read in graph
+f = 'XXXX_OWLNETS_NetworkxMultiDiGraph.gpickle'
+kg = nx.read_gpickle(f)
+# look up nodes
+kg[URIRef('http://purl.obolibrary.org/obo/CHEBI_73558')]
+kg[URIRef('http://purl.obolibrary.org/obo/CHEBI_28940')]
+</code></pre></td>
 </tr>
 <tr><td colspan="3"></td></tr>
 <tr>
@@ -640,7 +658,16 @@ RELATIONS   189912   &lt;http://purl.obolibrary.org/obo/VO_0000529&gt;   has vac
 </tr>
 <tr>
   <td rowspan="1"><i>Example Output</i></td>
-  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.</td>
+  <td>Encoded File format; No preview. See <a href="https://networkx.org/documentation/stable/reference/readwrite/gpickle.html"> https://networkx.org/documentation/stable/reference/readwrite/gpickle.html</a> for more details.<br>Or see, an example before:<br><br>
+<pre><code>import networkx as nx
+from rdflib import URIRef
+# read in graph
+f = 'XXXX_OWLNETS_XXXX_purified_NetworkxMultiDiGraph.gpickle'
+kg = nx.read_gpickle(f)
+# look up nodes
+kg[URIRef('http://purl.obolibrary.org/obo/CHEBI_73558')]
+kg[URIRef('http://purl.obolibrary.org/obo/CHEBI_28940')]
+</code></pre></td>
 </tr>
 <tr><td colspan="3"></td></tr>
 <tr>
