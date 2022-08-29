@@ -100,9 +100,9 @@ A [modified](https://github.com/bio-ontology-research-group/walking-rdf-and-owl)
 
 ## Generated Output  
 - Knowledge Graph Output  
-  - [`PheKnowVec_v1_MergedOntologies_KG.owl`](https://zenodo.org/record/3830982/files/PheKnowLator_v1_MergedOntologies_BioKG.owl?download=1)  
-  - [`PheKnowVec_v1_Full_KG.owl`](https://zenodo.org/record/3830982/files/PheKnowLator_v1_Full_KG.owl?download=1)  
-  - [`PheKnowVec_v1_Full_KG_NoDisjointness.owl`](https://zenodo.org/record/3830982/files/PheKnowLator_v1_Full_KG_NoDisjointness.owl?download=1)    
+  - [`PheKnowLator_v1_MergedOntologies_KG.owl`](https://zenodo.org/record/3830982/files/PheKnowLator_v1_MergedOntologies_BioKG.owl?download=1)  
+  - [`PheKnowLator_v1_Full_KG.owl`](https://zenodo.org/record/3830982/files/PheKnowLator_v1_Full_KG.owl?download=1)  
+  - [`PheKnowLator_v1_Full_KG_NoDisjointness.owl`](https://zenodo.org/record/3830982/files/PheKnowLator_v1_Full_KG_NoDisjointness.owl?download=1)    
   - [`PheKnowLator_v1_ClassInstancesOnly_KG.owl`](https://zenodo.org/record/3830982/files/PheKnowLator_v1_ClassInstancesOnly_KG.owl?download=1)  
   - *Zipped Knowledge Graph Files*  
     - [`not_closed_knowledge_graphs`](https://zenodo.org/record/3830982/files/not_closed_knowledge_graphs.zip?download=1)     
