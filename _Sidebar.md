@@ -9,7 +9,6 @@
 - **Tutorials**  
   - [[Implementing OWL-NETS]]      
   - [[Processing an RDF Graph]]  
-  - [[Ontology Data Quality Assessment]]  
 - **Use Cases**  
   - **Drug Safety**  
     - [[KG-based Investigation of Drug-Outcome Pairs]]  
