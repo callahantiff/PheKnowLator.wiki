@@ -1,4 +1,6 @@
-<img src="https://user-images.githubusercontent.com/8030363/106307643-d3fb4c00-621c-11eb-9c22-c2b7329db4a8.png" style="vertical-align:middle">
+<p align="center">
+  <img width='250' src="https://user-images.githubusercontent.com/8030363/195494428-aef60f6c-5211-43ac-8650-ddaa05bfa34a.png" />
+</p>
 
 Knowledge graphs are an important data structure in biomedical informatics providing a means for representing complex relationships between heterogeneous data sources. Within the Semantic Web domain, there are long-standing epistemological debates regarding the ways in which knowledge graphs should be constructed. The two predominant knowledge models used when constructing knowledge graphs include the <u>*instance*</u>-based (i.e. adding new entities as an instance of an existing class or instance. See [GO-CAM](http://geneontology.org/docs/gocam-overview/) - Gene Ontology-Causal Activity Models) and <u>*subclass*</u>-based approaches (i.e. adding new entities as a subclass of an existing class. See [KaBOB](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0559-3) - The Knowledge Base of Biomedicine).
 
