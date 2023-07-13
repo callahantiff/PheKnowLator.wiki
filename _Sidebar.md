@@ -32,8 +32,8 @@
     - [[September 3, 2019]]  
   - **v2.0.0**   
     - [[May 10, 2020]] 
-    - [[February 11, 2021]] 
     - [[January 25, 2021]] 
+    - [[February 11, 2021]] 
   - **v2.1.0**   
     - [[May 01, 2021]] 
     - [[June 11, 2021]] 
@@ -41,8 +41,9 @@
     - [[August 01, 2021]] 
     - [[September 01, 2021]] 
   - **v3.0.2**   
+    - [[October 18, 2021]]     
     - [[November 01, 2021]] 
-    - [[October 18, 2021]] 
+
 
 ## FAQs  
 - [[How to Get Involved]]  
