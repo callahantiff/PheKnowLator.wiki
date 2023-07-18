@@ -11,16 +11,19 @@ For additional information on the builds and the file structure shown below, ple
 
 <br>
 
-### Required Input Documents  
+## Required Input Documents  
 - [resource_info.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/data/processed_data/resource_info.txt)  
 - [edge_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/data/processed_data/edge_source_list.txt)  
 - [ontology_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/data/processed_data/ontology_source_list.txt)
 
-### Data  
+## Data  
 ---
-**Logs:** [pkt_builder_phases12_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/pkt_builder_phases12_log.log) 
+**Logs:** [pkt_builder_phases12_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/pkt_builder_phases12_log.log)   
 
-#### Original Data  
+* [Original Data](#original-data)  
+* [Processed Data](#processed-data)  
+
+### Original Data  
 **Metadata:**   
 - [downloaded_build_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/data/original_data/downloaded_build_metadata.txt)  
 
@@ -70,7 +73,7 @@ For additional information on the builds and the file structure shown below, ple
 - [vo_with_imports.owl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/data/original_data/vo_with_imports.owl)   
 - [zooma_tissue_cell_mapping_04JAN2020.xlsx](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/data/original_data/zooma_tissue_cell_mapping_04JAN2020.xlsx)     
 
-#### Processed Data  
+### Processed Data  
 **Metadata:**  
 - [ontology_cleaning_report.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/data/processed_data/ontology_cleaning_report.txt)  
 - [preprocessed_build_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/data/processed_data/preprocessed_build_metadata.txt)  
@@ -116,11 +119,15 @@ For additional information on the builds and the file structure shown below, ple
 
 <br>
 
-### Knowledge Graphs 
----
-#### Instance Builds  
-**Standard Relations**  
-***OWL***  
+## Knowledge Graphs 
+---  
+* [Instance Builds](https://github.com/callahantiff/PheKnowLator/wiki/October-18%2C-2021#instance-builds)  
+  - []()  
+* []()  
+
+### Instance Builds  
+#### Standard Relations  
+#### *OWL*    
 *Logs:*  
 - [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/pkt_build_log.log)     
 - [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/subclass_map_log.json)  
@@ -142,7 +149,7 @@ For additional information on the builds and the file structure shown below, ple
 - [PheKnowLator_v3.0.2_full_instance_relationsOnly_OWL_Triples_Integers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWL_Triples_Integers.txt)    
 - [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/node_metadata_dict.pkl)   
 
-***OWL-NETS***  
+#### *OWL-NETS*  
 *Logs:*  
 - [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/pkt_build_log.log)  
 - [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/subclass_map_log.json)  
@@ -171,8 +178,8 @@ For additional information on the builds and the file structure shown below, ple
 - [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/node_metadata_dict.pkl)  
 
 
-**Inverse Relations**  
-***OWL***   
+#### Inverse Relations   
+#### *OWL*   
 *Logs:*  
 - [pkt_build_log.log](https://console.cloud.google.com/storage/browser/_details/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/inverse_relations/owl/pkt_build_log.log)  
 
@@ -194,7 +201,7 @@ For additional information on the builds and the file structure shown below, ple
 - [node_metadata_dict.pkl](https://console.cloud.google.com/storage/browser/_details/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/inverse_relations/owl/node_metadata_dict.pkl)  
 - [subclass_map_log.json](https://console.cloud.google.com/storage/browser/_details/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/inverse_relations/owl/subclass_map_log.json)  
 
-***OWL-NETS***  
+#### *OWL-NETS*  
 *Logs:*  
 - [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/pkt_build_log.log)  
 
@@ -223,9 +230,9 @@ For additional information on the builds and the file structure shown below, ple
 - [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/subclass_map_log.json)  
  
 
-#### Subclass Builds   
-**Standard Relations**  
-***OWL***  
+### Subclass Builds   
+#### Standard Relations  
+#### *OWL*   
 *Logs:*  
 - [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/pkt_build_log.log) 
 
@@ -247,7 +254,7 @@ For additional information on the builds and the file structure shown below, ple
 - [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/node_metadata_dict.pkl)  
 - [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/subclass_map_log.json)  
 
-***OWL-NETS***  
+#### *OWL-NETS*  
 *Logs:*  
 - [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/pkt_build_log.log) 
 
@@ -275,8 +282,8 @@ For additional information on the builds and the file structure shown below, ple
 - [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/node_metadata_dict.pkl)  
 - [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/subclass_map_log.json)  
 
-**Inverse Relations**  
-***OWL***  
+#### Inverse Relations  
+#### *OWL*  
 *Logs:*  
 - [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/pkt_build_log.log)  
 
@@ -298,7 +305,7 @@ For additional information on the builds and the file structure shown below, ple
 - [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/node_metadata_dict.pkl)  
 - [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/subclass_map_log.json)  
 
-***OWL-NETS***  
+#### *OWL-NETS*  
 *Logs:*  
 - [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/pkt_build_log.log)  
 
