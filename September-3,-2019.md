@@ -7,9 +7,6 @@
 
 >Please note that all resources linked below redirect to a publicly Google Cloud Storage bucket where all data are publicly accessible. Routing users from this wiki page is perfectly safe and allows us to avoid requiring users to have a Google account and login to download data. If you have any questions or concerns, please email the project maintainer at [callahantiff@gmail.com](callahantiff@gmail.com).
 
-📚 For additional information on the builds please see the following [README](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme)  
-🗂 For additional information on the KG file types please see the following [Wiki page](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction#table-knowledge-graph-build-output)
-
 <br>
 
 ## Required Input Documents  
@@ -85,8 +82,10 @@ As shown in this figure, the following edge-types were created:
 - **Genes-Disease:** Mappings between genes and diseases were retrieved from [DisGeNet](http://www.disgenet.org/web/DisGeNET/menu) via SPARQL endpoint and used to map 6,051 Entrez genes to 20,452 DOID concepts.  
 - **Genes-Pathways:** The [Comparative Toxicogenomics Database (CTD)](http://ctdbase.org/) provides [Gene-Pathway links](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz) that were used to map 110,370 Entrez genes to 107,029 Reactome pathways.  
 - **Pathways-Disease:** The [Comparative Toxicogenomics Database (CTD)](http://ctdbase.org/) provides [Pathway-Disease links](http://ctdbase.org/reports/CTD_diseases_pathways.tsv.gz) that were used to map 1,818 Reactome pathways to 106,727 DOID concepts.
+ 
+<br>
 
-**Knowledge Graph**
+**Knowledge Graph**  
 The knowledge graph represented above was built using the following steps:
 Merge Ontologies: Merge ontologies using the [OWL Tools API](https://github.com/owlcollab/owltools/wiki)  
 Express New Ontology Concept Annotations: Create new ontology annotations by asserting a relation between the instance and an instance of the ontology class. For example to assert the following relations:   
