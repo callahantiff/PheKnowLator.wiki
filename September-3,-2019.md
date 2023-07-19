@@ -22,12 +22,10 @@
 **Data Download Date:** November 30, 2018 - [Data Source Details](https://github.com/callahantiff/PheKnowLator/wiki/v1-Data-Sources)
 
 _**Ontologies**_
-Downloaded Resource Information: [Ontologies](https://www.dropbox.com/s/yjljafrnucwkq14/ontology_source_list.txt?dl=0)
 - [Gene Ontology](http://purl.obolibrary.org/obo/go.owl)  
 - [Human Phenotype Ontology](http://purl.obolibrary.org/obo/hp.owl)  
 
 _**Classes**_
-**Downloaded Resource Information:** [Classes](https://www.dropbox.com/s/escd0j73ofhuf2m/class_source_list.txt?dl=0)
 - [Human Disease Ontology](http://purl.obolibrary.org/obo/doid.owl)  
 - [Gene Ontology: gene associations](http://geneontology.org/gene-associations/goa_human.gaf.gz)  
 - [Reactome: gene associations](https://reactome.org/download/current/gene_association.reactome)  
@@ -35,7 +33,6 @@ _**Classes**_
 - [Human Phenotype Ontology: all source annotations - diseases to genes to phenotypes](http://compbio.charite.de/jenkins/job/hpo.annotations.monthly/lastSt)  
 
 _**Instances**_
-**Downloaded Resource Information:** [Instances](https://www.dropbox.com/s/5lwovtst3pr0ugb/instance_source_list.txt?dl=0)  
 - [CTD: chemicals-genes](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz)  
 - [CTD: chemicals-pathways](http://ctdbase.org/reports/CTD_chem_pathways_enriched.tsv.gz)  
 - [CTD: chemicals-diseases](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz)  
