@@ -7,7 +7,8 @@
 
 >Please note that all resources linked below redirect to a publicly Google Cloud Storage bucket where all data are publicly accessible. Routing users from this wiki page is perfectly safe and allows us to avoid requiring users to have a Google account and login to download data. If you have any questions or concerns, please email the project maintainer at [callahantiff@gmail.com](callahantiff@gmail.com).
 
-For additional information on the builds and the file structure shown below, please see the following [README](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme).
+📚 For additional information on the builds please see the following [README](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme)  
+🗂 For additional information on the KG file types please see the following [Wiki page](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction#table-knowledge-graph-build-output)
 
 <br>
 
@@ -139,6 +140,7 @@ For additional information on the builds and the file structure shown below, ple
 ## Knowledge Graphs 
 ---  
 
+#### 🚨 Scroll to the <u>right</u> 👉 to see all of the available data 🚨
 
 <table>
 <tr>
@@ -172,7 +174,7 @@ For additional information on the builds and the file structure shown below, ple
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/subclass_map_log.json">subclass_map_log.json</a>>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/subclass_map_log.json">subclass_map_log.json</a>
   </td>
 </tr> 
 <tr>
@@ -214,31 +216,55 @@ For additional information on the builds and the file structure shown below, ple
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/node_metadata_dict.pkl">node_metadata_dict.pkl</a>   
   </td>
   <td>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS.nt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS.nt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_NodeLabels.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_NodeLabels.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Identifiers.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Integer_Identifier_Map.json</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Integers.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Integers.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_decoding_dict.pkl">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_decoding_dict.pkl</a><br><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified.nt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified.nt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_NetworkxMultiDiGraph.gpickle</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_NodeLabels.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_NodeLabels.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Identifiers.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Integer_Identifier_Map.json</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Integers.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Integers.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_decoding_dict.pkl">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_decoding_dict.pkl</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/node_metadata_dict.pkl">node_metadata_dict.pkl</a> 
+  </td>
+  <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>  
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS.nt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS.nt</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_NodeLabels.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_NodeLabels.txt</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Identifiers.txt</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Integer_Identifier_Map.json</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Integers.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_Triples_Integers.txt</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_decoding_dict.pkl">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_decoding_dict.pkl</a><br><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified.nt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified.nt</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_NetworkxMultiDiGraph.gpickle</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_NodeLabels.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_NodeLabels.txt</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Identifiers.txt</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Integer_Identifier_Map.json</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Integers.txt">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_Triples_Integers.txt</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_decoding_dict.pkl">PheKnowLator_v3.0.2_full_instance_relationsOnly_OWLNETS_INSTANCE_purified_decoding_dict.pkl</a><br>  
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/node_metadata_dict.pkl">node_metadata_dict.pkl</a> 
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL.nt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL.nt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_AnnotationsOnly.nt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_AnnotationsOnly.nt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_LogicOnly.nt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_LogicOnly.nt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_NetworkxMultiDiGraph.gpickle</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_NodeLabels.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_NodeLabels.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_Triples_Identifiers.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_Triples_Integer_Identifier_Map.json</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_Triples_Integers.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWL_Triples_Integers.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owl/node_metadata_dict.pkl">node_metadata_dict.pkl</a><br>  
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
-  </td>
-  <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS.nt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS.nt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_NodeLabels.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_NodeLabels.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_Triples_Identifiers.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_Triples_Integer_Identifier_Map.json</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_Triples_Integers.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_Triples_Integers.txt</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_decoding_dict.pkl">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_decoding_dict.pkl</a><br>  
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified.nt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified.nt</a><br> 
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_NetworkxMultiDiGraph.gpickle</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_NodeLabels.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_NodeLabels.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_Triples_Identifiers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_Triples_Integer_Identifier_Map.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_Triples_Integers.txt">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_Triples_Integers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_decoding_dict.pkl">PheKnowLator_v3.0.2_full_instance_inverseRelations_OWLNETS_INSTANCE_purified_decoding_dict.pkl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/instance_builds/relations_only/owlnets/node_metadata_dict.pkl">node_metadata_dict.pkl</a><br>
   </td>
 </tr> 
 <tr>
@@ -259,20 +285,20 @@ For additional information on the builds and the file structure shown below, ple
 </tr>  
 <tr>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/pkt_build_log.log">pkt_build_log.log</a><br>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/subclass_map_log.json"> subclass_map_log.json</a>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+        <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/subclass_map_log.json"> subclass_map_log.json</a>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/pkt_build_log.log">pkt_build_log.log</a><br>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/subclass_map_log.json">subclass_map_log.json</a>>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/subclass_map_log.json">subclass_map_log.json</a>
   </td>
 </tr> 
 <tr>
@@ -280,20 +306,20 @@ For additional information on the builds and the file structure shown below, ple
 </tr>  
 <tr>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/edge_source_metadata.txt">edge_source_metadata.txt</a><br>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/ontology_source_metadata.txt">ontology_source_metadata.txt</a>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/edge_source_metadata.txt">edge_source_metadata.txt</a><br>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/ontology_source_metadata.txt">ontology_source_metadata.txt</a>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/edge_source_metadata.txt">edge_source_metadata.txt</a><br>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/ontology_source_metadata.txt">ontology_source_metadata.txt</a>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/edge_source_metadata.txt">edge_source_metadata.txt</a><br>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/ontology_source_metadata.txt">ontology_source_metadata.txt</a>
   </td>
 </tr> 
 <tr>
@@ -301,131 +327,71 @@ For additional information on the builds and the file structure shown below, ple
 </tr>  
 <tr>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL.nt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_AnnotationsOnly.nt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_AnnotationsOnly.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_LogicOnly.nt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_LogicOnly.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_NetworkxMultiDiGraph.gpickle</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_NodeLabels.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_NodeLabels.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Identifiers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Integer_Identifier_Map.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Integers.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Integers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/node_metadata_dict.pkl">node_metadata_dict.pkl</a>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS.nt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_NodeLabels.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_NodeLabels.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Identifiers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Integer_Identifier_Map.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Integers.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Integers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_decoding_dict.pkl">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_decoding_dict.pkl</a><br><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified.nt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_NetworkxMultiDiGraph.gpickle</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_NodeLabels.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_NodeLabels.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Identifiers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Integer_Identifier_Map.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Integers.txt">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Integers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_decoding_dict.pkl">PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_decoding_dict.pkl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/node_metadata_dict.pkl">node_metadata_dict.pkl</a>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL.nt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_AnnotationsOnly.nt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_AnnotationsOnly.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_LogicOnly.nt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_LogicOnly.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_NetworkxMultiDiGraph.gpickle</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_NodeLabels.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_NodeLabels.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Identifiers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Integer_Identifier_Map.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Integers.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Integers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/node_metadata_dict.pkl">node_metadata_dict.pkl</a>
   </td>
   <td>
-    <a href="URL"> URL</a><br>
-    <a href="URL"> URL</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS.nt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_NodeLabels.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_NodeLabels.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Identifiers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Integer_Identifier_Map.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Integers.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Integers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_decoding_dict.pkl">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_decoding_dict.pkl</a><br><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified.nt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified.nt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_NetworkxMultiDiGraph.gpickle">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_NetworkxMultiDiGraph.gpickle</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_NodeLabels.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_NodeLabels.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Identifiers.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Identifiers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Integer_Identifier_Map.json">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Integer_Identifier_Map.json</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Integers.txt">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Integers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_decoding_dict.pkl">PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_decoding_dict.pkl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/node_metadata_dict.pkl">node_metadata_dict.pkl</a>
   </td>
 </tr> 
 </table>
-
-  
- 
-<br>
-
-### Subclass Builds  
----   
-#### Standard Relations  
-#### *OWL*   
-*Logs:*  
-- [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/pkt_build_log.log) 
-
-*Metadata:*  
-- [edge_source_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/edge_source_metadata.txt)  
-- [ontology_source_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/ontology_source_metadata.txt)  
-
-*Files:*  
-- [Master_Edge_List_Dict.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/Master_Edge_List_Dict.json)  
-- [PheKnowLator_MergedOntologies.owl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_MergedOntologies.owl)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_AnnotationsOnly.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_AnnotationsOnly.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_LogicOnly.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_LogicOnly.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_NetworkxMultiDiGraph.gpickle](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_NetworkxMultiDiGraph.gpickle)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_NodeLabels.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_NodeLabels.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Identifiers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Identifiers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Integer_Identifier_Map.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Integer_Identifier_Map.json)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Integers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWL_Triples_Integers.txt)  
-- [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/node_metadata_dict.pkl)  
-- [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owl/subclass_map_log.json)  
-
-#### *OWL-NETS*  
-*Logs:*  
-- [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/pkt_build_log.log) 
-
-*Metadata:*  
-- [edge_source_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/edge_source_metadata.txt) 
-- [ontology_source_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/ontology_source_metadata.txt)  
-
-*Files:*  
-- [Master_Edge_List_Dict.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/Master_Edge_List_Dict.json)  
-- [PheKnowLator_MergedOntologies.owl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_NodeLabels.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_NodeLabels.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Identifiers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Identifiers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Integer_Identifier_Map.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Integer_Identifier_Map.json)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Integers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_Triples_Integers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_decoding_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_decoding_dict.pkl)
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_NetworkxMultiDiGraph.gpickle](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_NetworkxMultiDiGraph.gpickle)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_NodeLabels.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_NodeLabels.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Identifiers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Identifiers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Integer_Identifier_Map.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Integer_Identifier_Map.json)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Integers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_Triples_Integers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_decoding_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v3.0.2_full_subclass_relationsOnly_OWLNETS_SUBCLASS_purified_decoding_dict.pkl)  
-- [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/node_metadata_dict.pkl)  
-- [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/relations_only/owlnets/subclass_map_log.json)  
-
-#### Inverse Relations  
-#### *OWL*  
-*Logs:*  
-- [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/pkt_build_log.log)  
-
-*Metadata:*  
-- [edge_source_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/edge_source_metadata.txt)  
-- [ontology_source_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/ontology_source_metadata.txt)  
-
-*Files:*  
-- [Master_Edge_List_Dict.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/Master_Edge_List_Dict.json)  
-- [PheKnowLator_MergedOntologies.owl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_MergedOntologies.owl)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_AnnotationsOnly.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_AnnotationsOnly.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_LogicOnly.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_LogicOnly.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_NetworkxMultiDiGraph.gpickle](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_NetworkxMultiDiGraph.gpickle)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_NodeLabels.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_NodeLabels.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Identifiers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Identifiers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Integer_Identifier_Map.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Integer_Identifier_Map.json)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Integers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWL_Triples_Integers.txt)  
-- [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/node_metadata_dict.pkl)  
-- [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owl/subclass_map_log.json)  
-
-#### *OWL-NETS*  
-*Logs:*  
-- [pkt_build_log.log](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/pkt_build_log.log)  
-
-*Metadata:*  
- - [edge_source_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/edge_source_metadata.txt)  
-- [ontology_source_metadata.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/ontology_source_metadata.txt)  
-
-*Files:*  
-- [Master_Edge_List_Dict.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/Master_Edge_List_Dict.json)  
-- [PheKnowLator_MergedOntologies.owl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_MergedOntologies.owl)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_NodeLabels.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_NodeLabels.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Identifiers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Identifiers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Integer_Identifier_Map.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Integer_Identifier_Map.json)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Integers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_Triples_Integers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_decoding_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_decoding_dict.pkl)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified.nt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified.nt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_NetworkxMultiDiGraph.gpickle](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_NetworkxMultiDiGraph.gpickle)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_NodeLabels.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_NodeLabels.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Identifiers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Identifiers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Integer_Identifier_Map.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Integer_Identifier_Map.json)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Integers.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_Triples_Integers.txt)  
-- [PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_decoding_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v3.0.2_full_subclass_inverseRelations_OWLNETS_SUBCLASS_purified_decoding_dict.pkl)  
-- [node_metadata_dict.pkl](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/node_metadata_dict.pkl)  
-- [subclass_map_log.json](https://storage.googleapis.com/pheknowlator/archived_builds/release_v3.0.2/build_18OCT2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/subclass_map_log.json)  
 
 <br>
 
