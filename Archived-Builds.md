@@ -6,6 +6,12 @@
 
 ***
 
+>Please note that all resources linked below redirect to a publicly Google Cloud Storage bucket where all data are publicly accessible. Routing users from this wiki page is perfectly safe and allows us to avoid requiring users to have a Google account and login to download data. If you have any questions or concerns, please email the project maintainer at [callahantiff@gmail.com](callahantiff@gmail.com).
+
+If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)
+
+***
+
 This page lists all of the PKT Human Disease Knowledge Graph Benchmark Builds by release and build date. All links within each of the referenced wiki pages below point to publicly available resources stored within the PheKnowLator Google Cloud Storage Bucket.
 
 <img width="1294" alt="Screen Shot 2023-07-12 at 20 43 21" src="https://github.com/callahantiff/PheKnowLator/assets/8030363/2ace35f5-b748-4974-a4f3-292e186a436a">
