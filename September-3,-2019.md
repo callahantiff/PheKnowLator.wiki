@@ -12,9 +12,10 @@ If you have a Google account you can access the data directly via 👉 [here](ht
 <br>
 
 ## Required Input Documents  
-- [resource_info.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_10MAY2020/dependencies/resource_info.txt)  
-- [edge_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_10MAY2020/dependencies/edge_source_list.txt)  
-- [ontology_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_10MAY2020/dependencies/ontology_source_list.txt)
+- [resource_info.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/resource_info.txt)  
+- [class_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/class_source_list.txt) 
+- [instance_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/instance_source_list.txt)  
+- [ontology_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/ontology_source_list.txt)
 
 <br>
 
