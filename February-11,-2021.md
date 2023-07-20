@@ -104,7 +104,7 @@ If you have a Google account you can access the data directly via 👉 [here](ht
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/data/processed_data/HPA_tissues.txt">HPA_tissues.txt</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/data/processed_data/INVERSE_RELATIONS.txt">INVERSE_RELATIONS.txt</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/data/processed_data/MESH_CHEBI_MAP.txt">MESH_CHEBI_MAP.txt</a><br>
-<a href=“https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/data/processed_data/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt”>Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/data/processed_data/Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt">Merged_Human_Ensembl_Entrez_HGNC_Uniprot_Identifiers.txt</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/data/processed_data/Merged_gene_rna_protein_identifiers.pkl">Merged_gene_rna_protein_identifiers.pkl</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/data/processed_data/PHENOTYPE_HPO_MAP.txt">PHENOTYPE_HPO_MAP.txt</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/data/processed_data/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
