@@ -172,7 +172,7 @@ If you have a Google account you can access the data directly via 👉 [here](ht
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owl/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owl/subclass_map_log.json">subclass_map_log.json</a>>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owl/subclass_map_log.json">subclass_map_log.json</a>
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
@@ -296,7 +296,7 @@ If you have a Google account you can access the data directly via 👉 [here](ht
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owl/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owl/subclass_map_log.json">subclass_map_log.json</a>>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owl/subclass_map_log.json">subclass_map_log.json</a>
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
