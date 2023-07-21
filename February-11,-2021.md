@@ -218,7 +218,7 @@ If you have a Google account you can access the data directly via 👉 [here](ht
   </td>
   <td>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v2.0.0_full_instance_relationsOnly_OWLNETS.nt">PheKnowLator_v2.0.0_full_instance_relationsOnly_OWLNETS.nt</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v2.0.0_full_instance_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v2.0.0_full_instance_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/PheKnowLator_v2.0.0_full_instance_relationsOnly_OWLNETS_NodeLabels.txt">PheKnowLator_v2.0.0_full_instance_relationsOnly_OWLNETS_NodeLabels.txt</a><br>
@@ -250,7 +250,7 @@ If you have a Google account you can access the data directly via 👉 [here](ht
   </td>
   <td>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/PheKnowLator_v2.0.0_full_instance_inverseRelations_OWLNETS.nt">PheKnowLator_v2.0.0_full_instance_inverseRelations_OWLNETS.nt</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/PheKnowLator_v2.0.0_full_instance_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v2.0.0_full_instance_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/PheKnowLator_v2.0.0_full_instance_inverseRelations_OWLNETS_NodeLabels.txt">PheKnowLator_v2.0.0_full_instance_inverseRelations_OWLNETS_NodeLabels.txt</a><br>
@@ -342,7 +342,7 @@ If you have a Google account you can access the data directly via 👉 [here](ht
   </td>
   <td>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v2.0.0_full_subclass_relationsOnly_OWLNETS.nt">PheKnowLator_v2.0.0_full_subclass_relationsOnly_OWLNETS.nt</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v2.0.0_full_subclass_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v2.0.0_full_subclass_relationsOnly_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/PheKnowLator_v2.0.0_full_subclass_relationsOnly_OWLNETS_NodeLabels.txt">PheKnowLator_v2.0.0_full_subclass_relationsOnly_OWLNETS_NodeLabels.txt</a><br>
@@ -374,7 +374,7 @@ If you have a Google account you can access the data directly via 👉 [here](ht
   </td>
   <td>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/Master_Edge_List_Dict.json">Master_Edge_List_Dict.json</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br>
+<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_MergedOntologies.owl">PheKnowLator_MergedOntologies.owl</a><br><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v2.0.0_full_subclass_inverseRelations_OWLNETS.nt">PheKnowLator_v2.0.0_full_subclass_inverseRelations_OWLNETS.nt</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v2.0.0_full_subclass_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle">PheKnowLator_v2.0.0_full_subclass_inverseRelations_OWLNETS_NetworkxMultiDiGraph.gpickle</a><br>
 <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/PheKnowLator_v2.0.0_full_subclass_inverseRelations_OWLNETS_NodeLabels.txt">PheKnowLator_v2.0.0_full_subclass_inverseRelations_OWLNETS_NodeLabels.txt</a><br>
