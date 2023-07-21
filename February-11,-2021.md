@@ -163,19 +163,19 @@ If you have a Google account you can access the data directly via 👉 [here](ht
 <tr>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owl/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owl/subclass_map_missing_node_log.json">subclass_map_log.json</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owl/subclass_map_log.json">subclass_map_log.json</a>
   </td>
   <td>
         <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/subclass_map_missing_node_log.json">subclass_map_log.json</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/relations_only/owlnets/subclass_map_log.json">subclass_map_log.json</a>
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owl/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owl/subclass_map_missing_node_log.json">subclass_map_log.json</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owl/subclass_map_log.json">subclass_map_log.json</a>
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/subclass_map_missing_node_log.json">subclass_map_log.json</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/instance_builds/inverse_relations/owlnets/subclass_map_log.json">subclass_map_log.json</a>
   </td>
 </tr> 
 <tr>
@@ -288,19 +288,19 @@ If you have a Google account you can access the data directly via 👉 [here](ht
 <tr>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owl/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owl/subclass_map_missing_node_log.json">subclass_map_log.json</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owl/subclass_map_log.json">subclass_map_log.json</a>
   </td>
   <td>
         <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/subclass_map_missing_node_log.json">subclass_map_log.json</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/relations_only/owlnets/subclass_map_log.json">subclass_map_log.json</a>
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owl/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owl/subclass_map_missing_node_log.json">subclass_map_log.json</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owl/subclass_map_log.json">subclass_map_log.json</a>
   </td>
   <td>
     <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/pkt_build_log.log">pkt_build_log.log</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/subclass_map_missing_node_log.json">subclass_map_log.json</a>
+    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v2.0.0/build_11FEB2021/knowledge_graphs/subclass_builds/inverse_relations/owlnets/subclass_map_log.json">subclass_map_log.json</a>
   </td>
 </tr> 
 <tr>
