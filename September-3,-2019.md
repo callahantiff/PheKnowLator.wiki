@@ -7,7 +7,11 @@
 
 >Please note that all resources linked below redirect to a publicly Google Cloud Storage bucket where all data are publicly accessible. Routing users from this wiki page is perfectly safe and allows us to avoid requiring users to have a Google account and login to download data. If you have any questions or concerns, please email the project maintainer at [callahantiff@gmail.com](callahantiff@gmail.com).
 
-If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)
+If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)  
+
+The KG Benchmark Builds can also be downloaded from Zenodo:  
+👉 **KGs:** https://doi.org/10.5281/zenodo.7030200  
+👉 **Embeddings:** https://zenodo.org/record/7030189
 
 <br>
 
