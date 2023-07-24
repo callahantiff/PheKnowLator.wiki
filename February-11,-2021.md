@@ -10,14 +10,14 @@
 If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)  
 <!--
 KG Benchmark Builds can also be obtained from Zenodo:  
-- Class-Standard Relations-OWL 👉 [here]()    
-- Class-Standard Relations-OWLNETS 👉 [here]()      
-- Class-Inverse Relations-OWL 👉 [here]()      
-- Class-Inverse Relations-OWLNETS 👉 [here]()      
-- Instance-Standard Relations-OWL 👉 [here]()      
-- Instance-Standard Relations-OWLNETS 👉 [here]()      
-- Instance-Inverse Relations-OWL 👉 [here]()      
-- Instance-Inverse Relations-OWLNETS 👉 [here]()     
+- Class-Standard Relations-OWL 👉 [here](https://zenodo.org/record/8180540)    
+- Class-Standard Relations-OWLNETS 👉 [here](https://zenodo.org/record/8180546)      
+- Class-Inverse Relations-OWL 👉 [here](https://zenodo.org/record/8180551)      
+- Class-Inverse Relations-OWLNETS 👉 [here](https://zenodo.org/record/8180556)      
+- Instance-Standard Relations-OWL 👉 [here](https://zenodo.org/record/8180559)      
+- Instance-Standard Relations-OWLNETS 👉 [here](https://zenodo.org/record/8180565)      
+- Instance-Inverse Relations-OWL 👉 [here](https://zenodo.org/record/8180589)      
+- Instance-Inverse Relations-OWLNETS 👉 [here](https://zenodo.org/record/8180585)     
 
 <br>
 !-->
