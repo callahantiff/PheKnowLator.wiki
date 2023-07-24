@@ -7,7 +7,21 @@
 
 >Please note that all resources linked below redirect to a publicly Google Cloud Storage bucket where all data are publicly accessible. Routing users from this wiki page is perfectly safe and allows us to avoid requiring users to have a Google account and login to download data. If you have any questions or concerns, please email the project maintainer at [callahantiff@gmail.com](callahantiff@gmail.com).
 
-If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)
+If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)  
+
+<!--
+KG Benchmark Builds can also be obtained from Zenodo:  
+- Class-Standard Relations-OWL 👉 [here]()    
+- Class-Standard Relations-OWLNETS 👉 [here]()      
+- Class-Inverse Relations-OWL 👉 [here]()      
+- Class-Inverse Relations-OWLNETS 👉 [here]()      
+- Instance-Standard Relations-OWL 👉 [here]()      
+- Instance-Standard Relations-OWLNETS 👉 [here]()      
+- Instance-Inverse Relations-OWL 👉 [here]()      
+- Instance-Inverse Relations-OWLNETS 👉 [here]()     
+
+<br>
+!-->
 
 📚 For additional information on the builds please see the following [README](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme)  
 🗂 For additional information on the KG file types please see the following [Wiki page](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction#table-knowledge-graph-build-output)
