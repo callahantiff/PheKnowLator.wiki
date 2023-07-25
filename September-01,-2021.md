@@ -9,19 +9,20 @@
 
 If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)  
 
-<!--
+<br>
+
 KG Benchmark Builds can also be obtained from Zenodo:  
-- Class-Standard Relations-OWL 👉 [here]()    
-- Class-Standard Relations-OWLNETS 👉 [here]()      
-- Class-Inverse Relations-OWL 👉 [here]()      
-- Class-Inverse Relations-OWLNETS 👉 [here]()      
-- Instance-Standard Relations-OWL 👉 [here]()      
-- Instance-Standard Relations-OWLNETS 👉 [here]()      
-- Instance-Inverse Relations-OWL 👉 [here]()      
-- Instance-Inverse Relations-OWLNETS 👉 [here]()     
+- Class-Standard Relations-OWL 👉 [here](https://zenodo.org/record/8184091)    
+- Class-Standard Relations-OWLNETS 👉 [here](https://zenodo.org/record/8184089)      
+- Class-Inverse Relations-OWL 👉 [here](https://zenodo.org/record/8184087)      
+- Class-Inverse Relations-OWLNETS 👉 [here](https://zenodo.org/record/8184085)      
+- Instance-Standard Relations-OWL 👉 [here](https://zenodo.org/record/8184083)      
+- Instance-Standard Relations-OWLNETS 👉 [here](https://zenodo.org/record/8184081)      
+- Instance-Inverse Relations-OWL 👉 [here](https://zenodo.org/record/8184079)      
+- Instance-Inverse Relations-OWLNETS 👉 [here](https://zenodo.org/record/8184077)     
 
 <br>
-!-->
+
 
 📚 For additional information on the builds please see the following [README](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme)  
 🗂 For additional information on the KG file types please see the following [Wiki page](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction#table-knowledge-graph-build-output)
