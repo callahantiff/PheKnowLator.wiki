@@ -9,6 +9,8 @@
 
 If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)  
 
+<br>
+
 The KG Benchmark Builds can also be downloaded from Zenodo:  
 👉 **KGs:** https://doi.org/10.5281/zenodo.7030200  
 👉 **Embeddings:** https://zenodo.org/record/7030189
