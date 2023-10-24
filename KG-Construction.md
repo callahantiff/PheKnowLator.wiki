@@ -41,7 +41,7 @@ Build Type | Description | Use Cases
 #### STEP 1: Prepare Input Dependency Documents  
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)    
 
-The current system uses three documents as instructions for building the knowledge graph. For detailed information on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page. The primary dependency document is [`resource_info.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/resource_info.txt).  
+The current system uses three documents as instructions for building the knowledge graph. For detailed information on these documents, including examples, please see the **[`Dependencies`](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies)** Wiki page. The primary dependency document is [`resource_info.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/resource_info.txt).  
 
 <br>
 
@@ -51,13 +51,13 @@ _Ontology Data_
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#ontology-data)  
 **Jupyter Notebook:** [`Ontology_Cleaning.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Ontology_Cleaning.ipynb)     
    
-All ontology data sources listed in [`ontology_source_list.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltools)** command-line tool is used to download all ontologies. This tool is useful because it ensures that all secondary ontologies imported by the primary ontology are also downloaded and merged.
+All ontology data sources listed in [`ontology_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt) dependency document will be automatically downloaded. The **[`OWLTools`](https://github.com/owlcollab/owltools)** command-line tool is used to download all ontologies. This tool is useful because it ensures that all secondary ontologies imported by the primary ontology are also downloaded and merged.
 
 _Linked Open Data_       
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#edge-data)   
 **Jupyter Notebook:** [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb)     
  
-All non-ontology data sources listed in the [`edge_source_list.txt`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/edge_source_list.txt) file will be automatically downloaded and pre-processed. 
+All non-ontology data sources listed in the [`edge_source_list.txt`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/edge_source_list.txt) file will be automatically downloaded and pre-processed. 
 
 <br>
 
@@ -70,7 +70,7 @@ Merge ontologies using the [OWLTools API](https://github.com/owlcollab/owltools/
 ***  
 #### STEP 4: Build Edge Lists from Non-Ontology Data  
 **Wiki Page:** [Dependencies](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies#construction-approach)  
-**Data:** [`subclass_construction_map.pkl`](https://storage.googleapis.com/pheknowlator/current_build/dependencies/subclass_construction_map.pkl)  
+**Data:** `subclass_construction_map.pkl`  
 
 New edges can be added to the knowledge graph using two different approaches: (1) `Instance-based` - Asserting a new relation between an individual data point and an instance of an ontology class; (2) `Subclass-based` - Asserting a new relation between the subclass of the ontology class and an individual of type `owl:Class`. Please see the README ([`resources/construction_approach/README.md`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/construction_approach/README.md)) for specific details regarding this method.
 
@@ -194,7 +194,7 @@ updated_graph = removes_namespace_from_bnodes(org_graph)
 
 ```
 
-Please also note that for all builds prior to `v3.0.2`, there are `2,008` nodes in the `NodeLabels.txt` files that contain foreign characters. While there is now code in place to prevent this error from happening in the future, there is also a solution to account for the prior builds. The ([`bad_node_patch.json`](https://storage.googleapis.com/pheknowlator/archived_builds/bad_node_patch.json)) file contains a dictionary where the outer keys are the `entity_uri` and the puter values are another dictionary where the inner keys are `label` and `description/definition` and the inner values for these inner keys are the updated strings without foreign characters. An example of this dictionary is shown below:
+Please also note that for all builds prior to `v3.0.2`, there are `2,008` nodes in the `NodeLabels.txt` files that contain foreign characters. While there is now code in place to prevent this error from happening in the future, there is also a solution to account for the prior builds. The (`bad_node_patch.json`) file contains a dictionary where the outer keys are the `entity_uri` and the puter values are another dictionary where the inner keys are `label` and `description/definition` and the inner values for these inner keys are the updated strings without foreign characters. An example of this dictionary is shown below:
 
 ```python
 key = '<http://purl.obolibrary.org/obo/UBERON_0000468>'
