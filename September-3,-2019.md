@@ -7,7 +7,7 @@
 
 <br>
 
-The KG Benchmark Builds can also be downloaded from Zenodo:  
+The KG Benchmark Builds can be downloaded from Zenodo:  
 👉 **KGs:** https://zenodo.org/doi/10.5281/zenodo.7030200  
 👉 **Embeddings:** https://zenodo.org/doi/10.5281/zenodo.7030188
 
