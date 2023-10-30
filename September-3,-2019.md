@@ -8,8 +8,8 @@
 <br>
 
 The KG Benchmark Builds can also be downloaded from Zenodo:  
-👉 **KGs:** https://doi.org/10.5281/zenodo.7030200  
-👉 **Embeddings:** https://zenodo.org/record/7030189
+👉 **KGs:** https://zenodo.org/doi/10.5281/zenodo.7030200  
+👉 **Embeddings:** https://zenodo.org/doi/10.5281/zenodo.7030188
 
 <br>
 
