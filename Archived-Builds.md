@@ -18,8 +18,6 @@ This figure above a high-level overview of the primary node and edge types in th
 
 For additional details please see: http://arxiv.org/abs/2307.05727.
 
-For additional information on the builds and the file structure shown below, please see the following [README](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme).
-
 ***  
 ***  
 
