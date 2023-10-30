@@ -29,9 +29,7 @@
     - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8184076     
 
 <br>
-
-
-📚 For additional information on the builds please see the following [README](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme)  
+ 
 🗂 For additional information on the KG file types please see the following [Wiki page](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction#table-knowledge-graph-build-output)
 
 <br>
