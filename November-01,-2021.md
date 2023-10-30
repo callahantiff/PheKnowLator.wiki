@@ -5,21 +5,28 @@
 ## PKT Human Disease Knowledge Graph Benchmark Builds (`v3.0.2`)    
 ### Build Date: `November 01, 2021`
 
->Please note that all resources linked below redirect to a publicly Google Cloud Storage bucket where all data are publicly accessible. Routing users from this wiki page is perfectly safe and allows us to avoid requiring users to have a Google account and login to download data. If you have any questions or concerns, please email the project maintainer at [callahantiff@gmail.com](callahantiff@gmail.com).
-
-If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)  
+**Resources:**  
+* Associated GitHub Release: https://github.com/callahantiff/PheKnowLator/releases/tag/v3.0.2  
+* PyPI Release: https://pypi.org/manage/project/pkt-kg/release/3.0.2/
+* DockerHub Build: https://hub.docker.com/repository/docker/callahantiff/pheknowlator
 
 <br>
 
-KG Benchmark Builds can also be obtained from Zenodo:  
-- Class-Standard Relations-OWL 👉 [here](https://zenodo.org/record/8184206)    
-- Class-Standard Relations-OWLNETS 👉 [here](https://zenodo.org/record/8184209)      
-- Class-Inverse Relations-OWL 👉 [here](https://zenodo.org/record/8184211)      
-- Class-Inverse Relations-OWLNETS 👉 [here](https://zenodo.org/record/8184213)      
-- Instance-Standard Relations-OWL 👉 [here](https://zenodo.org/record/8184217)      
-- Instance-Standard Relations-OWLNETS 👉 [here](https://zenodo.org/record/8184219)      
-- Instance-Inverse Relations-OWL 👉 [here](https://zenodo.org/record/8184221)      
-- Instance-Inverse Relations-OWLNETS 👉 [here](https://zenodo.org/record/8184223)     
+**KG Benchmark Builds can also be obtained from Zenodo:** 
+- Class Builds  
+  - Standard Relations  
+    - OWL: https://zenodo.org/doi/10.5281/zenodo.8184205    
+    - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8184208      
+  - Inverse Relations  
+    - OWL: https://zenodo.org/doi/10.5281/zenodo.8184210      
+    - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8184212      
+- Instance  
+  - Standard Relations   
+    - OWL: https://zenodo.org/doi/10.5281/zenodo.8184216      
+    - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8184218      
+  - Inverse Relations  
+    - OWL: https://zenodo.org/doi/10.5281/zenodo.8184220      
+    - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8184222     
 
 <br>
 
