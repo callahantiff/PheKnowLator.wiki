@@ -14,9 +14,6 @@
 ## Release Updates  
 All statistics featured on this page reflect the initial build for this release. As of `February 2022` builds are generated on a monthly schedule.
 
-**Build Data:** Build Data under this release are publicly available and can be accessed through Google Cloud Storage:
-- [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v4.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v4.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
-
 _New Data Sources_:  
 - `ClinVar`: Extended the sources originally processed in order to obtain a more detailed representation of `variant-gene`, `variant-disease`, and `variant-phenotype` edges.  
 - `MedGen`: Added to improve the mappings between the various disease identifiers used in the input data sources and the [Human Phenotype Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v4-Data-Sources#human-phenotype-ontology) and the [Mondo Disease Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v4-Data-Sources#mondo-disease-ontology).       
@@ -40,7 +37,6 @@ _New Functionality_:
 ***  
 
 ### Ontologies <a class="anchor" id="ontologies-subclass"></a>  
-**Data:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v4.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v4.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
 
 Downloaded Resource Information:  
 * **[`ontology source list`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt)**
@@ -71,7 +67,6 @@ _NOTE._ Please see the [`Ontology_Cleaning.ipynb`](https://github.com/callahanti
 ***
 
 ### Creation of Mapping, Filtering, and Labeling Data   <a class="anchor" id="creation-of-mapping-filtering-and-labeling-data-subclass"></a>  
-**Data:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v4.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
 
 To create the edge types listed in the tables above, several additional files were needed. For more details on these data sources, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb) Jupyter Notebook.  
 
