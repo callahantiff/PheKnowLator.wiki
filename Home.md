@@ -38,17 +38,7 @@ Knowledge graphs are an important data structure in biomedical informatics provi
 ***
 ### ⚙ Releases ⚙  
  
-The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release.  
-
-#### Current Release
-- **`v2.0.0`**  
-  - **Details:** [v2.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v2.0.0)  
-  - **Data:** [v2.0.0 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)  
-
-#### Past Releases  
-- **`v1.0.0`**  
-  - **Details:** [v1.0.0](https://github.com/callahantiff/PheKnowLator/wiki/v1.0.0)  
-  - **Data:** [v1.0.0 Data Sources](https://github.com/callahantiff/PheKnowLator/wiki/v1-Data-Sources)  
+The resulting knowledge graphs and molecular mechanism embeddings are free to download and included as part of each release. See the following page for details: https://github.com/callahantiff/PheKnowLator/wiki/Archived-Builds.
 
 <br>
 
