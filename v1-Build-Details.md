@@ -1,7 +1,6 @@
 ## Release: v1.0.0 (pre-release)
 
 All data for this release are available through the following links:  
-- [Google Cloud Storage](https://console.cloud.google.com/storage/browser/pheknowlator/release_v1.0.0?project=pheknowlator)  
 - [Zenodo](https://zenodo.org/record/3830982#.X-6JqOlKgo8)  
 
 ## Data Sources
