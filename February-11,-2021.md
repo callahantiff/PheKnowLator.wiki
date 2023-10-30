@@ -7,7 +7,7 @@
 
 **Resources:**  
 * Associated GitHub Release: https://github.com/callahantiff/PheKnowLator/releases/tag/v2.0.0  
-* PyPI Release: `None`
+* PyPI Release: https://pypi.org/manage/project/pkt-kg/release/2.0.1/
 * DockerHub Build: https://hub.docker.com/repository/docker/callahantiff/pheknowlator
 
 <br>
