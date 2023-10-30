@@ -5,10 +5,6 @@
 ## PKT Human Disease Knowledge Graph Benchmark Builds (`v1.0.0`)    
 ### Build Date: `September 03, 2019`
 
->Please note that all resources linked below redirect to a publicly Google Cloud Storage bucket where all data are publicly accessible. Routing users from this wiki page is perfectly safe and allows us to avoid requiring users to have a Google account and login to download data. If you have any questions or concerns, please email the project maintainer at [callahantiff@gmail.com](callahantiff@gmail.com).
-
-If you have a Google account you can access the data directly via 👉 [here](https://console.cloud.google.com/storage/browser/pheknowlator)  
-
 <br>
 
 The KG Benchmark Builds can also be downloaded from Zenodo:  
@@ -18,10 +14,10 @@ The KG Benchmark Builds can also be downloaded from Zenodo:
 <br>
 
 ## Required Input Documents  
-- [resource_info.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/resource_info.txt)  
-- [class_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/class_source_list.txt) 
-- [instance_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/instance_source_list.txt)  
-- [ontology_source_list.txt](https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/ontology_source_list.txt)
+- `resource_info.txt`  
+- `class_source_list.txt` 
+- `instance_source_list.txt`  
+- `ontology_source_list.txt`
 
 <br>
 
@@ -84,7 +80,7 @@ As shown in this figure, the following edge-types were created:
 - **Chemicals-Pathways:** The [Comparative Toxicogenomics Database (CTD)](http://ctdbase.org/) provides [Chemical-pathway links](http://ctdbase.org/reports/CTD_chem_pathways_enriched.tsv.gz) that were used to map 8,886 MESH concepts to 711,043 Reactome pathways.  
 - **Chemicals-Genes:** The [Comparative Toxicogenomics Database (CTD)](http://ctdbase.org/) provides [Chemical-Gene links](http://ctdbase.org/reports/CTD_chem_gene_ixns.tsv.gz) that were used to map 8,881 MESH concepts 410,379 Entrez genes.  
 - **Chemicals-Diseases:** The [Comparative Toxicogenomics Database (CTD)](http://ctdbase.org/) provides [Chemical-Disease links](http://ctdbase.org/reports/CTD_chemicals_diseases.tsv.gz) that were used to map 14,238 MESH concepts 1,216,900 DOID concepts.  
-- **Genes-Genes:** The[STRING Database](https://string-db.org/) provides [Gene-Gene links](https://stringdb-static.org/download/protein.links.v10.5/9606.protein.links.v10.5.txt.gz) that were used to create 594,100 gene-gene interactions. When generating these mappings, only the inferred protein-protein relationships considered to be high confidence were used (score of 700 or better).  
+- **Genes-Genes:** The [STRING Database](https://string-db.org/) provides [Gene-Gene links](https://stringdb-static.org/download/protein.links.v10.5/9606.protein.links.v10.5.txt.gz) that were used to create 594,100 gene-gene interactions. When generating these mappings, only the inferred protein-protein relationships considered to be high confidence were used (score of 700 or better).  
 - **Genes-Disease:** Mappings between genes and diseases were retrieved from [DisGeNet](http://www.disgenet.org/web/DisGeNET/menu) via SPARQL endpoint and used to map 6,051 Entrez genes to 20,452 DOID concepts.  
 - **Genes-Pathways:** The [Comparative Toxicogenomics Database (CTD)](http://ctdbase.org/) provides [Gene-Pathway links](http://ctdbase.org/reports/CTD_genes_pathways.tsv.gz) that were used to map 110,370 Entrez genes to 107,029 Reactome pathways.  
 - **Pathways-Disease:** The [Comparative Toxicogenomics Database (CTD)](http://ctdbase.org/) provides [Pathway-Disease links](http://ctdbase.org/reports/CTD_diseases_pathways.tsv.gz) that were used to map 1,818 Reactome pathways to 106,727 DOID concepts.
@@ -117,11 +113,11 @@ While the instance of the HP class hemiplegic migraines can be treated as an ano
 </tr>
 <tr>
   <td colspan="2" >
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/PheKnowLator_v1_ClassInstancesOnly_KG.owl">PheKnowLator_v1_ClassInstancesOnly_KG.owl</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/PheKnowLator_v1_ClassInstancesOnly_KG_ClassInstanceMap.json">PheKnowLator_v1_ClassInstancesOnly_KG_ClassInstanceMap.json</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/PheKnowLator_v1_Full_KG.owl">PheKnowLator_v1_Full_KG.owl</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/PheKnowLator_v1_Full_KG_NoDisjointness.owl">PheKnowLator_v1_Full_KG_NoDisjointness.owl</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/PheKnowLator_v1_MergedOntologies_BioKG.owl">PheKnowLator_v1_MergedOntologies_BioKG.owl</a>
+PheKnowLator_v1_ClassInstancesOnly_KG.owl<br>
+PheKnowLator_v1_ClassInstancesOnly_KG_ClassInstanceMap.json<br>
+PheKnowLator_v1_Full_KG.owl<br>
+PheKnowLator_v1_Full_KG_NoDisjointness.owl<br>
+PheKnowLator_v1_MergedOntologies_BioKG.owl
   </td>
 </tr>
 <tr>
@@ -130,20 +126,20 @@ While the instance of the HP class hemiplegic migraines can be treated as an ano
 </tr>   
 <tr>
   <td>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_Closed_Triples_Integer_Labels_Map.json">PheKnowLator_v1_Full_BioKG_Closed_Triples_Integer_Labels_Map.json</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK.owl">PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK.owl</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Reasoner_RESULTS.txt">PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Reasoner_RESULTS.txt</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Integers.bcsr">PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Integers.bcsr</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Integers.txt">PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Integers.txt</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Labels.txt">PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Labels.txt</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_NoMetadataNodes.owl">PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_NoMetadataNodes.owl</a>
+PheKnowLator_v1_Full_BioKG_Closed_Triples_Integer_Labels_Map.json<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK.owl<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Reasoner_RESULTS.txt<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Integers.bcsr<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Integers.txt<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_ELK_Triples_Labels.txt<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_Closed_NoMetadataNodes.owl
   </td>
   <td>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_NoMetadataNodes.owl">knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_NoMetadataNodes.owl</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Integers.txt">knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Integers.txt</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Integers_.bcsr">knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Integers_.bcsr</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Labels.txt">knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Labels.txt</a><br>
-<a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NotClosed_Triples_Integer_Labels_Map.json">knowledge_graphs/not_closed_knowledge_graphs/PheKnowLator_v1_Full_BioKG_NotClosed_Triples_Integer_Labels_Map.json</a>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_NoMetadataNodes.owl<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Integers.txt<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Integers_.bcsr<br>
+PheKnowLator_v1_Full_BioKG_NoDisjointness_NotClosed_Triples_Labels.txt<br>
+PheKnowLator_v1_Full_BioKG_NotClosed_Triples_Integer_Labels_Map.json
   </td>
 </tr> 
 <tr>
@@ -151,8 +147,8 @@ While the instance of the HP class hemiplegic migraines can be treated as an ano
 </tr>
 <tr>
   <td colspan="2" >
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/embeddings/closed_knowledge_graphs.zip">closed_knowledge_graphs.zip</a><br>
-    <a href="https://storage.googleapis.com/pheknowlator/archived_builds/release_v1.0.0/build_03SEP2019/embeddings/not_closed_knowledge_graphs.zip">not_closed_knowledge_graphs.zip</a>
+    closed_knowledge_graphs.zip<br>
+    not_closed_knowledge_graphs.zip
   </td>
 </tr>
 </table>
