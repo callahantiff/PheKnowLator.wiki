@@ -14,13 +14,8 @@
 ## Release Updates  
 All statistics featured on this page reflect the initial build for this release. As of `January 2021` builds are generated on a monthly schedule.
 
-**Build Data:** Build Data under this release are publicly available and can be accessed through Google Cloud Storage:  
-`v2`
-- [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
-- [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.1.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.1.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)   
- 
-`v3`  
-- [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v3.0.2`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v3.0.2?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator) 
+**Build Data:** Build Data under this release are publicly available and can be accessed through Zenodo:  
+- https://zenodo.org/doi/10.5281/zenodo.7030039
 
 _New Data Sources_:  
 - The Protein Ontology (created a new [human version of the Protein Ontology](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources#protein-ontology))  
@@ -61,7 +56,6 @@ _New Functionality_:
 ***  
 
 ### Ontologies <a class="anchor" id="ontologies-subclass"></a>  
-**Data:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
 
 Downloaded Resource Information:  
 * **[`ontology source list`](https://github.com/callahantiff/PheKnowLator/blob/master/resources/ontology_source_list.txt)**
@@ -92,7 +86,6 @@ _NOTE._ Please see the [`Ontology_Cleaning.ipynb`](https://github.com/callahanti
 ***
 
 ### Creation of Mapping, Filtering, and Labeling Data   <a class="anchor" id="creation-of-mapping-filtering-and-labeling-data-subclass"></a>  
-**Data:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
 
 To create the edge types listed in the tables above, several additional files were needed. For more details on these data sources, please see the [`Data_Preparation.ipynb`](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb) Jupyter Notebook.  
 
@@ -130,8 +123,7 @@ See the `node_directory` [`README.md`](https://github.com/callahantiff/PheKnowLa
 
 ***
 
-### Edge Data  
-**Data:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)      
+### Edge Data       
 
 **Data Download and Creation Dates:** `May 2021`     
 - **[`Data Source Details`](https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources)**  
@@ -190,7 +182,7 @@ _<u>Rels:</u> Relations Only; <u>Rels+InvRels:</u> Relations and Inverse Relatio
 ***  
 
 ## Knowledge Graph Output  
-**Data:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
+**Data:** https://zenodo.org/doi/10.5281/zenodo.7030039  
 
 There are several options for generating knowledge graphs, which is indicated by the file name for each type of generated output:  
 #### CONSTRUCTION APPROACH  
@@ -320,7 +312,7 @@ Three different types of files are included in the table below:
 ### Edge List Output <a class="anchor" id="edge-lists-subclass"></a>      
 ***  
 
-**Data:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
+**Data:** https://zenodo.org/doi/10.5281/zenodo.7030039  
     
 Three different types of files are included in the table below:  
 - <u>Integer Labels</u>: a tab-delimited `.txt` file containing three columns, one for each part of a triple (i.e. subject, predicate, object). The subject, predicate, and object identifiers have been mapped to integers.  
@@ -404,7 +396,7 @@ Three different types of files are included in the table below:
 ### Metadata Output <a class="anchor" id="node-metadata-subclass"></a> 
 ***  
 
-**Data:** [`https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0`](https://console.cloud.google.com/storage/browser/pheknowlator/archived_builds/release_v2.0.0?pageState=(%22StorageObjectListTable%22:(%22f%22:%22%255B%255D%22))&project=pheknowlator)  
+**Data:** https://zenodo.org/doi/10.5281/zenodo.7030039
    
 Each file is a tab-delimited `.txt` file that contains the following columns:  
 - `entity_type` (e.g. "NODES", "RELATIONS", or "NA" if not a `owl:Class`. `owl:NamedIndividual`, `owl:ObjectProperty`, or `owl:AnnotationProperty`)  
