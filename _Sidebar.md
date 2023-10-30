@@ -15,9 +15,6 @@
 
 ## Releases 
 - [[Benchmarks and Builds]] 
-  - **Current**   
-    - [[v4 Build Details]]  
-      - [[v4 Data Sources]]  
   - **Archived**  
     - [[v1 Build Details]]  
       - [[v1 Data Sources]] 
