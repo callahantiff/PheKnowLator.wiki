@@ -45,6 +45,7 @@ The resulting knowledge graphs and molecular mechanism embeddings are free to do
 ***  
 
 ### 📝📊 Publications and Presentations  
+- Methods manuscript preprint can be found here: https://doi.org/10.48550/arXiv.2307.05727.  
 - We presented this work ([poster](https://www.dropbox.com/s/qrg7ibzmjtgr6pa/Callahan_Rocky%202017%20Poster.pdf?dl=0)) at the 15th Annual [Rocky Mountain Bioinformatics Conference](https://www.iscb.org/rocky2017)
 - [Ignacio Tripodi](https://github.com/ignaciot) will present results on [MechSpy](https://www.biorxiv.org/content/10.1101/782011v1), a novel application that uses PheKnowLator to perform toxicological mechanistic inference at the 2019 meeting of [The American Society for Cellular and Computational Toxicology](https://www.ascctox.org/meetings)   
 - PheKnowLator is referenced in a [review article](https://www.annualreviews.org/doi/abs/10.1146/annurev-biodatasci-010820-091627) on Knowledge-based Data Science in the biomedical domain  
