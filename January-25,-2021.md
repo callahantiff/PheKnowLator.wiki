@@ -13,14 +13,20 @@
 <br>
 
 **KG Benchmark Builds can also be obtained from Zenodo:**   
-- Class-Standard Relations-OWL: https://zenodo.org/doi/10.5281/zenodo.8180239    
-- Class-Standard Relations-OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8180255       
-- Class-Inverse Relations-OWL: https://zenodo.org/doi/10.5281/zenodo.8180269      
-- Class-Inverse Relations-OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8180279      
-- Instance-Standard Relations-OWL: https://zenodo.org/doi/10.5281/zenodo.8180333      
-- Instance-Standard Relations-OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8180335      
-- Instance-Inverse Relations-OWL: https://zenodo.org/doi/10.5281/zenodo.8180338      
-- Instance-Inverse Relations-OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8180340     
+- Class Builds  
+  - Standard Relations  
+    - OWL: https://zenodo.org/doi/10.5281/zenodo.8180239    
+    - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8180255       
+  - Inverse Relations  
+    - OWL: https://zenodo.org/doi/10.5281/zenodo.8180269      
+    - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8180279      
+- Instance  
+  - Standard Relations 
+    - OWL: https://zenodo.org/doi/10.5281/zenodo.8180333      
+    - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8180335      
+- Inverse Relations  
+    - OWL: https://zenodo.org/doi/10.5281/zenodo.8180338      
+    - OWLNETS: https://zenodo.org/doi/10.5281/zenodo.8180340     
 
 <br>
 
