@@ -14,10 +14,11 @@ This page lists all of the PKT Human Disease Knowledge Graph Benchmark Builds by
 
 <br><br>
 
-This figure above provides a high-level overview of the primary node and edge types in the PKT Human Disease Mechanism knowledge graph. (**Left**) illustrates the relationships between the core set of Open Biological and Biomedical Ontology (OBO) Foundry ontologies when including their imported ontologies (as of August 2022). (**Right**) illustrates the edges or triples that are added to the core set of merged ontologies in the figure on the left. Shared colors between the figures represent a single resource. For example, chemicals, cofactors, and catalysts share the same color (maroon) and are part of ChEBI. This is the same for the RO, which is represented in the figure on the right as the black lines between nodes. The green and yellow rectangles indicate data sources that are not from an OBO Foundry ontology and the specific ontology used to integrate them with the core set of ontologies in (A). For example, variant, transcript, and gene data are connected to the core ontology set via the SO. Acronyms: CL (Cell ontology); CLO (Cell Line Ontology); ChEBI (Chemical Entities of Biological Interest); GO (Gene Ontology); HPO (Human Phenotype Ontology); Mondo (Mondo Disease Ontology); PRO (Protein Ontology); PW (Pathway Ontology); SO (Sequence Ontology); VO (Vaccine Ontology); Uberon (Uber-Anatomy Ontology).
+This figure above provides a high-level overview of the primary node and edge types in the PKT Human Disease Mechanism knowledge graph. (**Left**) illustrates the relationships between the core set of Open Biological and Biomedical Ontology (OBO) Foundry ontologies when including their imported ontologies (as of August 2022). (**Right**) illustrates the edges or triples that are added to the core set of merged ontologies in the figure on the left. Shared colors between the figures represent a single resource. For example, chemicals, cofactors, and catalysts share the same color (maroon) and are part of ChEBI. This is the same for the RO, which is represented in the figure on the right as the black lines between nodes. The green and yellow rectangles indicate data sources that are not from an OBO Foundry ontology and the specific ontology used to integrate them with the core set of ontologies in the left image. For example, variant, transcript, and gene data are connected to the core ontology set via the SO. Acronyms: CL (Cell ontology); CLO (Cell Line Ontology); ChEBI (Chemical Entities of Biological Interest); GO (Gene Ontology); HPO (Human Phenotype Ontology); Mondo (Mondo Disease Ontology); PRO (Protein Ontology); PW (Pathway Ontology); SO (Sequence Ontology); VO (Vaccine Ontology); Uberon (Uber-Anatomy Ontology).
 
-For additional details please see: http://arxiv.org/abs/2307.05727.  
-All KG Benchmark Builds are available from Zenodo 👉 [here](https://zenodo.org/doi/10.5281/zenodo.7030039)
+<br>
+
+👉 For additional details on the Human Disease Benchmark Builds, please see: http://arxiv.org/abs/2307.05727.  
 
 ***  
 ***  
@@ -42,24 +43,10 @@ All KG Benchmark Builds are available from Zenodo 👉 [here](https://zenodo.org
   - [August 01, 2021](https://github.com/callahantiff/PheKnowLator/wiki/August-01%2C-2021)    
   - [September 01, 2021](https://github.com/callahantiff/PheKnowLator/wiki/September-01%2C-2021)     
 
-<br>
+<br><br>
 
 ***
 
 [**Return to Top**](https://github.com/callahantiff/PheKnowLator/wiki/Archived-Builds)    
 
 ***
-
-<br>
-
-This project is licensed under Apache License 2.0 - see the **[`LICENSE.md`](https://github.com/callahantiff/PheKnowLator/blob/master/LICENSE)** file for details. If you intend to use any of the information on this Wiki, please provide the appropriate attribution by citing this repository:  
-```
-@misc{callahan_tj_2019_3401437,
-  author       = {Callahan, TJ},
-  title        = {PheKnowLator},
-  month        = mar,
-  year         = 2019,
-  doi          = {10.5281/zenodo.3401437},
-  url          = {https://doi.org/10.5281/zenodo.3401437}
-}
-```
