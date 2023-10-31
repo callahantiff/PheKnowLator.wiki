@@ -24,12 +24,7 @@ This figure above provides a high-level overview of the primary node and edge ty
 ***  
 
 
-### Current Build
-- **`v3.0.2`**  
-  - [October 18, 2021](https://github.com/callahantiff/PheKnowLator/wiki/October-18%2C-2021)     
-  - [November 01, 2021](https://github.com/callahantiff/PheKnowLator/wiki/November-01%2C-2021)  
-
-### Archive
+### Build Archive
 - **`v1.0.0`**
   - [September 3, 2019](https://github.com/callahantiff/PheKnowLator/wiki/September-3%2C-2019)    
 - **`v2.0.0`**
@@ -41,7 +36,10 @@ This figure above provides a high-level overview of the primary node and edge ty
   - [June 11, 2021](https://github.com/callahantiff/PheKnowLator/wiki/June-11%2C-2021)    
   - [July 06, 2021](https://github.com/callahantiff/PheKnowLator/wiki/July-06%2C-2021)    
   - [August 01, 2021](https://github.com/callahantiff/PheKnowLator/wiki/August-01%2C-2021)    
-  - [September 01, 2021](https://github.com/callahantiff/PheKnowLator/wiki/September-01%2C-2021)     
+  - [September 01, 2021](https://github.com/callahantiff/PheKnowLator/wiki/September-01%2C-2021)  
+- **`v3.0.2`**  
+  - [October 18, 2021](https://github.com/callahantiff/PheKnowLator/wiki/October-18%2C-2021)     
+  - [November 01, 2021](https://github.com/callahantiff/PheKnowLator/wiki/November-01%2C-2021)     
 
 <br><br>
 
