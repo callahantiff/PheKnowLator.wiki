@@ -7,7 +7,7 @@
 
 ###  
 
-The Human Disease Mechanism KG benchmarks were originally built and stored using Google Cloud Platform (GCP) resources. For details and a complete description of this process, can be found on GitHub ([here](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme)). Note that we have developed an archive for the builds on Zenodo. While the original GCP resources contained all associated files, due to the file size upload limits associated with each archive, we have limited the uploaded files to the KGs, associated metadata, and log files. The list of resources used to build each KG, including their URLs, and date of download, can all be found in the associated logs. Details on how to access these files are provided below.
+The Human Disease Mechanism KG benchmarks were originally built and stored using Google Cloud Platform (GCP) resources (for details and a complete description of this process, see [here](https://github.com/callahantiff/PheKnowLator/tree/master/builds#readme)). As of late 2023, we have moved the KG builds to Zenodo. While the original GCP resources contained all associated files (i.e., all data used and processed to create the KGs), due to the file size upload limits associated with each archive, we have limited the archived data to KGs output, associated metadata, and log files. The list of resources used to build each KG, including their URLs, and date of download, can all be found in the associated logs. Details on how to access these files are provided below.
 
 <br>
 
@@ -44,7 +44,8 @@ The Human Disease Mechanism KG benchmarks were originally built and stored using
 
 <br>  
 
-**Required Input Documents** 
+**Required Input Documents**   
+See [here](https://github.com/callahantiff/PheKnowLator/wiki/Dependencies) for a detailed descriptions of these resources.  
 - `resource_info.txt`  
 - `edge_source_list.txt`  
 - `ontology_source_list.txt`
@@ -52,7 +53,7 @@ The Human Disease Mechanism KG benchmarks were originally built and stored using
 <br>
 
 **Required Curated Documents**  
-Curated data sources are manually created and were designed to support the build.
+Curated data sources are manually created and were designed to support the build. See the [Data_Preparation.ipynb](https://github.com/callahantiff/PheKnowLator/blob/master/notebooks/Data_Preparation.ipynb) for a detailed descriptions of these resources.  
 - `genomic_sequence_ontology_mappings.xlsx`  
 - `genomic_typing_dict.pkl`  
 - `zooma_tissue_cell_mapping_04JAN2020.xlsx`  
