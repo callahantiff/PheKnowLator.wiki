@@ -79,7 +79,7 @@ pathway-disease|reactome;MONDO|RO_0003302|t|1;0|1:disease-dbxref-map|None|1;.sta
 
 **Purpose:** This script is used to identify and download specific ontologies.  
 
-**File Format:** The program expects this information to be stored as a `"|"` delimited file.
+**File Format:** The program expects this information to be stored as a `","` delimited file.
 
 <br>
 
@@ -101,7 +101,7 @@ chemical | ftp://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi_lite.owl
 
 **Purpose:** This script is used to identify and download specific publicly available data sources that will be used to derive edges between ontology classes and instances of ontology classes.   
 
-**File Format:** The program expects this information to be stored as a `"|"` delimited file.
+**File Format:** The program expects this information to be stored as a `","` delimited file.
 
 <br>
 
