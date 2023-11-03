@@ -351,8 +351,6 @@
 **Files**   
 - Downloaded Data 
   - [`variant_summary.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz)  
-  - [`var_citations.txt`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/var_citations.txt)  
-  - [`allele_gene.txt.gz`](https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/allele_gene.txt.gz)  
 
 - Generated Edge Data: `CLINVAR_VARIANT_GENE_DISEASE_PHENOTYPE_EDGES.txt`
 
