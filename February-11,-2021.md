@@ -40,7 +40,7 @@ The Human Disease Mechanism KG benchmarks were originally built and stored using
 ## Build Data 
 ---
 
-🗂 For additional information on the KG file types please see the following [Wiki page](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction#table-knowledge-graph-build-output), which is also available as a download ([here](https://zenodo.org/records/10065431/files/PheKnowLator_HumanDiseaseKG_Output_FileInformation.xlsx?download=1)).  
+🗂 For additional information on the KG file types please see the following [Wiki page](https://github.com/callahantiff/PheKnowLator/wiki/KG-Construction#table-knowledge-graph-build-output), which is also available as a download ([here](https://zenodo.org/records/10065431/files/PheKnowLator_HumanDiseaseKG_Output_FileInformation.xlsx?download=1)).  See [`data_to_download.txt`](https://github.com/callahantiff/PheKnowLator/files/13626298/data_to_download.txt) for a complete list of all downloaded build data.  
 
 <br>  
 
