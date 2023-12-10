@@ -12,8 +12,7 @@ The Human Disease Mechanism KG benchmarks were originally built and stored using
 <br>
 
 **Resources** 
-* Associated GitHub Release: https://github.com/callahantiff/PheKnowLator/releases/tag/v2.1.1    
-* PyPI Release: https://pypi.org/manage/project/pkt-kg/release/2.1.0/
+* Software Release: [GitHub](https://github.com/callahantiff/PheKnowLator/releases/tag/v2.1.1), [PyPI](https://pypi.org/manage/project/pkt-kg/release/2.1.1/), [Zenodo](https://doi.org/10.5281/zenodo.5376281)  
 * DockerHub Build: https://hub.docker.com/repository/docker/callahantiff/pheknowlator  
 * Build Data Sources: https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources 
 
