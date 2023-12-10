@@ -7,6 +7,11 @@
 
 <br>
 
+**Resources**  
+* Software Release: [GitHub](https://github.com/callahantiff/PheKnowLator/releases/tag/v1.0.0), [Zenodo](https://doi.org/10.5281/zenodo.3401437)  
+* DockerHub Build: https://hub.docker.com/repository/docker/callahantiff/pheknowlator  
+* Build Data Sources: https://github.com/callahantiff/PheKnowLator/wiki/v2-Data-Sources
+
 The KG Benchmark Builds can be downloaded from Zenodo:  
 👉 **KGs:** https://zenodo.org/doi/10.5281/zenodo.7030200  
 👉 **Embeddings:** https://zenodo.org/doi/10.5281/zenodo.7030188
